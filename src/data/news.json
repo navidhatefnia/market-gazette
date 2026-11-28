@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "09:50 PM",
+  "lastUpdated": "10:54 PM",
   "date": "Saturday, November 28, 2026",
   "news": {
     "NVDA": [
@@ -625,6 +625,14 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html?.tsrc=rss",
+        "date": "Nov 28, 22:08",
+        "sentiment": "positive"
+      },
+      {
         "title": "The Big Long? Michael Burry Closes Nasdaq-100 Short, Says His Portfolio Is Now Almost Entirely Long",
         "summary": "",
         "source": "Yahoo Finance",
@@ -679,14 +687,6 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/openai-says-spy-handed-apple-010000370.html?.tsrc=rss",
         "date": "Nov 28, 01:00",
         "sentiment": "neutral"
-      },
-      {
-        "title": "2027 smartphone market outlook: Apple to outperform as shipments fall 5%",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/articles/2027-smartphone-market-outlook-apple-003322633.html?.tsrc=rss",
-        "date": "Nov 28, 00:33",
-        "sentiment": "negative"
       }
     ],
     "GOOGL": [
