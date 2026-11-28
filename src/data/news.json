@@ -1,8 +1,16 @@
 {
-  "lastUpdated": "07:03 PM",
+  "lastUpdated": "09:50 PM",
   "date": "Saturday, November 28, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html?.tsrc=rss",
+        "date": "Nov 28, 19:34",
+        "sentiment": "neutral"
+      },
       {
         "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
         "summary": "",
@@ -58,14 +66,6 @@
         "url": "https://www.fool.com/investing/2026/11/28/walmart-and-costco-are-beating-the-sp-500-and-nasdaq-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
         "date": "Nov 28, 18:05",
         "sentiment": "positive"
-      },
-      {
-        "title": "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/11/28/coreweave-is-down-40-this-year-is-this-a-once-in-a-lifetime-buying-opportunity/?.tsrc=rss",
-        "date": "Nov 28, 17:50",
-        "sentiment": "neutral"
       }
     ],
     "AMD": [
