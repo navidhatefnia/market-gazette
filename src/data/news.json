@@ -1,71 +1,71 @@
 {
-  "lastUpdated": "07:50 AM",
+  "lastUpdated": "09:02 AM",
   "date": "Tuesday, December 01, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Warren Buffett\u2019s Successor, Greg Abel, Has 37% of Berkshire Hathaway\u2019s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
+        "title": "European shares kick off Dec at over one-week highs  ahead of CPI",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-s-successor-greg-abel-has-37-of-berkshire-hathaway-s-usd304-billion-portfolio-invested-in-these-2-artificial-intelligence-ai-stocks/?.tsrc=rss",
-        "date": "Dec 01, 07:38",
-        "sentiment": "positive"
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-kick-off-dec-083814353.html?.tsrc=rss",
+        "date": "Dec 01, 08:38",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Bloom Energy Stock Has Dropped at Least 10% in 4 of the Last 5 Decembers. History Says What Came Next.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/01/bloom-energy-stock-has-dropped-at-least-10-in-4-of-the-last-5-decembers-history-says-what-came-next/?.tsrc=rss",
+        "date": "Dec 01, 08:34",
+        "sentiment": "negative"
       },
       {
         "title": "Most Asian stocks rise as traders build on tech rebound",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss",
-        "date": "Dec 01, 07:20",
+        "date": "Dec 01, 08:30",
         "sentiment": "positive"
       },
       {
-        "title": "Huang to Answer Questions on Ties to Alleged Spy, Trump",
+        "title": "Black Friday 2026 Spending Just Hit a Record High. 3 Stocks to Buy Now to Profit From the Trend.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/huang-answer-questions-ties-alleged-071429625.html?.tsrc=rss",
-        "date": "Dec 01, 07:14",
+        "url": "https://www.fool.com/investing/2026/12/01/black-friday-2026-spending-just-hit-a-record-high-3-stocks-to-buy-now-to-profit-from-the-trend/?.tsrc=rss",
+        "date": "Dec 01, 08:22",
+        "sentiment": "positive"
+      },
+      {
+        "title": "The S&P 500 Correction Is No Surprise to Me. Here's Why I'm Not Worried About What Happens Next.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/01/the-s-and-p-500-correction-is-no-surprise-to-me-here-s-why-i-m-not-worried-about-what-happens-next/?.tsrc=rss",
+        "date": "Dec 01, 08:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Europe outpaces the U.S. as AI-exposed markets bear the brunt",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/europe-outpaces-u-ai-exposed-080013493.html?.tsrc=rss",
+        "date": "Dec 01, 08:00",
         "sentiment": "neutral"
       },
       {
-        "title": "Should You Buy Micron Stock Before Dec. 9?",
+        "title": "This Wall Street Bank Just Declared an End to the Stock Market Correction, and It Expects a New Record Before the End of the Year. Time To Buy?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/01/should-you-buy-micron-stock-before-dec-9/?.tsrc=rss",
-        "date": "Dec 01, 06:50",
+        "url": "https://www.fool.com/investing/2026/12/01/this-wall-street-bank-just-declared-an-end-to-the-stock-market-correction-and-it-expects-a-new-record-before-the-end-of-the-year/?.tsrc=rss",
+        "date": "Dec 01, 07:50",
         "sentiment": "positive"
       },
       {
-        "title": "Zacks Investment Ideas feature highlights: Nvidia",
+        "title": "The Zacks Analyst Blog Highlights Themes Humanoid Robotics ETF, Global X Robotics and Artificial Intelligence ETF and NVIDIA",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-063700121.html?.tsrc=rss",
-        "date": "Dec 01, 06:37",
+        "url": "https://finance.yahoo.com/technology/ai/articles/zacks-analyst-blog-highlights-themes-075000158.html?.tsrc=rss",
+        "date": "Dec 01, 07:50",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Prediction: These 2 Consumer Stocks Will Beat the S&P 500 in 2027. Here's Why I'd Buy Them Now.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/01/prediction-these-2-consumer-stocks-will-beat-the-s-and-p-500-in-2027-here-s-why-i-d-buy-them-now/?.tsrc=rss",
-        "date": "Dec 01, 06:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "How AI Design Gains Will Impact AMD Stock Investors",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ai-design-gains-impact-amd-060750186.html?.tsrc=rss",
-        "date": "Dec 01, 06:07",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/01/move-over-nvidia-this-top-wall-street-bank-thinks-this-is-the-best-ai-stock-to-buy-now/?.tsrc=rss",
-        "date": "Dec 01, 05:50",
-        "sentiment": "positive"
       }
     ],
     "AMD": [
@@ -144,6 +144,14 @@
         "sentiment": "positive"
       },
       {
+        "title": "Zacks.com featured highlights include Micron, NVIDIA and Microsoft",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-micron-065600496.html?.tsrc=rss",
+        "date": "Dec 01, 06:56",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Should You Buy Micron Stock Before Dec. 9?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -189,14 +197,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/technology/articles/broadcom-replaces-nvidia-morgan-stanley-213200980.html?.tsrc=rss",
         "date": "Nov 30, 21:32",
-        "sentiment": "positive"
-      },
-      {
-        "title": "5 Best Data Storage Stocks To Buy for 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-data-storage-stocks-211421582.html?.tsrc=rss",
-        "date": "Nov 30, 21:14",
         "sentiment": "positive"
       }
     ],
@@ -524,20 +524,20 @@
     ],
     "PAAS": [
       {
-        "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
-        "date": "Dec 01, 00:18",
-        "sentiment": "positive"
-      },
-      {
         "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
         "date": "Dec 01, 00:18",
         "sentiment": "neutral"
+      },
+      {
+        "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
+        "date": "Dec 01, 00:18",
+        "sentiment": "positive"
       },
       {
         "title": "Why Pan American Silver's 9.2% Cash Yield Draws Doubt",
@@ -699,19 +699,27 @@
     ],
     "GOOGL": [
       {
+        "title": "Most Asian stocks rise as traders build on tech rebound",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss",
+        "date": "Dec 01, 08:30",
+        "sentiment": "positive"
+      },
+      {
+        "title": "GDPR-compliant AI voice agent with two-way calling, PBX and CRM launched by Zadarma",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/gdpr-compliant-ai-voice-agent-082300594.html?.tsrc=rss",
+        "date": "Dec 01, 08:23",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Warren Buffett\u2019s Successor, Greg Abel, Has 37% of Berkshire Hathaway\u2019s $304 Billion Portfolio Invested in These 2 Artificial Intelligence (AI) Stocks",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://www.fool.com/investing/2026/12/01/warren-buffett-s-successor-greg-abel-has-37-of-berkshire-hathaway-s-usd304-billion-portfolio-invested-in-these-2-artificial-intelligence-ai-stocks/?.tsrc=rss",
         "date": "Dec 01, 07:38",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Most Asian stocks rise as traders build on tech rebound",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss",
-        "date": "Dec 01, 07:20",
         "sentiment": "positive"
       },
       {
@@ -752,14 +760,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stx-giving-investors-another-022333123.html?.tsrc=rss",
         "date": "Dec 01, 02:23",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Why Moving Fast is the Secret",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://myfirstmillion.videonest.co/videos/2509689/why-moving-fast-is-the-secret-aJRtLCdOT4?.tsrc=rss",
-        "date": "Nov 30, 23:34",
         "sentiment": "neutral"
       }
     ],
