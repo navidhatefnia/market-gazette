@@ -1,74 +1,90 @@
 {
-  "lastUpdated": "06:59 PM",
+  "lastUpdated": "08:15 PM",
   "date": "Thursday, December 03, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
-        "date": "Dec 03, 18:51",
+        "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
+        "date": "Dec 03, 20:11",
         "sentiment": "neutral"
       },
       {
-        "title": "Sector Update: Tech Stocks Rise in Afternoon Trading",
+        "title": "Got $1,000? Here's How Many Big Macs You Can Buy With McDonald's Dividend Each Year.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-184531455.html?.tsrc=rss",
-        "date": "Dec 03, 18:45",
+        "url": "https://www.fool.com/investing/2026/12/03/got-usd1-000-here-s-how-many-big-macs-you-can-buy-with-mcdonald-s-dividend-each-year/?.tsrc=rss",
+        "date": "Dec 03, 20:05",
         "sentiment": "positive"
       },
       {
-        "title": "Cognition AI raises $3B at $78B valuation",
+        "title": "Rockwell Automation Demonstrates Secure, Fully Offline Agentic AI for Industrial Automation with NVIDIA",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html?.tsrc=rss",
-        "date": "Dec 03, 18:44",
+        "url": "https://finance.yahoo.com/technology/ai/articles/rockwell-automation-demonstrates-secure-fully-194900685.html?.tsrc=rss",
+        "date": "Dec 03, 19:49",
         "sentiment": "neutral"
       },
       {
-        "title": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
+        "title": "Senate Hearing Reveals Huang and Nvidia Were Cavalier With Security",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss",
-        "date": "Dec 03, 18:42",
+        "url": "https://finance.yahoo.com/video/senate-hearing-reveals-huang-nvidia-193300526.html?.tsrc=rss",
+        "date": "Dec 03, 19:33",
         "sentiment": "neutral"
       },
       {
-        "title": "Jensen Huang Says JD Vance Called Once, Trump Called Him Twice, But He Didn\u2019t Know Officials Owned NVDA Stock",
+        "title": "Huang Says He Has No Idea Whether Trump Benefits Financially from His Return",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jensen-huang-says-jd-vance-called-once-trump-called-him-twice-but-he-didn-t-know-officials-owned-nvda-stock/cN55ygbR9AZ?.tsrc=rss",
-        "date": "Dec 03, 18:41",
+        "url": "https://finance.yahoo.com/video/huang-says-no-idea-whether-192900790.html?.tsrc=rss",
+        "date": "Dec 03, 19:29",
         "sentiment": "neutral"
       },
       {
-        "title": "Anthropic Stock (ANT) Pops 5% Before the Bell, Chasing New All-Time High",
+        "title": "Watch: Sen. Warren Questions Huang\u2019s Candor in Fiery Exchange",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-ant-pops-5-183849440.html?.tsrc=rss",
-        "date": "Dec 03, 18:38",
+        "url": "https://finance.yahoo.com/video/watch-sen-warren-questions-huang-192800986.html?.tsrc=rss",
+        "date": "Dec 03, 19:28",
         "sentiment": "neutral"
       },
       {
-        "title": "Jensen Huang offers new details on his contacts with the Trump administration during a blistering day of hearings",
+        "title": "12-3-2026: Buffett's Passing, Huang in D.C. + Quantum's Encryption Rally",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/article/jensen-huang-offers-new-details-on-his-contacts-with-the-trump-administration-during-a-blistering-day-of-hearings-183218448.html?.tsrc=rss",
-        "date": "Dec 03, 18:32",
+        "url": "https://finance.yahoo.com/video/12-3-2026-buffetts-passing-192557063.html?.tsrc=rss",
+        "date": "Dec 03, 19:25",
         "sentiment": "neutral"
       },
       {
-        "title": "Alice Huang Asked for a Job at Nvidia, Jensen Huang Says",
+        "title": "1 Glaring Reason to Own SpaceX Stock in 2027",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/alice-huang-asked-job-nvidia-183102238.html?.tsrc=rss",
-        "date": "Dec 03, 18:31",
+        "url": "https://www.fool.com/investing/2026/12/03/1-glaring-reason-to-own-spacex-stock-in-2027/?.tsrc=rss",
+        "date": "Dec 03, 19:25",
         "sentiment": "neutral"
       }
     ],
     "AMD": [
+      {
+        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
+        "date": "Dec 03, 20:11",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/amd-amd-stock-could-trade-190825157.html?.tsrc=rss",
+        "date": "Dec 03, 19:08",
+        "sentiment": "neutral"
+      },
       {
         "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
         "summary": "",
@@ -116,25 +132,17 @@
         "url": "https://finance.yahoo.com/economy/articles/nvidia-focus-145500667.html?.tsrc=rss",
         "date": "Dec 03, 14:55",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Meta\u2019s Google Chip Deals Could Be Bad News for Nvidia Stock",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/03/metas-google-chip-deals-could-be-bad-news-for-nvidia-stock/?.tsrc=rss",
-        "date": "Dec 03, 14:52",
-        "sentiment": "positive"
-      },
-      {
-        "title": "New Jobless Claims Fall to 1969 Levels, Huang Back on the Hill",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/articles/jobless-claims-fall-1969-levels-143600502.html?.tsrc=rss",
-        "date": "Dec 03, 14:36",
-        "sentiment": "negative"
       }
     ],
     "MU": [
+      {
+        "title": "Micron Stock Gets an Upgrade From Goldman. Why the Memory Boom Will Roll On.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/44de706f-5b1c-32da-9039-e514180d75b8/micron-stock-gets-an-upgrade.html?.tsrc=rss",
+        "date": "Dec 03, 19:06",
+        "sentiment": "positive"
+      },
       {
         "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding \u201cDespite a Reversal in Investor Sentiment\u201d",
         "summary": "",
@@ -189,14 +197,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.tikr.com/blog/sk-hynix-soars-8-as-idc-sees-memory-shortage-through-2027-goldman-upgrades-micron?ref=yahoofinance&tlnk=yf-261203-pv2prgg6&.tsrc=rss",
         "date": "Dec 03, 16:44",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Micron Stocks Rise 3.74% After Goldman Sachs Upgrade to Buy",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/news/micron-stocks-rise-3-74-161402743.html?.tsrc=rss",
-        "date": "Dec 03, 16:14",
         "sentiment": "positive"
       }
     ],
@@ -337,6 +337,14 @@
     ],
     "ASML": [
       {
+        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/?.tsrc=rss",
+        "date": "Dec 03, 19:42",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment \u201cthe Key Segment\u201d",
         "summary": "",
         "source": "Yahoo Finance",
@@ -391,14 +399,6 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html?.tsrc=rss",
         "date": "Dec 03, 11:30",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-asml-apos-china-112726181.html?.tsrc=rss",
-        "date": "Dec 03, 11:27",
-        "sentiment": "negative"
       }
     ],
     "AU": [
@@ -420,6 +420,14 @@
       }
     ],
     "PLTR": [
+      {
+        "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/77e8ff80-8919-3845-a517-d443bc156f91/palantir-stock-monitors.html?.tsrc=rss",
+        "date": "Dec 03, 19:10",
+        "sentiment": "positive"
+      },
       {
         "title": "C3.ai Stock Plunges 19% After Hours as It Pulls Its Full-Year Forecast",
         "summary": "",
@@ -474,14 +482,6 @@
         "source": "Yahoo Finance",
         "url": "https://stocktwits.com/news-articles/markets/equity/ondas-deepens-defense-ai-push-with-palantir-powered-regna-ai-this-strategist-sees-bigger-opportunity-in-high-margin-software-revenue/cN55vGIR9AX?.tsrc=rss",
         "date": "Dec 03, 16:35",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Palantir\u2019s Revenue Jumped 96%. Its Bookings Grew 6%. February\u2019s Report Has to Close That Gap",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/palantirs-revenue-jumped-96-its-bookings-grew-6-februarys-report-has-to-close-that-gap?ref=yahoofinance&tlnk=yf-261203-w556533g&.tsrc=rss",
-        "date": "Dec 03, 16:05",
         "sentiment": "neutral"
       }
     ],
@@ -681,12 +681,36 @@
     ],
     "AAPL": [
       {
-        "title": "Meta considers smartphone and \"constellation\" of other AI devices",
+        "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/crypto/markets/crypto-billionaire-presses-cloudflare-ceo-over-mysterious-government-briefing?.tsrc=rss",
+        "date": "Dec 03, 19:10",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Meta considers smartphone and 'constellation' of other AI devices",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html?.tsrc=rss",
         "date": "Dec 03, 18:57",
         "sentiment": "neutral"
+      },
+      {
+        "title": "Cloudflare CEO\u2019s Ominous Cryptography Tweet Nukes Bitcoin",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "date": "Dec 03, 18:54",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Quantum warning sends Bitcoin to $52K",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "http://videos.coindesk.com/previews/MZP1ak46?.tsrc=rss",
+        "date": "Dec 03, 18:34",
+        "sentiment": "negative"
       },
       {
         "title": "Wall Street Adds Crypto Risks to Fed and Tech Angst. The December Rally Is at Risk.",
@@ -719,33 +743,57 @@
         "url": "https://finance.yahoo.com/m/2f3df9a1-5246-3530-aef8-106605ca0329/why-spacex-stockholders-won%E2%80%99t.html?.tsrc=rss",
         "date": "Dec 03, 17:59",
         "sentiment": "neutral"
-      },
-      {
-        "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS?.tsrc=rss",
-        "date": "Dec 03, 17:51",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Apple Is Now the Only $5 Trillion Company. But Is It a Buy?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/03/apple-is-now-the-only-5-trillion-company-but-is-it-a-buy/?.tsrc=rss",
-        "date": "Dec 03, 17:35",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/?.tsrc=rss",
-        "date": "Dec 03, 17:35",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Jensen's rough Senate hearing: What it means for Nvidia stock",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/video/jensens-rough-senate-hearing-what-it-means-for-nvidia-stock-201123330.html?.tsrc=rss",
+        "date": "Dec 03, 20:11",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Encryption Panic Proves Quantum Isn\u2019t Just Theory\u2014and Lights a Fire Under the Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/45804982-52f3-39db-abe4-72f9f25b495d/encryption-panic-proves.html?.tsrc=rss",
+        "date": "Dec 03, 19:51",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Crypto billionaire presses Cloudflare CEO over mysterious government briefing",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/crypto/markets/crypto-billionaire-presses-cloudflare-ceo-over-mysterious-government-briefing?.tsrc=rss",
+        "date": "Dec 03, 19:10",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Meta Platforms (META) Nears Multibillion Dollar AI Chip Leasing Deals",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-nears-multibillion-190756776.html?.tsrc=rss",
+        "date": "Dec 03, 19:07",
+        "sentiment": "positive"
+      },
+      {
+        "title": "EXCLUSIVE: Will AI Kill Entry-Level Jobs? Google and Cognizant Make Their Case as Experts Warn of a Hiring Shake-Up",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-ai-kill-entry-level-190005793.html?.tsrc=rss",
+        "date": "Dec 03, 19:00",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Cloudflare CEO\u2019s Ominous Cryptography Tweet Nukes Bitcoin",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://app.moby.co/home/news/news-cloudflare-ceos-ominous-cryptography-tweet-nukes-bitcoin?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+        "date": "Dec 03, 18:54",
+        "sentiment": "neutral"
+      },
       {
         "title": "Google Undercuts OpenAI and Elon Musk's SpaceXAI With Faster, Cheaper Voice AI",
         "summary": "",
@@ -755,60 +803,12 @@
         "sentiment": "negative"
       },
       {
-        "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
+        "title": "Quantum warning sends Bitcoin to $52K",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/03/the-biggest-ai-opportunity-of-2027-might-not-be-where-you-think/?.tsrc=rss",
-        "date": "Dec 03, 18:33",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia at $145 or Alphabet at $285: Which AI Stock Could Turn $1,000 Into More Money by 2036?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/03/nvidia-at-usd145-or-alphabet-at-usd285-which-ai-stock-could-turn-usd1-000-into-more-money-by-2036/?.tsrc=rss",
-        "date": "Dec 03, 18:24",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Waymo Opens Its Robotaxi App to More Teens as Tesla, Zoox Race to Scale",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.benzinga.com/markets/private-markets/26/12/63846767/waymo-opens-its-robotaxi-app-to-more-teens-as-tesla-zoox-race-to-scale?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "date": "Dec 03, 18:06",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Thrive Security Advisory: Emerging Threats to Cryptographic Security",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/thrive-security-advisory-emerging-threats-175900127.html?.tsrc=rss",
-        "date": "Dec 03, 17:59",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "ANT Stock Surges Over 9% To Fresh Record High, Up 47% From IPO Price",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ant-stock-surges-over-9-to-fresh-record-high-up-47-from-ipo-price/cN55xbZR9AS?.tsrc=rss",
-        "date": "Dec 03, 17:51",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Morgan Stanley 'Bullish' On 2027 AI Enterprise Spending, Names These Stocks Winners",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/31ccdbfa-df34-3510-aaef-199017dbb31e/morgan-stanley-%27bullish%27-on.html?.tsrc=rss",
-        "date": "Dec 03, 17:41",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Will Greg Abel Keep Berkshire Hathaway\u2019s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/?.tsrc=rss",
-        "date": "Dec 03, 17:35",
-        "sentiment": "neutral"
+        "url": "http://videos.coindesk.com/previews/MZP1ak46?.tsrc=rss",
+        "date": "Dec 03, 18:34",
+        "sentiment": "negative"
       }
     ],
     "AMSC": [
@@ -822,6 +822,14 @@
       }
     ],
     "AMAT": [
+      {
+        "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/03/chip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials/?.tsrc=rss",
+        "date": "Dec 03, 19:42",
+        "sentiment": "neutral"
+      },
       {
         "title": "Lam Research Soars 6% on Bullish Goldman Outlook: Analyst Calls Chip Equipment \u201cthe Key Segment\u201d",
         "summary": "",
@@ -877,14 +885,6 @@
         "url": "https://finance.yahoo.com/technology/articles/semiconductor-morphology-measurement-equipment-market-141400958.html?.tsrc=rss",
         "date": "Dec 03, 14:14",
         "sentiment": "positive"
-      },
-      {
-        "title": "Goldman shuffles chip ratings: Micron, MKS up; NXP, Onsemi, Camtek down",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/goldman-shuffles-chip-ratings-micron-135916467.html?.tsrc=rss",
-        "date": "Dec 03, 13:59",
-        "sentiment": "neutral"
       }
     ],
     "GLD": [
