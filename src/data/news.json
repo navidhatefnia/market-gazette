@@ -1,74 +1,82 @@
 {
-  "lastUpdated": "05:26 AM",
+  "lastUpdated": "10:29 AM",
   "date": "Thursday, December 03, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "DayOne Data Centers moves to cut ties with Megaspeed unit after U.S. blacklist",
+        "title": "AWS expands collaboration with Anthropic to deliver on-premises AI",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/dayone-data-centers-moves-cut-051621038.html?.tsrc=rss",
-        "date": "Dec 03, 05:16",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Jim Cramer Picks Micron Over SK Hynix \u2014 Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
-        "date": "Dec 03, 05:14",
+        "url": "https://www.verdict.co.uk/aws-expands-collaboration-anthropic/?.tsrc=rss",
+        "date": "Dec 03, 10:07",
         "sentiment": "neutral"
       },
       {
-        "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
+        "title": "Market Chatter: Nvidia Agreed to Keep Key Technology Out of the US to Secure China's Mellanox Deal Approval",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-hits-20-mth-high-050423920.html?.tsrc=rss",
-        "date": "Dec 03, 05:04",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Jim Cramer flags a 'very tough call' for Nvidia stock investors",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-flags-a-very-tough-call-for-nvidia-stock-investors?.tsrc=rss",
-        "date": "Dec 03, 05:03",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-korea-taiwan-043244348.html?.tsrc=rss",
-        "date": "Dec 03, 04:32",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-nvidia-agreed-keep-100420628.html?.tsrc=rss",
+        "date": "Dec 03, 10:04",
         "sentiment": "positive"
       },
       {
-        "title": "Dow Jones Futures Fall As Salesforce Leads Earnings Movers; Nvidia's Huang Faces Senate Hearing",
+        "title": "Huang to make public testimony; Salesforce shares slide - what\u2019s moving markets",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
-        "date": "Dec 03, 03:53",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
-        "date": "Dec 03, 03:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "AI Chip Loan Worth $3.1 Billion Stalls Despite Nvidia Backstop",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-loan-worth-3-031435377.html?.tsrc=rss",
-        "date": "Dec 03, 03:14",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html?.tsrc=rss",
+        "date": "Dec 03, 09:35",
         "sentiment": "neutral"
+      },
+      {
+        "title": "Why Nvidia's Employee Ratings Matter After the CEO's Return",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/03/why-nvidia-s-employee-ratings-matter-after-the-ceo-s-return/?.tsrc=rss",
+        "date": "Dec 03, 09:35",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "2 Words From Fed Chair Kevin Warsh May Have Turned Wall Street's AI-Driven Bull Market on Its Head",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/03/2-words-fed-chair-kevin-warsh-turn-wall-street-ai-driven-bull-market-on-its-head/?.tsrc=rss",
+        "date": "Dec 03, 09:26",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Prediction: Anthropic Is Heading for an End-of-the-Year Rally. Here\u2019s Why.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/03/prediction-anthropic-is-heading-for-an-end-of-the-year-rally-here-s-why/?.tsrc=rss",
+        "date": "Dec 03, 09:22",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Give Your 22-Year-Old $50,000 of Nvidia to Sell at 0% and the IRS Taxes the Gain at Your Rate Anyway. The Kiddie Tax Follows Full-Time Students Until 24",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/personal-finance/2026/12/03/give-your-22-year-old-50000-of-nvidia-to-sell-at-0-and-the-irs-taxes-the-gain-at-your-rate-anyway-the-kiddie-tax-follows-full-time-students-until-24/?.tsrc=rss",
+        "date": "Dec 03, 09:19",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stock market today: Dow futures, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html?.tsrc=rss",
+        "date": "Dec 03, 09:18",
+        "sentiment": "negative"
       }
     ],
     "AMD": [
+      {
+        "title": "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html?.tsrc=rss",
+        "date": "Dec 03, 08:35",
+        "sentiment": "neutral"
+      },
       {
         "title": "Advanced Micro Devices And 2 Other High Growth Stocks To Watch",
         "summary": "",
@@ -124,23 +132,47 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/10-most-popular-ai-stocks-195543949.html?.tsrc=rss",
         "date": "Dec 02, 19:55",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/berkshire-could-drop-99-and-still-beat-the-sp-buffetts-lesson-192922885.html?.tsrc=rss",
-        "date": "Dec 02, 19:29",
-        "sentiment": "neutral"
       }
     ],
     "MU": [
+      {
+        "title": "Micron Stock Gained More Than 20% in 3 Trading Days. History Says What Usually Comes Next.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/03/micron-stock-gained-more-than-20-in-3-trading-days-history-says-what-usually-comes-next/?.tsrc=rss",
+        "date": "Dec 03, 08:31",
+        "sentiment": "positive"
+      },
+      {
+        "title": "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-micron-061154140.html?.tsrc=rss",
+        "date": "Dec 03, 06:11",
+        "sentiment": "neutral"
+      },
       {
         "title": "Jim Cramer Picks Micron Over SK Hynix \u2014 Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
         "date": "Dec 03, 05:14",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Can Micron Technology (MU) Trade At A Discount As Cash Flow Holds Up?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-trade-discount-051348379.html?.tsrc=rss",
+        "date": "Dec 03, 05:13",
+        "sentiment": "positive"
+      },
+      {
+        "title": "South Korea\u2019s Chip Exports Jumped 265% in November. That\u2019s Bad News for Memory Bears on SK Hynix and Micron",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/south-koreas-chip-exports-jumped-265-in-november-thats-bad-news-for-memory-bears-on-sk-hynix-and-micron?ref=yahoofinance&tlnk=yf-261203-vc6rm8c9&.tsrc=rss",
+        "date": "Dec 03, 04:31",
         "sentiment": "neutral"
       },
       {
@@ -166,38 +198,6 @@
         "url": "https://www.fool.com/investing/2026/12/02/micron-at-usd730-buy-now-or-wait/?.tsrc=rss",
         "date": "Dec 02, 21:17",
         "sentiment": "positive"
-      },
-      {
-        "title": "SK Hynix Staff Earned About $170,000 Each in Q3 Bonuses Paid With Treasury Shares. What About Its Buyback?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/sk-hynix-staff-earned-about-170000-each-in-q3-bonuses-paid-with-treasury-shares-what-about-its-buyback?ref=yahoofinance&tlnk=yf-261202-x3c7xqc6&.tsrc=rss",
-        "date": "Dec 02, 20:40",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Micron Just Gained 16% in a Week. Will MU Stock Hit $500 or $1,000 First?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/02/micron-just-gained-16-in-a-week-will-mu-stock-hit-500-or-1000-first/?.tsrc=rss",
-        "date": "Dec 02, 19:57",
-        "sentiment": "positive"
-      },
-      {
-        "title": "10 Most Popular AI Stocks on Wall Street Right Now",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/10-most-popular-ai-stocks-195543949.html?.tsrc=rss",
-        "date": "Dec 02, 19:55",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "What Is Behind The Move In Micron Stock?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/mu/articles/630684/what-is-behind-the-move-in-micron-stock/2026-12-02?.tsrc=rss",
-        "date": "Dec 02, 18:14",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
@@ -333,17 +333,25 @@
         "url": "https://finance.yahoo.com/energy/articles/siemens-energy-signs-major-deal-172352287.html?.tsrc=rss",
         "date": "Nov 26, 17:23",
         "sentiment": "positive"
-      },
-      {
-        "title": "Siemens Energy shares jump 3% after Venezuela power deals",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/energy/articles/siemens-energy-shares-jump-3-091542739.html?.tsrc=rss",
-        "date": "Nov 26, 09:15",
-        "sentiment": "positive"
       }
     ],
     "ASML": [
+      {
+        "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html?.tsrc=rss",
+        "date": "Dec 03, 09:04",
+        "sentiment": "positive"
+      },
+      {
+        "title": "ASML Holding (NasdaqGS:ASML) After Micron Capex Buzz And The Valuation Debate",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-micron-061154140.html?.tsrc=rss",
+        "date": "Dec 03, 06:11",
+        "sentiment": "neutral"
+      },
       {
         "title": "Is ASML Holding (NasdaqGS:ASML) Getting Too Rich On Cash Flow?",
         "summary": "",
@@ -358,14 +366,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.fool.com/coverage/better-buy/2026/12/02/asml-vs-intel-which-semiconductor-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "date": "Dec 02, 21:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/articles/market-chatter-tesla-spacex-joint-204242146.html?.tsrc=rss",
-        "date": "Dec 02, 20:42",
         "sentiment": "positive"
       },
       {
@@ -399,14 +399,6 @@
         "url": "https://finance.yahoo.com/technology/article/tesla-discusses-having-intel-make-its-ai-chips-if-spacex-venture-falls-behind-report-says-155338615.html?.tsrc=rss",
         "date": "Dec 02, 15:53",
         "sentiment": "negative"
-      },
-      {
-        "title": "Leopold Aschenbrenner Predicts AI Could Destroy Nvidia and ASML. Joseph Carlson Says He's Overlooking One Crucial Thing",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63794979/aschenbrenner-carlson-nvidia-asml-ai?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-        "date": "Dec 02, 15:45",
-        "sentiment": "neutral"
       }
     ],
     "AU": [
@@ -420,6 +412,14 @@
       }
     ],
     "PLTR": [
+      {
+        "title": "Cathie Wood\u2019s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss",
+        "date": "Dec 03, 08:01",
+        "sentiment": "neutral"
+      },
       {
         "title": "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
         "summary": "",
@@ -475,17 +475,17 @@
         "url": "https://www.trefis.com/stock/pltr/articles/630475/is-palantir-stock-priced-right-against-its-peers/2026-12-02?.tsrc=rss",
         "date": "Dec 02, 14:48",
         "sentiment": "positive"
-      },
-      {
-        "title": "Innovation X Advisors Announces Six-Member Advisory Board",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/innovation-x-advisors-announces-six-140700924.html?.tsrc=rss",
-        "date": "Dec 02, 14:07",
-        "sentiment": "neutral"
       }
     ],
     "NST.AX": [
+      {
+        "title": "Northern Star jumps to near three-week high after revised Gold Fields offer",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-jumps-near-three-053237395.html?.tsrc=rss",
+        "date": "Dec 03, 05:32",
+        "sentiment": "neutral"
+      },
       {
         "title": "Gold Fields adds $2.39bn in cash to sweetened Northern Star takeover proposal",
         "summary": "",
@@ -555,20 +555,20 @@
         "sentiment": "neutral"
       },
       {
-        "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
-        "date": "Dec 01, 00:18",
-        "sentiment": "positive"
-      },
-      {
         "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
         "date": "Dec 01, 00:18",
         "sentiment": "neutral"
+      },
+      {
+        "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
+        "date": "Dec 01, 00:18",
+        "sentiment": "positive"
       },
       {
         "title": "Why Pan American Silver's 9.2% Cash Yield Draws Doubt",
@@ -665,6 +665,46 @@
     ],
     "AAPL": [
       {
+        "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html?.tsrc=rss",
+        "date": "Dec 03, 10:25",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
+        "date": "Dec 03, 09:57",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Elon Musk Jokes Bitcoin Is Safe \u2018For Now\u2019 as NSA\u2019s Post-Quantum Guidelines Trigger Industry Unease",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/12/63820587/elon-musk-jokes-bitcoin-is-safe-for-now-as-nsas-post-quantum-guidelines-trigger-industry-unease?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "date": "Dec 03, 09:37",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Tech Majors Commit To New Encryption Standard After Govt Push \u2014 Musk Calls It \u2018Very Important\u2019, Cloudflare CEO Says \u2018Do Not Ignore\u2019",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8?.tsrc=rss",
+        "date": "Dec 03, 08:32",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump\u2019s Push To Guard US Secrets",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/bb-stock-traders-blackberry-payday-trump-push-guard-us-secrets/cN55i15R9qk?.tsrc=rss",
+        "date": "Dec 03, 06:54",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -687,111 +727,71 @@
         "url": "https://www.fool.com/investing/2026/12/02/rsp-has-nearly-doubled-voo-s-2026-gain-should-you-switch/?.tsrc=rss",
         "date": "Dec 02, 23:43",
         "sentiment": "positive"
-      },
-      {
-        "title": "Jensen Huang returns to offense ahead of his Senate testimony",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html?.tsrc=rss",
-        "date": "Dec 02, 22:16",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "A look back on Warren Buffett's history of tech investing",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/a-look-back-on-warren-buffetts-history-of-tech-investing-221143828.html?.tsrc=rss",
-        "date": "Dec 02, 22:11",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Bill Ackman Says Following Buffett\u2019s Tech Rule Cost Him Returns. What Investors Should Learn From It",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/02/bill-ackman-says-following-buffetts-tech-rule-cost-him-returns-what-investors-should-learn-from-it/?.tsrc=rss",
-        "date": "Dec 02, 22:07",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Even Warren Buffett Missed: A Look at Berkshire\u2019s Best and Worst Bets",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/f5552a0b-1535-3392-a8b9-7b26a4fd540f/even-warren-buffett-missed%3A-a.html?.tsrc=rss",
-        "date": "Dec 02, 21:11",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Qualcomm vs. Taiwan Semiconductor Manufacturing: Which Chip Stock Is a Better Buy for 2027?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/02/qualcomm-vs-taiwan-semiconductor-manufacturing-which-chip-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "date": "Dec 02, 20:50",
-        "sentiment": "positive"
       }
     ],
     "GOOGL": [
       {
-        "title": "Jim Cramer Picks Micron Over SK Hynix \u2014 Analyst Sees NVDA And GOOG Driving 75% Of AI Memory Demand Next Year",
+        "title": "The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-micron-over-sk-hynix-analyst-nvda-goog-ai-memory-demand-next-year/cN55gHAR9qg?.tsrc=rss",
-        "date": "Dec 03, 05:14",
+        "url": "https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html?.tsrc=rss",
+        "date": "Dec 03, 10:25",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Elon Musk just perfectly explained why bitcoin prices have plunged",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html?.tsrc=rss",
+        "date": "Dec 03, 10:10",
         "sentiment": "neutral"
       },
       {
-        "title": "Alphabet (GOOGL) Stock Looks Reasonable Given Its Cash Flow Outlook",
+        "title": "Amazon, Microsoft Among Tech Companies Backing US Push for Post-Quantum Cybersecurity",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-stock-looks-reasonable-043158678.html?.tsrc=rss",
-        "date": "Dec 03, 04:31",
+        "url": "https://finance.yahoo.com/technology/ai/articles/amazon-microsoft-among-tech-companies-095754958.html?.tsrc=rss",
+        "date": "Dec 03, 09:57",
         "sentiment": "neutral"
       },
       {
-        "title": "Google gives American parents 3 new ways to manage screen time",
+        "title": "Emergent and Google Bring AI-Run Ad Campaigns to the Businesses Built on Emergent",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/google-parents-ask-family-link-gemini-ai-assistant-to-manage-childrens-screen-time?.tsrc=rss",
-        "date": "Dec 03, 03:47",
+        "url": "https://finance.yahoo.com/small-business/articles/emergent-google-bring-ai-run-090000599.html?.tsrc=rss",
+        "date": "Dec 03, 09:00",
         "sentiment": "neutral"
       },
       {
-        "title": "Only Two \"Magnificent Seven\" Stocks Are Beating the S&P 500 This Year. Are the Losers Smart Buys Now?",
+        "title": "Google Just Said It Expects More Partners to Sell Its AI Chips. Here's What I Think of Alphabet Stock Now.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/02/only-two-magnificent-seven-stocks-are-beating-the-s-and-p-500-this-year-are-the-losers-smart-buys-now/?.tsrc=rss",
-        "date": "Dec 03, 03:20",
-        "sentiment": "positive"
+        "url": "https://www.fool.com/investing/2026/12/03/google-just-said-it-expects-more-partners-to-sell-its-ai-chips-here-s-what-i-think-of-alphabet-stock-now/?.tsrc=rss",
+        "date": "Dec 03, 08:57",
+        "sentiment": "negative"
       },
       {
-        "title": "Jeff Bezos Stock Portfolio: 5 Best Stock Picks",
+        "title": "Why Is Wall Street Suddenly Watching Fermi (FRMI)?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-stock-portfolio-5-005520644.html?.tsrc=rss",
-        "date": "Dec 03, 00:55",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-wall-street-suddenly-watching-083555727.html?.tsrc=rss",
+        "date": "Dec 03, 08:35",
         "sentiment": "neutral"
       },
       {
-        "title": "Alphabet Stock (GOOGL) Looks Attractive Heading into 2027",
+        "title": "Tech Majors Commit To New Encryption Standard After Govt Push \u2014 Musk Calls It \u2018Very Important\u2019, Cloudflare CEO Says \u2018Do Not Ignore\u2019",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-googl-looks-attractive-002157113.html?.tsrc=rss",
-        "date": "Dec 03, 00:21",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tech-majors-commit-to-new-encryption-standard-after-govt-push-musk-calls-it-very-important-cloudflare-ceo-says-do-not-ignore/cN55j5PR9q8?.tsrc=rss",
+        "date": "Dec 03, 08:32",
         "sentiment": "neutral"
       },
       {
-        "title": "WESCAN GOLDFIELDS ANNOUNCES EXTENSION OF SENERGY MARKETING AGREEMENT AND ENGAGEMENT OF INVESTING NEWS NETWORK",
+        "title": "BB Stock Eyes Best Year Since 2003: Traders See A BlackBerry Payday In Trump\u2019s Push To Guard US Secrets",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/wescan-goldfields-announces-extension-senergy-234500548.html?.tsrc=rss",
-        "date": "Dec 02, 23:45",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Google and Amazon want to move more American jobs abroad",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/employment/google-amazon-want-to-move-more-american-jobs-abroad-overseas?.tsrc=rss",
-        "date": "Dec 02, 22:33",
+        "url": "https://stocktwits.com/news-articles/markets/equity/bb-stock-traders-blackberry-payday-trump-push-guard-us-secrets/cN55i15R9qk?.tsrc=rss",
+        "date": "Dec 03, 06:54",
         "sentiment": "neutral"
       }
     ],
@@ -812,6 +812,14 @@
         "source": "Yahoo Finance",
         "url": "https://www.marketbeat.com/instant-alerts/event-applied-materials-sees-no-ai-spending-slowdown-expects-revenue-to-rise-over-40-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
         "date": "Dec 03, 05:12",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "South Korea\u2019s Chip Exports Jumped 265% in November. That\u2019s Bad News for Memory Bears on SK Hynix and Micron",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/south-koreas-chip-exports-jumped-265-in-november-thats-bad-news-for-memory-bears-on-sk-hynix-and-micron?ref=yahoofinance&tlnk=yf-261203-vc6rm8c9&.tsrc=rss",
+        "date": "Dec 03, 04:31",
         "sentiment": "neutral"
       },
       {
@@ -861,14 +869,6 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/asml-asml-vs-amat-lrcx-093507725.html?.tsrc=rss",
         "date": "Dec 02, 09:35",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Freedom Broker Cut Its Applied Materials Target to $490 After a Beat. It Still Sees 47% Upside",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/freedom-broker-cut-its-applied-materials-target-to-490-after-a-beat-it-still-sees-47-upside?ref=yahoofinance&tlnk=yf-261201-4qw89m64&.tsrc=rss",
-        "date": "Dec 02, 01:35",
-        "sentiment": "positive"
       }
     ],
     "GLD": [
