@@ -1,8 +1,16 @@
 {
-  "lastUpdated": "09:58 PM",
+  "lastUpdated": "11:23 PM",
   "date": "Saturday, December 05, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+        "date": "Dec 05, 22:54",
+        "sentiment": "positive"
+      },
       {
         "title": "Nvidia faces major governance and financial transparency risk",
         "summary": "",
@@ -58,14 +66,6 @@
         "url": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
         "date": "Dec 05, 20:19",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/nvidia-is-37-off-its-all-time-high-what-would-make-this-dip-worth-buying/?.tsrc=rss",
-        "date": "Dec 05, 20:18",
-        "sentiment": "positive"
       }
     ],
     "AMD": [
@@ -136,6 +136,14 @@
     ],
     "MU": [
       {
+        "title": "Cameron Dawson Says Micron\u2019s Margins \u201cFall a Lot\u201d in a Downturn. Analysts Already Pencil In a 22-Point Drop",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/cameron-dawson-says-microns-margins-fall-a-lot-in-a-downturn-analysts-already-pencil-in-a-22-point-drop?ref=yahoofinance&tlnk=yf-261205-rrj2hf7v&.tsrc=rss",
+        "date": "Dec 05, 22:50",
+        "sentiment": "negative"
+      },
+      {
         "title": "Is Micron Stock a Buy Right Now?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -189,14 +197,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f&.tsrc=rss",
         "date": "Dec 05, 12:44",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Kioxia Files for a U.S. Listing as Micron Stock Sits 42% Below Its High",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/05/kioxia-files-for-a-u-s-listing-as-micron-stock-sits-42-below-its-high/?.tsrc=rss",
-        "date": "Dec 05, 12:07",
         "sentiment": "neutral"
       }
     ],
@@ -705,6 +705,14 @@
         "sentiment": "neutral"
       },
       {
+        "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don\u2019t Fully Justify the Rally.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.barchart.com/story/news/9157017/palo-alto-jumped-14-as-cybersecurity-stocks-rallied-fundamentals-dont-fully-justify-the-rally?.tsrc=rss",
+        "date": "Dec 05, 17:00",
+        "sentiment": "neutral"
+      },
+      {
         "title": "No Tesla App Store: Musk Says Its Install Base Is \u201cOff by a Few Orders of Magnitude\u201d From iOS",
         "summary": "",
         "source": "Yahoo Finance",
@@ -743,17 +751,17 @@
         "url": "https://www.moneydigest.com/2331246/quote-of-the-day-steve-jobs-innovation-leadership/?.tsrc=rss",
         "date": "Dec 05, 11:30",
         "sentiment": "neutral"
-      },
-      {
-        "title": "The Small-Cap Cousin of VIG Most Dividend Investors Have Never Heard Of",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/etf/2026/12/05/the-small-cap-cousin-of-vig-most-dividend-investors-have-never-heard-of/?.tsrc=rss",
-        "date": "Dec 05, 09:29",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/05/jim-cramer-4000-in-fang-grew-to-82655-vs-19400-in-the-sp-500/?.tsrc=rss",
+        "date": "Dec 05, 22:07",
+        "sentiment": "neutral"
+      },
       {
         "title": "David Sacks on Warren Buffett: He Wanted Businesses Simple Enough to Be \u201cRun by Monkeys\u201d",
         "summary": "",
@@ -809,14 +817,6 @@
         "url": "https://www.tikr.com/blog/openai-stalled-near-50-billion-anthropics-run-rate-was-81-billion-and-its-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261205-ppv6m24v&.tsrc=rss",
         "date": "Dec 05, 12:38",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here\u2019s What That Means for Alphabet",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/waymo-shareholders-may-get-to-sell-at-a-140-billion-valuation-heres-what-that-means-for-alphabet?ref=yahoofinance&tlnk=yf-261205-r3v26mwx&.tsrc=rss",
-        "date": "Dec 05, 11:05",
-        "sentiment": "negative"
       }
     ],
     "AMSC": [],
