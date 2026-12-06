@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11:23 PM",
-  "date": "Saturday, December 05, 2026",
+  "lastUpdated": "01:07 AM",
+  "date": "Sunday, December 06, 2026",
   "news": {
     "NVDA": [
       {
@@ -8,67 +8,75 @@
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
-        "date": "Dec 05, 22:54",
+        "date": "Dec 06, 00:54",
         "sentiment": "positive"
       },
       {
-        "title": "Nvidia faces major governance and financial transparency risk",
+        "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/nvidia-sec-filing-governance-crisis?.tsrc=rss",
-        "date": "Dec 05, 21:51",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Better AI Stock: Anthropic vs. Nvidia",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/better-ai-stock-anthropic-vs-nvidia/?.tsrc=rss",
-        "date": "Dec 05, 21:30",
+        "url": "https://www.fool.com/investing/2026/12/05/history-shows-since-1946-8-of-13-s-and-p-500-bear-markets-also-had-recessions-here-s-why-the-recent-stock-market-correction-might-not-be-that-bad/?.tsrc=rss",
+        "date": "Dec 06, 00:50",
         "sentiment": "neutral"
       },
       {
-        "title": "Lucid\u2019s Deliveries Slipped. Gravity Gave Investors an Intriguing Silver Lining.",
+        "title": "Ford's Latest Move in Europe Shows Why Detroit Wants Chinese Cars Banned in America",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/lucid-s-deliveries-slipped-gravity-gave-investors-an-intriguing-silver-lining/?.tsrc=rss",
-        "date": "Dec 05, 21:25",
+        "url": "https://www.fool.com/investing/2026/12/05/ford-s-latest-move-in-europe-shows-why-detroit-wants-chinese-cars-banned-in-america/?.tsrc=rss",
+        "date": "Dec 06, 00:35",
         "sentiment": "neutral"
       },
       {
-        "title": "SpaceX\u2019s Starlink Nearly Doubled Its Subscribers While Revenue per User Slid 17%",
+        "title": "Prediction: The AI Trade Will Do This by the End of 2027",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/spacex-starlink-doubled-subscribers-while-revenue-per-user-slid-17/?.tsrc=rss",
-        "date": "Dec 05, 21:05",
+        "url": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
+        "date": "Dec 06, 00:20",
         "sentiment": "neutral"
       },
       {
-        "title": "Eli Lilly Stock Is Near $1,400 a Share. Is a Stock Split Next?",
+        "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/eli-lilly-stock-is-near-1400-a-share-is-a-stock-split-next/?.tsrc=rss",
-        "date": "Dec 05, 20:50",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "What $5,000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/what-usd5000-invested-in-enterprise-products-partners-pays-you-in-dividends-every-year/?.tsrc=rss",
-        "date": "Dec 05, 20:20",
+        "url": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/?.tsrc=rss",
+        "date": "Dec 06, 00:17",
         "sentiment": "positive"
       },
       {
-        "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+        "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
-        "date": "Dec 05, 20:19",
+        "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/?.tsrc=rss",
+        "date": "Dec 05, 23:40",
         "sentiment": "neutral"
+      },
+      {
+        "title": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/etf/2026/12/05/vti-owns-about-3500-stocks-this-sp-fund-owns-about-1500-for-the-same-0-03-fee/?.tsrc=rss",
+        "date": "Dec 05, 23:33",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/?.tsrc=rss",
+        "date": "Dec 05, 23:24",
+        "sentiment": "positive"
       }
     ],
     "AMD": [
+      {
+        "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here\u2019s the One I\u2019d Invest in Today",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/05/amd-and-nvidia-are-2-of-the-leading-ai-chip-companies-here-s-the-one-i-d-invest-in-today/?.tsrc=rss",
+        "date": "Dec 05, 23:15",
+        "sentiment": "neutral"
+      },
       {
         "title": "Intel Is Up 45% in a Year. Doubling Its Server Chip Capacity Is \u201cStill Not Enough.\u201d Time to Buy?",
         "summary": "",
@@ -124,14 +132,6 @@
         "url": "https://247wallst.com/investing/2026/12/05/trump-said-365-billion-tsmc-says-its-arizona-investment-is-still-265-billion/?.tsrc=rss",
         "date": "Dec 05, 12:57",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Senator Mark Warner Calls Nvidia \u201cthe Central Bank of AI Finance.\u201d Here\u2019s What It Has Guaranteed",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/senator-mark-warner-calls-nvidia-the-central-bank-of-ai-finance-heres-what-it-has-guaranteed?ref=yahoofinance&tlnk=yf-261205-6vj5mj3w&.tsrc=rss",
-        "date": "Dec 05, 10:05",
-        "sentiment": "negative"
       }
     ],
     "MU": [
@@ -587,20 +587,20 @@
         "sentiment": "neutral"
       },
       {
-        "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
-        "date": "Dec 01, 00:18",
-        "sentiment": "neutral"
-      },
-      {
         "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
         "date": "Dec 01, 00:18",
         "sentiment": "positive"
+      },
+      {
+        "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
+        "date": "Dec 01, 00:18",
+        "sentiment": "neutral"
       },
       {
         "title": "Why Pan American Silver's 9.2% Cash Yield Draws Doubt",
@@ -689,6 +689,22 @@
     ],
     "AAPL": [
       {
+        "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/05/jim-cramer-says-put-half-your-savings-in-index-funds-as-a-hedge-against-your-own-mistakes/?.tsrc=rss",
+        "date": "Dec 06, 00:17",
+        "sentiment": "positive"
+      },
+      {
+        "title": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/etf/2026/12/05/vti-owns-about-3500-stocks-this-sp-fund-owns-about-1500-for-the-same-0-03-fee/?.tsrc=rss",
+        "date": "Dec 05, 23:33",
+        "sentiment": "neutral"
+      },
+      {
         "title": "What Apple Shareholders Got Right",
         "summary": "",
         "source": "Yahoo Finance",
@@ -703,6 +719,14 @@
         "url": "https://247wallst.com/investing/2026/12/05/billionaire-duan-yongpings-hh-international-has-78-of-its-17-2-billion-stock-portfolio-in-3-stocks-led-by-apple/?.tsrc=rss",
         "date": "Dec 05, 20:01",
         "sentiment": "neutral"
+      },
+      {
+        "title": "Siri, Buy Me an iPhone: What Apple\u2019s Bet on AI Commerce Means for AAPL Stock",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.barchart.com/story/news/9157524/siri-buy-me-an-iphone-what-apples-bet-on-ai-commerce-means-for-aapl-stock?.tsrc=rss",
+        "date": "Dec 05, 18:30",
+        "sentiment": "positive"
       },
       {
         "title": "Palo Alto Jumped 14% as Cybersecurity Stocks Rallied. Fundamentals Don\u2019t Fully Justify the Rally.",
@@ -727,33 +751,41 @@
         "url": "https://247wallst.com/investing/2026/12/05/trump-said-365-billion-tsmc-says-its-arizona-investment-is-still-265-billion/?.tsrc=rss",
         "date": "Dec 05, 12:57",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/05/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-        "date": "Dec 05, 11:50",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Mark Cuban Admits \u201cI Was Wrong. It Never Happened\u201d About One Potential Crypto Application, As Bitcoin Falls To Its Lowest Level Since 2024",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/05/mark-cuban-admits-i-was-wrong-it-never-happened-about-one-potential-crypto-application-as-bitcoin-falls-to-its-lowest-level-since-2024/?.tsrc=rss",
-        "date": "Dec 05, 11:42",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Quote Of The Day By Steve Jobs: 'Innovation Distinguishes Between A...'",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.moneydigest.com/2331246/quote-of-the-day-steve-jobs-innovation-leadership/?.tsrc=rss",
-        "date": "Dec 05, 11:30",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Constellation\u2019s Google Deal Is Large. The First Added Power Is Still Years Away",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/constellation-google-deal-large-first-004510213.html?.tsrc=rss",
+        "date": "Dec 06, 00:45",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Prediction: The AI Trade Will Do This by the End of 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/05/prediction-the-ai-trade-will-do-this-by-the-end-of-2027/?.tsrc=rss",
+        "date": "Dec 06, 00:20",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Musk Says Robotaxi Is \u201cComing Soon\u201d to Las Vegas and Arizona. Waymo Already Drives Phoenix",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/musk-says-robotaxi-is-coming-soon-to-las-vegas-and-arizona-waymo-already-drives-phoenix?ref=yahoofinance&tlnk=yf-261205-6xf57qx9&.tsrc=rss",
+        "date": "Dec 05, 23:20",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Mark Zuckerberg, Meta give Wall Street something to consider",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/technology/mark-zuckerberg-meta-give-wall-street-something-to-consider?.tsrc=rss",
+        "date": "Dec 05, 23:17",
+        "sentiment": "neutral"
+      },
       {
         "title": "Jim Cramer: $4,000 in FANG Grew to $82,655 vs. $19,400 in the S&P 500",
         "summary": "",
@@ -785,38 +817,6 @@
         "url": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4&.tsrc=rss",
         "date": "Dec 05, 15:56",
         "sentiment": "positive"
-      },
-      {
-        "title": "No Tesla App Store: Musk Says Its Install Base Is \u201cOff by a Few Orders of Magnitude\u201d From iOS",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7&.tsrc=rss",
-        "date": "Dec 05, 14:51",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Elon Musk Is Becoming the Landlord of the AI Industry. And the Rent Is Nearly $1 Billion a Month.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-becoming-landlord-ai-140000756.html?.tsrc=rss",
-        "date": "Dec 05, 14:00",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Tesla\u2019s Robotaxi Is \u201cComing Next\u201d to Las Vegas, Where Uber Already Runs Driverless Rivals",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/teslas-robotaxi-is-coming-next-to-las-vegas-where-uber-already-runs-driverless-rivals?ref=yahoofinance&tlnk=yf-261205-pf259g8q&.tsrc=rss",
-        "date": "Dec 05, 13:36",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "OpenAI Stalled Near $50 Billion. Anthropic\u2019s Run Rate Was $81 Billion, and Its Stock Closed at a Post-IPO High.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/openai-stalled-near-50-billion-anthropics-run-rate-was-81-billion-and-its-stock-fell-anyway?ref=yahoofinance&tlnk=yf-261205-ppv6m24v&.tsrc=rss",
-        "date": "Dec 05, 12:38",
-        "sentiment": "neutral"
       }
     ],
     "AMSC": [],
