@@ -1,14 +1,54 @@
 {
-  "lastUpdated": "09:59 PM",
+  "lastUpdated": "11:31 PM",
   "date": "Sunday, December 06, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Dow Jones Futures Due With Nvidia Accounting In Focus. 23-Hour Trading Begins Tonight.",
+        "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
-        "date": "Dec 06, 21:51",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
+        "date": "Dec 06, 23:26",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/?.tsrc=rss",
+        "date": "Dec 06, 23:00",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Prediction: Here's Where I Expect the Stock Market to Finish 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/?.tsrc=rss",
+        "date": "Dec 06, 22:27",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss",
+        "date": "Dec 06, 22:20",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6&.tsrc=rss",
+        "date": "Dec 06, 22:06",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Macro Hedge Funds Just Couldn\u2019t Resist the AI Stock Boom",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/macro-hedge-funds-just-couldn-220029703.html?.tsrc=rss",
+        "date": "Dec 06, 22:00",
         "sentiment": "neutral"
       },
       {
@@ -26,46 +66,6 @@
         "url": "https://www.fool.com/investing/2026/12/06/these-2-stocks-dropped-in-2026-here-s-why-they-could-bounce-back-next-year/?.tsrc=rss",
         "date": "Dec 06, 21:50",
         "sentiment": "negative"
-      },
-      {
-        "title": "Washington Just Approved 1 Million AI Data Centers in Space. Elon Musk's Head Start Could Be Worth Billions.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/washington-just-approved-1-million-212800859.html?.tsrc=rss",
-        "date": "Dec 06, 21:28",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Is Sandisk Stock a Buy Right Now?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/?.tsrc=rss",
-        "date": "Dec 06, 20:35",
-        "sentiment": "positive"
-      },
-      {
-        "title": "1 Reason IBM Could Be the Best Quantum Computing Stock to Buy Before 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/1-reason-ibm-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
-        "date": "Dec 06, 20:33",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?.tsrc=rss",
-        "date": "Dec 06, 20:15",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees \u201cTremendous Undervaluation\u201d",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/walmart-and-costco-trade-at-40-50x-micron-at-4x-d-a-wallach-sees-tremendous-undervaluation?ref=yahoofinance&tlnk=yf-261206-686rq66v&.tsrc=rss",
-        "date": "Dec 06, 19:50",
-        "sentiment": "neutral"
       }
     ],
     "AMD": [
@@ -579,20 +579,20 @@
         "sentiment": "neutral"
       },
       {
-        "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
-        "date": "Dec 01, 00:18",
-        "sentiment": "positive"
-      },
-      {
         "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
         "date": "Dec 01, 00:18",
         "sentiment": "neutral"
+      },
+      {
+        "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
+        "date": "Dec 01, 00:18",
+        "sentiment": "positive"
       },
       {
         "title": "Why Pan American Silver's 9.2% Cash Yield Draws Doubt",
@@ -822,6 +822,14 @@
         "sentiment": "positive"
       },
       {
+        "title": "8 Big Funds Bought Williams Companies Last Quarter, While 7 Sold. Who\u2019s Right?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/8-big-funds-bought-williams-companies-last-quarter-while-7-sold-whos-right?ref=yahoofinance&tlnk=yf-261206-g7qf7q7r&.tsrc=rss",
+        "date": "Dec 06, 13:35",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Lam Research Is Down 11% in a Month. TSMC\u2019s CEO Tells Customers \u201cI Don\u2019t Have Any More Wafers to Share\u201d",
         "summary": "",
         "source": "Yahoo Finance",
@@ -860,14 +868,6 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/applied-materials-stocks-fall-6-185910199.html?.tsrc=rss",
         "date": "Dec 04, 18:59",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/applied-materials-sinks-6-lam-research-down-7-as-openai-revenue-shortfall-hits-chip-stocks?ref=yahoofinance&tlnk=yf-261204-cw3vww9r&.tsrc=rss",
-        "date": "Dec 04, 15:08",
-        "sentiment": "negative"
       }
     ],
     "GLD": [
