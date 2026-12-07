@@ -1,74 +1,82 @@
 {
-  "lastUpdated": "11:31 PM",
-  "date": "Sunday, December 06, 2026",
+  "lastUpdated": "01:25 AM",
+  "date": "Monday, December 07, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Dow Jones Futures Rise With Nvidia In Focus. 23-Hour Trading Begins.",
+        "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins Tonight.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
-        "date": "Dec 06, 23:26",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Cramer Says Jensen Huang Needs a Trump Pardon to Keep Running Nvidia",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://beincrypto.com/cramer-jensen-huang-trump-pardon/?.tsrc=rss",
-        "date": "Dec 06, 23:00",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Prediction: Here's Where I Expect the Stock Market to Finish 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/prediction-here-s-where-i-expect-the-stock-market-to-finish-2027/?.tsrc=rss",
-        "date": "Dec 06, 22:27",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Why AI Wiz Turned Hedge Fund Manager Leopold Aschenbrenner is Bearish on Nvidia and Bullish on These AI Stocks",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/why-ai-wiz-turned-hedge-fund-manager-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-these-ai-stocks/?.tsrc=rss",
-        "date": "Dec 06, 22:20",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6&.tsrc=rss",
-        "date": "Dec 06, 22:06",
+        "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+        "date": "Dec 07, 01:14",
         "sentiment": "negative"
       },
       {
-        "title": "Macro Hedge Funds Just Couldn\u2019t Resist the AI Stock Boom",
+        "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/macro-hedge-funds-just-couldn-220029703.html?.tsrc=rss",
-        "date": "Dec 06, 22:00",
+        "url": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm&.tsrc=rss",
+        "date": "Dec 07, 00:50",
         "sentiment": "neutral"
       },
       {
-        "title": "1 Reason Alphabet Could Be the Best Quantum Computing Stock to Buy Before 2027",
+        "title": "U.S. stock index futures rise on Nvidia relief; Fed rate hike in focus",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/1-reason-alphabet-could-be-the-best-quantum-computing-stock-to-buy-before-2027/?.tsrc=rss",
-        "date": "Dec 06, 21:50",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
+        "date": "Dec 07, 00:30",
         "sentiment": "positive"
       },
       {
-        "title": "These 2 Stocks Dropped in 2026. Here\u2019s Why They Could Bounce Back Next Year",
+        "title": "Zscaler (ZS) Unveils AI Guard To Inspect Live Audio Threats In Enterprise AI",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/these-2-stocks-dropped-in-2026-here-s-why-they-could-bounce-back-next-year/?.tsrc=rss",
-        "date": "Dec 06, 21:50",
+        "url": "https://finance.yahoo.com/technology/ai/articles/zscaler-zs-unveils-ai-guard-001138553.html?.tsrc=rss",
+        "date": "Dec 07, 00:11",
+        "sentiment": "positive"
+      },
+      {
+        "title": "SpaceX's 180-Day IPO Lockup Ends Dec. 8. Here's the Price at Which I Think the Stock Is a Buy.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/06/spacex-s-180-day-ipo-lockup-ends-dec-8-here-s-the-price-at-which-i-think-the-stock-is-a-buy/?.tsrc=rss",
+        "date": "Dec 06, 23:58",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Goldman Warns of \u201cNot Enough Data Center Shells\u201d by 2028. Micron Has 75% of 2027 Sold",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/goldman-warns-of-not-enough-data-center-shells-by-2028-micron-has-75-of-2027-sold?ref=yahoofinance&tlnk=yf-261206-vgrg594j&.tsrc=rss",
+        "date": "Dec 06, 23:35",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/6e85b09d-85c4-334b-8bf3-297f89687160/stock-futures-edge-higher.html?.tsrc=rss",
+        "date": "Dec 06, 23:27",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss",
+        "date": "Dec 06, 23:13",
         "sentiment": "negative"
       }
     ],
     "AMD": [
+      {
+        "title": "$1,000 in AMD 10 Years Ago Is Worth $52,889 Today. $1,000 in the S&P 500? Just $3,329",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/1000-in-amd-10-years-ago-is-worth-52889-today-1000-in-the-sp-500-just-3329?ref=yahoofinance&tlnk=yf-261206-c3x2vcvm&.tsrc=rss",
+        "date": "Dec 07, 00:50",
+        "sentiment": "neutral"
+      },
       {
         "title": "Musk Says Anthropic\u2019s Founders Left OpenAI Because They \u201cDidn\u2019t Trust Sam Altman for Good Reason.\u201d Microsoft Backs OpenAI",
         "summary": "",
@@ -124,17 +132,25 @@
         "url": "https://www.tikr.com/blog/intel-lost-39-in-three-months-its-data-center-sales-just-grew-78?ref=yahoofinance&tlnk=yf-261205-p538jj4h&.tsrc=rss",
         "date": "Dec 05, 20:21",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Advanced Micro Devices (AMD) Grapples With AI Demand Questions After A Major Customer Misses By 20%",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html?.tsrc=rss",
-        "date": "Dec 05, 18:08",
-        "sentiment": "negative"
       }
     ],
     "MU": [
+      {
+        "title": "Micron Technology (MU) is Amongst the Names That Will Make You Rich in 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-amongst-names-005158197.html?.tsrc=rss",
+        "date": "Dec 07, 00:51",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Goldman Warns of \u201cNot Enough Data Center Shells\u201d by 2028. Micron Has 75% of 2027 Sold",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/goldman-warns-of-not-enough-data-center-shells-by-2028-micron-has-75-of-2027-sold?ref=yahoofinance&tlnk=yf-261206-vgrg594j&.tsrc=rss",
+        "date": "Dec 06, 23:35",
+        "sentiment": "negative"
+      },
       {
         "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees \u201cTremendous Undervaluation\u201d",
         "summary": "",
@@ -182,22 +198,6 @@
         "url": "https://www.fool.com/investing/2026/12/06/micron-technology-has-incredible-news-for-investors-is-this-a-signal-to-buy-the-stock-hand-over-fist/?.tsrc=rss",
         "date": "Dec 06, 14:44",
         "sentiment": "positive"
-      },
-      {
-        "title": "Market Sell-Off: 2 AI Memory Stocks to Buy Hand Over Fist",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/06/market-sell-off-2-ai-memory-stocks-to-buy-hand-over-fist/?.tsrc=rss",
-        "date": "Dec 06, 14:15",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Micron Is \u201cPretty Much Out of Mobile NAND,\u201d Says CEO Sanjay Mehrotra. That\u2019s Good News for Sandisk",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/micron-is-pretty-much-out-of-mobile-nand-says-ceo-sanjay-mehrotra-thats-good-news-for-sandisk?ref=yahoofinance&tlnk=yf-261206-gw24c8rv&.tsrc=rss",
-        "date": "Dec 06, 13:05",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
@@ -579,20 +579,20 @@
         "sentiment": "neutral"
       },
       {
-        "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
-        "date": "Dec 01, 00:18",
-        "sentiment": "neutral"
-      },
-      {
         "title": "Pan American Silver Announces Non-core Asset Divestments for Total Cash Consideration of up to US$300 Million",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/commodities/articles/pan-american-silver-announces-non-001800667.html?.tsrc=rss",
         "date": "Dec 01, 00:18",
         "sentiment": "positive"
+      },
+      {
+        "title": "Royal Gold Acquires Royalties on the Large-Scale, Long-Life MARA and La Arena II Copper-Gold Development Projects Operated by Glencore and Zijin Mining",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/royal-gold-acquires-royalties-large-001800982.html?.tsrc=rss",
+        "date": "Dec 01, 00:18",
+        "sentiment": "neutral"
       },
       {
         "title": "Why Pan American Silver's 9.2% Cash Yield Draws Doubt",
@@ -604,6 +604,14 @@
       }
     ],
     "RGLD": [
+      {
+        "title": "Royal Gold Clears $1.2 Billion Debt, Eyes New Mining Investments",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.marketbeat.com/instant-alerts/event-royal-gold-clears-12-billion-debt-eyes-new-mining-investments-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+        "date": "Dec 07, 01:12",
+        "sentiment": "neutral"
+      },
       {
         "title": "Royal Gold (RGLD) Down 0.8% Since Last Earnings Report: Can It Rebound?",
         "summary": "",
@@ -673,6 +681,14 @@
     ],
     "AAPL": [
       {
+        "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
+        "date": "Dec 07, 00:56",
+        "sentiment": "positive"
+      },
+      {
         "title": "Apple vs. ASML: Which Stock Is a Better Buy for 2027?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -726,14 +742,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.tikr.com/blog/apples-first-folding-iphone-is-an-insane-imperfect-device-says-nyts-kevin-roose-thats-upside-for-apples-4-growth-forecast?ref=yahoofinance&tlnk=yf-261206-6vqxgjc9&.tsrc=rss",
         "date": "Dec 06, 13:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Dan Ives Calls Nvidia Scrutiny A \u2018Dark Day\u2019 For Jensen Huang, Sees Leadership Changes Ahead \u2014 Tech Bull Says This Stock Is His \u2018Single Best Buy\u2019",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9td?.tsrc=rss",
-        "date": "Dec 06, 13:19",
         "sentiment": "positive"
       }
     ],
