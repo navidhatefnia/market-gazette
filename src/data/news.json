@@ -1,8 +1,24 @@
 {
-  "lastUpdated": "05:45 AM",
+  "lastUpdated": "06:31 AM",
   "date": "Tuesday, December 08, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Where Will Nvidia Stock Be in 5 Years?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/08/where-will-nvidia-stock-be-in-5-years/?.tsrc=rss",
+        "date": "Dec 08, 06:20",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Infleqtion (INFQ) Lands \u00a314 Million UK Deal To Build A 1,000 Qubit Quantum Computer",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/infleqtion-infq-lands-14-million-060946138.html?.tsrc=rss",
+        "date": "Dec 08, 06:09",
+        "sentiment": "positive"
+      },
       {
         "title": "Nvidia 10-Q Delay: Some Board Members Reportedly Seek More Time Ahead Of Wednesday Deadline Amid Investor Lawsuit",
         "summary": "",
@@ -20,6 +36,22 @@
         "sentiment": "neutral"
       },
       {
+        "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://beincrypto.com/amd-stock-china-risk-nvidia/?.tsrc=rss",
+        "date": "Dec 08, 05:04",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Nvidia Board Sued Over Jensen Huang\u2019s Return as Investor Says CEO\u2019s \u2018Word Is Now in Question\u2019",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-sued-over-jensen-045109515.html?.tsrc=rss",
+        "date": "Dec 08, 04:51",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
         "summary": "",
         "source": "Yahoo Finance",
@@ -34,41 +66,17 @@
         "url": "https://www.fool.com/investing/2026/12/07/prediction-dec-9-could-be-a-huge-day-for-nvidia-investors/?.tsrc=rss",
         "date": "Dec 08, 04:35",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
-        "date": "Dec 08, 04:16",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-struggle-to-rebound-after-tech-rout-on-ai-jitters-fed-rate-hike-concerns-tsla-oklo-cogt-soxx-in-focus/cN50ak1R9uW?.tsrc=rss",
-        "date": "Dec 08, 03:59",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Asia stocks mixed as AI jitters persist; investors await RBA decision",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-mixed-ai-jitters-033832783.html?.tsrc=rss",
-        "date": "Dec 08, 03:38",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Micron's big run hits a surprising speed bump",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump?.tsrc=rss",
-        "date": "Dec 08, 03:33",
-        "sentiment": "neutral"
       }
     ],
     "AMD": [
+      {
+        "title": "Is AMD Stock Facing a China Problem Like Nvidia? Analysts Say No",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://beincrypto.com/amd-stock-china-risk-nvidia/?.tsrc=rss",
+        "date": "Dec 08, 05:04",
+        "sentiment": "neutral"
+      },
       {
         "title": "Cathie Wood\u2019s ARK Invest Buys AMD Shares Worth Over $7M: Advanced Micro Devices Expands Into Physical AI With Robotec Deal",
         "summary": "",
@@ -124,17 +132,17 @@
         "url": "https://finance.yahoo.com/video/why-cerebras-is-partnering-with-nvidia-212915662.html?.tsrc=rss",
         "date": "Dec 07, 21:29",
         "sentiment": "neutral"
-      },
-      {
-        "title": "These Undervalued Chip Equipment Makers Are a Buy, Analyst Says",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/98bd27dd-e7c3-3582-83e3-6d0eeb18e1de/these-undervalued-chip.html?.tsrc=rss",
-        "date": "Dec 07, 21:27",
-        "sentiment": "positive"
       }
     ],
     "MU": [
+      {
+        "title": "Is Sandisk Stock a Buy After Its Dec. 7 Plunge?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/08/is-sandisk-stock-a-buy-after-its-dec-7-plunge/?.tsrc=rss",
+        "date": "Dec 08, 05:43",
+        "sentiment": "positive"
+      },
       {
         "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "summary": "",
@@ -190,14 +198,6 @@
         "url": "https://www.tikr.com/blog/bernstein-says-microns-dram-is-trending-less-favorably-lam-research-got-16-of-its-fiscal-2026-revenue-from-micron?ref=yahoofinance&tlnk=yf-261207-mg8rqqr6&.tsrc=rss",
         "date": "Dec 07, 23:38",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Is Bernstein Wrong to Give Up on Micron? Wall Street Still Sees $1,500",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/is-bernstein-wrong-to-give-up-on-micron-wall-street-still-sees-1500?ref=yahoofinance&tlnk=yf-261207-hrrmgm4r&.tsrc=rss",
-        "date": "Dec 07, 22:54",
-        "sentiment": "positive"
       }
     ],
     "SMCI": [
@@ -445,6 +445,14 @@
     ],
     "PLTR": [
       {
+        "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-pltr-eyes-1-060908815.html?.tsrc=rss",
+        "date": "Dec 08, 06:09",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Ukraine\u2019s MDP seeks $1bn funding round with Palantir as potential lead investor",
         "summary": "",
         "source": "Yahoo Finance",
@@ -498,14 +506,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-palantir-stock-142110226.html?.tsrc=rss",
         "date": "Dec 07, 14:21",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "C3.ai Stock Crashes After Pulling Its Guidance, and Its Problems Don't End There",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/07/c3-ai-stock-crashes-after-pulling-its-guidance-and-its-problems-don-t-end-there/?.tsrc=rss",
-        "date": "Dec 07, 14:19",
         "sentiment": "neutral"
       }
     ],
