@@ -1,74 +1,82 @@
 {
-  "lastUpdated": "12:40 AM",
+  "lastUpdated": "03:41 AM",
   "date": "Tuesday, December 08, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Nvidia Asked General Counsel If He Would Quit If Huang Was Reinstated",
+        "title": "Micron's big run hits a surprising speed bump",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-asked-general-counsel-quit-002808963.html?.tsrc=rss",
-        "date": "Dec 08, 00:28",
+        "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump?.tsrc=rss",
+        "date": "Dec 08, 03:33",
         "sentiment": "neutral"
       },
       {
-        "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-fall-after.html?.tsrc=rss",
-        "date": "Dec 08, 00:25",
-        "sentiment": "negative"
-      },
-      {
-        "title": "S&P 500, Nasdaq End Lower, Pulled Down By Weakness In Nvidia, Tesla \u2014  NVDA, TSLA, SPCX, MSFT In Focus",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-pulled-down-by-weakness-in-nvidia-tesla-nvda-tsla-spcx-msft-in-focus/cN503npR9uc?.tsrc=rss",
-        "date": "Dec 08, 00:17",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Audio Inspection Launch Could Sharpen The Case For Zscaler (ZS) Stock",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/audio-inspection-launch-could-sharpen-001338211.html?.tsrc=rss",
-        "date": "Dec 08, 00:13",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-directors-want-more-time-032745864.html?.tsrc=rss",
+        "date": "Dec 08, 03:27",
         "sentiment": "neutral"
       },
       {
-        "title": "Warning for Nvidia: \u201cIf We Believe\u201d A800 Is a National Security Risk, So Are Its RTX 5090 Gaming Cards",
+        "title": "Why NVIDIA Fell Even As Profit Rose",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/warning-for-nvidia-if-we-believe-a800-is-a-national-security-risk-so-are-its-rtx-5090-gaming-cards?ref=yahoofinance&tlnk=yf-261207-7xvg8jpm&.tsrc=rss",
-        "date": "Dec 07, 23:40",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-fell-even-profit-031900215.html?.tsrc=rss",
+        "date": "Dec 08, 03:19",
+        "sentiment": "positive"
+      },
+      {
+        "title": "\u2018I Think Jensen Needs to Resign,\u2019 Suze Orman Says, and She Just Bet Her Nvidia Shares Are Worth More Than the CEO Running the Company. Here\u2019s What Selling Would Cost a 68-Year-Old With $250,000 in the Stock",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/07/i-think-jensen-needs-to-resign-suze-orman-says-and-she-just-bet-her-nvidia-shares-are-worth-more-than-the-ceo-running-the-company-heres-what-selling-would-cost-a-68-year-old-with-250000-in/?.tsrc=rss",
+        "date": "Dec 08, 03:13",
         "sentiment": "negative"
       },
       {
-        "title": "Bad News for Nvidia: Neoclouds Are Now Expected to Spend $515 Billion Less Through 2030",
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/bad-news-for-nvidia-neoclouds-are-now-expected-to-spend-515-billion-less-through-2030?ref=yahoofinance&tlnk=yf-261207-292hh4vx&.tsrc=rss",
-        "date": "Dec 07, 23:35",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Why GE Vernova Stock Got Mashed on Monday",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/07/why-ge-vernova-stock-got-mashed-on-monday/?.tsrc=rss",
-        "date": "Dec 07, 23:27",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Bloomberg Intelligence Cut Its Neocloud Forecast 40%. Applied Digital Has $11 Billion Riding on CoreWeave",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/bloomberg-intelligence-cut-its-neocloud-forecast-40-applied-digital-has-11-billion-riding-on-coreweave?ref=yahoofinance&tlnk=yf-261207-593ppvjr&.tsrc=rss",
-        "date": "Dec 07, 23:20",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+        "date": "Dec 08, 03:11",
         "sentiment": "negative"
+      },
+      {
+        "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut?.tsrc=rss",
+        "date": "Dec 08, 03:03",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Why one Nvidia bull keeps less tech than the S&P 500",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/why-one-nvidia-bull-keeps-less-tech-than-the-sp-500?.tsrc=rss",
+        "date": "Dec 08, 02:57",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Asian stocks mostly rise after two-day drop but AI worries linger",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
+        "date": "Dec 08, 02:56",
+        "sentiment": "neutral"
       }
     ],
     "AMD": [
+      {
+        "title": "Jensen Huang\u2019s Nvidia Stake Has Lost $81 Billion Since October. He Hasn\u2019t Sold a Share on the Market Since March",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/jensen-huangs-nvidia-stake-has-lost-82-billion-since-october-he-hasnt-sold-a-share-on-the-market-since-march?ref=yahoofinance&tlnk=yf-261207-q3j9jmp9&.tsrc=rss",
+        "date": "Dec 08, 00:50",
+        "sentiment": "neutral"
+      },
       {
         "title": "Hewlett Packard Enterprise (HPE) Unveils Sovereign Cloud Push And New AI Infrastructure Tie Up",
         "summary": "",
@@ -124,24 +132,40 @@
         "url": "https://finance.yahoo.com/m/7fc976cc-c8a6-3716-a532-ecac1b03bd8a/semiconductor-stocks-in.html?.tsrc=rss",
         "date": "Dec 07, 21:10",
         "sentiment": "negative"
-      },
-      {
-        "title": "Can Advanced Micro Devices (AMD) Turn Its Helios Rollout Into Sustained Sales?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-turn-202247878.html?.tsrc=rss",
-        "date": "Dec 07, 20:22",
-        "sentiment": "neutral"
       }
     ],
     "MU": [
       {
-        "title": "Dow Jones Futures Fall After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "title": "Micron's big run hits a surprising speed bump",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-fall-after.html?.tsrc=rss",
-        "date": "Dec 08, 00:25",
+        "url": "https://www.thestreet.com/investing/stocks/micron-big-run-hits-surprising-speed-bump?.tsrc=rss",
+        "date": "Dec 08, 03:33",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "SanDisk (SNDK) Lost its Steam. Here\u2019s What to Expect in The Next Few Months",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html?.tsrc=rss",
+        "date": "Dec 08, 03:32",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Dow Jones Futures: Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures%3A-nasdaq.html?.tsrc=rss",
+        "date": "Dec 08, 03:11",
         "sentiment": "negative"
+      },
+      {
+        "title": "Micron Stock And Korean AI Chip Leaders Linked To Premium Memory Demand",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/micron-stock-korean-ai-chip-011017050.html?.tsrc=rss",
+        "date": "Dec 08, 01:10",
+        "sentiment": "neutral"
       },
       {
         "title": "Micron Is Up 138% in 2026 but 46% Off Its June High: Take Profits, or Buy More?",
@@ -174,33 +198,17 @@
         "url": "https://finance.yahoo.com/video/wall-street-is-sorting-the-ai-trade-by-who-can-pay-for-it-222210093.html?.tsrc=rss",
         "date": "Dec 07, 22:22",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Here's Why Micron Stock Fell Today",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/07/here-is-why-micron-stock-fell-today/?.tsrc=rss",
-        "date": "Dec 07, 22:21",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slide-nvidia-221125418.html?.tsrc=rss",
-        "date": "Dec 07, 22:11",
-        "sentiment": "positive"
-      },
-      {
-        "title": "A Global Index Alternative For S&P 500 Heavy Investors",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://cdn.jwplayer.com/previews/W159zxK2?.tsrc=rss",
-        "date": "Dec 07, 21:49",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
+      {
+        "title": "NVDA Dips 14% In December: Nvidia Lawyer Reveals Chipmaker Did Not Inform OEMs After Blacklisting Megaspeed, Blocked Some Super Micro Deals",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-dips-14-in-december-nvidia-lawyer-reveals-chipmaker-did-not-inform-oe-ms-after-blacklisting-megaspeed-blocked-some-super-micro-deals/cN50Jj0R9u9?.tsrc=rss",
+        "date": "Dec 08, 02:43",
+        "sentiment": "positive"
+      },
       {
         "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
         "summary": "",
@@ -256,14 +264,6 @@
         "url": "https://www.proactiveinvestors.com/companies/news/1103068/nvidia-misses-filing-deadline-as-investigation-widens-1103068.html?.tsrc=rss",
         "date": "Dec 07, 13:53",
         "sentiment": "negative"
-      },
-      {
-        "title": "Taiwan Works With the US to Probe AI Servers Bound for China. Who\u2019s Exposed",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/07/taiwan-works-with-the-us-to-probe-ai-servers-bound-for-china-whos-exposed/?.tsrc=rss",
-        "date": "Dec 07, 12:48",
-        "sentiment": "neutral"
       }
     ],
     "CENX": [],
@@ -345,6 +345,14 @@
     ],
     "ASML": [
       {
+        "title": "Memory Prices Could Fall in 2028, but These Two Chip Equipment Stocks Could Keep Growing",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/07/memory-prices-could-fall-in-2028-but-these-two-chip-equipment-stocks-could-keep-growing/?.tsrc=rss",
+        "date": "Dec 08, 01:07",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Bernstein Says Micron\u2019s DRAM Is Trending Less Favorably. Lam Research Got 16% of Its Fiscal 2026 Revenue From Micron",
         "summary": "",
         "source": "Yahoo Finance",
@@ -398,14 +406,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/technology/articles/dutch-trade-minister-heads-washington-141512485.html?.tsrc=rss",
         "date": "Dec 07, 14:15",
-        "sentiment": "positive"
-      },
-      {
-        "title": "ASML reports transactions under its current share buyback program",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-reports-transactions-under-current-130000882.html?.tsrc=rss",
-        "date": "Dec 07, 13:00",
         "sentiment": "positive"
       }
     ],
@@ -510,6 +510,14 @@
       }
     ],
     "NST.AX": [
+      {
+        "title": "Northern Star rejects Gold Fields\u2019 sweetened $25.9 bln takeover bid",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-rejects-gold-fields-020538742.html?.tsrc=rss",
+        "date": "Dec 08, 02:05",
+        "sentiment": "neutral"
+      },
       {
         "title": "Northern Star jumps to near three-week high after revised Gold Fields offer",
         "summary": "",
@@ -665,6 +673,14 @@
     ],
     "AAPL": [
       {
+        "title": "Bitcoin Is The 'King Of Comebacks' After 7 Major Crashes \u2013 AAPL, AMZN Also Make The List, Says Eric Balchunas",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-is-the-king-of-comebacks-after-7-major-crashes-aapl-amzn-also-make-the-list-says-eric-balchunas/cN50JB4R9uB?.tsrc=rss",
+        "date": "Dec 08, 02:33",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Apple Stock Is Expensive. Don\u2019t Sell It.",
         "summary": "",
         "source": "Yahoo Finance",
@@ -686,6 +702,14 @@
         "source": "Yahoo Finance",
         "url": "https://www.mediapost.com/publications/article/419931/brave-sues-google-over-alleged-antitrust-violation.html?.tsrc=rss",
         "date": "Dec 07, 20:19",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Remembering Warren Buffett: 2 of the Oracle of Omaha\u2019s Greatest Stock Picks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.barchart.com/story/news/9174463/remembering-warren-buffett-2-of-the-oracle-of-omahas-greatest-stock-picks?.tsrc=rss",
+        "date": "Dec 07, 20:05",
         "sentiment": "neutral"
       },
       {
@@ -711,25 +735,17 @@
         "url": "https://finance.yahoo.com/markets/article/one-of-americas-biggest-billboard-buyers-has-plans-to-spend-700-million-on-ads-next-year-192757286.html?.tsrc=rss",
         "date": "Dec 07, 19:27",
         "sentiment": "positive"
-      },
-      {
-        "title": "Apple Stocks Rise 1.25% as Evercore ISI Brands It a Super Staple",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-25-191049825.html?.tsrc=rss",
-        "date": "Dec 07, 19:10",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
-        "date": "Dec 07, 19:05",
-        "sentiment": "positive"
       }
     ],
     "GOOGL": [
+      {
+        "title": "The Most Powerful AI Models Are Now Free for Gen Z Jobseekers on dearCC",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/most-powerful-ai-models-now-014100527.html?.tsrc=rss",
+        "date": "Dec 08, 01:41",
+        "sentiment": "neutral"
+      },
       {
         "title": "Amazon favored to build UK\u2019s biggest data center in Teesside- ITV",
         "summary": "",
@@ -785,14 +801,6 @@
         "url": "https://finance.yahoo.com/video/what-vances-call-for-stronger-export-controls-could-mean-for-open-source-ai-214054553.html?.tsrc=rss",
         "date": "Dec 07, 21:40",
         "sentiment": "positive"
-      },
-      {
-        "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/wall-street-is-getting-pickier-about-the-ai-build-out-heres-how-213821210.html?.tsrc=rss",
-        "date": "Dec 07, 21:38",
-        "sentiment": "neutral"
       }
     ],
     "AMSC": [],
