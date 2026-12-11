@@ -1,71 +1,71 @@
 {
-  "lastUpdated": "04:34 AM",
+  "lastUpdated": "07:13 AM",
   "date": "Friday, December 11, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+        "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
-        "date": "Dec 11, 04:04",
+        "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html?.tsrc=rss",
+        "date": "Dec 11, 06:56",
         "sentiment": "negative"
       },
       {
-        "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+        "title": "Your ETF Is Shutting Down -- What Happens to Your Shares and Your Money?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html?.tsrc=rss",
-        "date": "Dec 11, 03:46",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Tech\u2019s Forward Earnings Estimates Topped 90% Growth, \u201cWhich We Have Just Never Seen Before,\u201d Says Schwab\u2019s Gordon. Can Nvidia Deliver?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h&.tsrc=rss",
-        "date": "Dec 11, 03:40",
-        "sentiment": "positive"
-      },
-      {
-        "title": "As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/?.tsrc=rss",
-        "date": "Dec 11, 03:21",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Tesla Stock Dropped After the SpaceX Merger Was Called Off. It's Still Overvalued.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/10/tesla-stock-dropped-after-the-spacex-merger-was-called-off-it-s-still-overvalued/?.tsrc=rss",
-        "date": "Dec 11, 03:20",
+        "url": "https://www.fool.com/retirement/2026/12/11/your-etf-is-shutting-down-what-happens-to-your-shares-and-your-money/?.tsrc=rss",
+        "date": "Dec 11, 06:50",
         "sentiment": "negative"
       },
       {
-        "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+        "title": "Could Investing $10,000 in Nvidia Stock in December Make You $100,000 Over the Next Decade?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html?.tsrc=rss",
-        "date": "Dec 11, 02:45",
+        "url": "https://www.fool.com/investing/2026/12/11/could-investing-10-000-in-nvidia-stock-in-december-make-you-100-000-over-the-next-decade/?.tsrc=rss",
+        "date": "Dec 11, 06:27",
         "sentiment": "neutral"
       },
       {
-        "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
+        "title": "Nvidia shares test post-Huang departure lows as AI fears mount",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-linked-megaspeed-says-chinese-020710192.html?.tsrc=rss",
-        "date": "Dec 11, 02:07",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-test-post-huang-062136066.html?.tsrc=rss",
+        "date": "Dec 11, 06:21",
         "sentiment": "neutral"
       },
       {
-        "title": "Palantir's Karp Pitches Sovereign AI, Says Closed Models Learn From Customers",
+        "title": "If Silver Gets Back to Its January High, Here's What a $5,000 Investment Today Would Be Worth",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://beincrypto.com/alex-karp-sovereign-ai-closed-models/?.tsrc=rss",
-        "date": "Dec 11, 02:04",
+        "url": "https://www.fool.com/investing/2026/12/11/if-silver-gets-back-to-its-january-high-here-s-what-a-usd5-000-investment-today-would-be-worth/?.tsrc=rss",
+        "date": "Dec 11, 06:01",
         "sentiment": "neutral"
+      },
+      {
+        "title": "If the Stock Market Crashes Again, History Shows How Fast Investors Who Kept Buying Got Back to Even",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/11/if-the-stock-market-crashes-again-history-shows-how-fast-investors-who-kept-buying-got-back-to-even/?.tsrc=rss",
+        "date": "Dec 11, 06:01",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Asian chip stocks tumble as fresh AI fears deepen technology selloff",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/asian-chip-stocks-tumble-fresh-055042532.html?.tsrc=rss",
+        "date": "Dec 11, 05:50",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Passport Portfolio: US Markets Tumble Amid Tech Selloff, Asian Stocks Trail Wall Street Losses",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/spy-qqq-dia-asian-markets-tech-selloff-china-holds/cN5FzBhR9Up?.tsrc=rss",
+        "date": "Dec 11, 05:24",
+        "sentiment": "negative"
       }
     ],
     "AMD": [
@@ -202,6 +202,14 @@
     ],
     "SMCI": [
       {
+        "title": "Supermicro Unifies DCBBS Proactive Services with SuperCloud Software Suite and AI-Driven Operations to Deliver Guaranteed 99.9% GPU and AI Infrastructure Uptime",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/supermicro-unifies-dcbbs-proactive-services-054700044.html?.tsrc=rss",
+        "date": "Dec 11, 05:47",
+        "sentiment": "positive"
+      },
+      {
         "title": "/C O R R E C T I O N - Super Micro Computer, Inc./",
         "summary": "",
         "source": "Yahoo Finance",
@@ -255,14 +263,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/m/9a09b129-f4ba-3028-8341-20cabe6244bb/nvidia-stock-is-a-hair-from.html?.tsrc=rss",
         "date": "Dec 10, 20:40",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html?.tsrc=rss",
-        "date": "Dec 10, 18:55",
         "sentiment": "neutral"
       }
     ],
@@ -763,6 +763,22 @@
     ],
     "GOOGL": [
       {
+        "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html?.tsrc=rss",
+        "date": "Dec 11, 06:23",
+        "sentiment": "positive"
+      },
+      {
+        "title": "'Broke This Promise': Google Engineer Quits After 14 Years Over Abandoned Pledge on AI Weapons Ban",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/broke-promise-google-engineer-quits-045855684.html?.tsrc=rss",
+        "date": "Dec 11, 04:58",
+        "sentiment": "neutral"
+      },
+      {
         "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
         "summary": "",
         "source": "Yahoo Finance",
@@ -808,22 +824,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214505524.html?.tsrc=rss",
         "date": "Dec 10, 21:45",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/terawulf-sinks-9-applied-digital-down-11-as-nvidia-flags-funding-risks-for-neocloud-partners?ref=yahoofinance&tlnk=yf-261210-mrcj56hr&.tsrc=rss",
-        "date": "Dec 10, 21:43",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/googles-smart-glasses-worthy-rival-214053598.html?.tsrc=rss",
-        "date": "Dec 10, 21:40",
         "sentiment": "neutral"
       }
     ],
