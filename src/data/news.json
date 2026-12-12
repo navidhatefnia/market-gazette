@@ -1,8 +1,32 @@
 {
-  "lastUpdated": "04:25 AM",
+  "lastUpdated": "07:09 AM",
   "date": "Saturday, December 12, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/nvidia-is-still-down-42-from-its-high-after-jensen-huang-s-testimony-in-congress-here-s-what-i-m-doing-before-2027/?.tsrc=rss",
+        "date": "Dec 12, 06:20",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss",
+        "date": "Dec 12, 05:57",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles?.tsrc=rss",
+        "date": "Dec 12, 04:33",
+        "sentiment": "positive"
+      },
       {
         "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
         "summary": "",
@@ -42,30 +66,6 @@
         "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
         "date": "Dec 11, 23:52",
         "sentiment": "positive"
-      },
-      {
-        "title": "Stock Market Ups and Downs \u2014 Plus 10 Black Friday Stock Picks",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/11/stock-market-ups-and-downs-plus-10-black-friday-stock-picks/?.tsrc=rss",
-        "date": "Dec 11, 23:50",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
-        "date": "Dec 11, 23:34",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Elon Musk Warns AI Debt Crisis Is \u2018Already Here\u2019 as Neoclouds Struggle to Fund Data Center Buildout: \u2018If Even Meta, Who Has Niagara Falls\u2026\u2019",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-warns-ai-debt-233007481.html?.tsrc=rss",
-        "date": "Dec 11, 23:30",
-        "sentiment": "negative"
       }
     ],
     "AMD": [
@@ -136,6 +136,14 @@
     ],
     "MU": [
       {
+        "title": "Micron Just Grabbed the Lead in Automotive Memory. Are the Cyclical Fears Overdone?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/micron-just-grabbed-the-lead-in-automotive-chips-are-the-cyclical-fears-overdone/?.tsrc=rss",
+        "date": "Dec 12, 06:20",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Investing.com\u2019s stocks to watch in the week ahead: December 14\u201318, 2026",
         "summary": "",
         "source": "Yahoo Finance",
@@ -189,14 +197,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.kiplinger.com/investing/stocks/stocks-are-mixed-despite-crude-oils-collapse-stock-market-today?.tsrc=rss",
         "date": "Dec 11, 21:14",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein\u2019s Memory Peak Call Looks Early",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/samsung-reportedly-lifted-q4-dram-contract-prices-about-20-bernsteins-memory-peak-call-looks-early?ref=yahoofinance&tlnk=yf-261211-qrf84c6f&.tsrc=rss",
-        "date": "Dec 11, 20:21",
         "sentiment": "neutral"
       }
     ],
@@ -494,6 +494,22 @@
     ],
     "PLTR": [
       {
+        "title": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Compliance Project",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/crypto/articles/circle-internet-group-crcl-becomes-051716789.html?.tsrc=rss",
+        "date": "Dec 12, 05:17",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles?.tsrc=rss",
+        "date": "Dec 12, 04:33",
+        "sentiment": "positive"
+      },
+      {
         "title": "Palantir's Stock Is Flat in 2026. Is It a Buy for 2027?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -540,22 +556,6 @@
         "url": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures%3A-what-to-do.html?.tsrc=rss",
         "date": "Dec 11, 13:11",
         "sentiment": "negative"
-      },
-      {
-        "title": "Palantir CEO Alex Karp on Nvidia\u2019s Jensen Huang: \u201cThe Titan of This Industry for Decades\u201d",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/11/palantir-ceo-alex-karp-on-nvidias-jensen-huang-the-titan-of-this-industry-for-decades/?.tsrc=rss",
-        "date": "Dec 11, 12:43",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Palantir CEO Sounds AI Alarm, Calls Model Monopoly 'Disastrous' for America",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-ceo-sounds-ai-alarm-105641969.html?.tsrc=rss",
-        "date": "Dec 11, 10:56",
-        "sentiment": "neutral"
       }
     ],
     "NST.AX": [
@@ -706,6 +706,14 @@
     ],
     "AAPL": [
       {
+        "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss",
+        "date": "Dec 12, 05:57",
+        "sentiment": "positive"
+      },
+      {
         "title": "Why Hair Dryers Were Key to a $2.5B Nvidia Chip-Smuggling Ring",
         "summary": "",
         "source": "Yahoo Finance",
@@ -760,17 +768,17 @@
         "url": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss",
         "date": "Dec 11, 19:33",
         "sentiment": "negative"
-      },
-      {
-        "title": "Apple\u2019s Siri settlement isn\u2019t the only payout closing soon\u2014here are 6 more big ones you might qualify for",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/small-business/articles/apple-siri-settlement-isn-t-185411263.html?.tsrc=rss",
-        "date": "Dec 11, 18:54",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss",
+        "date": "Dec 12, 05:57",
+        "sentiment": "positive"
+      },
       {
         "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
         "summary": "",
@@ -826,14 +834,6 @@
         "url": "https://finance.yahoo.com/video/us-shouldnt-have-to-choose-between-ai-safety--competition-fmr-assistant-ag-212555152.html?.tsrc=rss",
         "date": "Dec 11, 21:25",
         "sentiment": "neutral"
-      },
-      {
-        "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html?.tsrc=rss",
-        "date": "Dec 11, 21:22",
-        "sentiment": "positive"
       }
     ],
     "AMSC": [
