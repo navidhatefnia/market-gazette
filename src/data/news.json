@@ -1,8 +1,24 @@
 {
-  "lastUpdated": "07:09 AM",
+  "lastUpdated": "08:54 AM",
   "date": "Saturday, December 12, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "4 Dividend Stocks You Can Buy and Hold Forever",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/4-dividend-stocks-you-can-buy-and-hold-forever/?.tsrc=rss",
+        "date": "Dec 12, 07:24",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Nvidia Bull Says Huang\u2019s Return Could Cement Company\u2019s AI Lead Despite \u2018Lapses In Judgment\u2019 \u2014 \u2018Jensen 2.0\u2019",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-bull-jensen-huang-return-cemend-nvidia-ai-lead/cN5q77QR9z7?.tsrc=rss",
+        "date": "Dec 12, 07:09",
+        "sentiment": "neutral"
+      },
       {
         "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027.",
         "summary": "",
@@ -50,22 +66,6 @@
         "url": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/?.tsrc=rss",
         "date": "Dec 12, 00:07",
         "sentiment": "negative"
-      },
-      {
-        "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls?.tsrc=rss",
-        "date": "Dec 12, 00:00",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
-        "date": "Dec 11, 23:52",
-        "sentiment": "positive"
       }
     ],
     "AMD": [
