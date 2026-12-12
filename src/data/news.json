@@ -1,8 +1,56 @@
 {
-  "lastUpdated": "08:54 AM",
+  "lastUpdated": "10:14 AM",
   "date": "Saturday, December 12, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Here's How Much You Need to Save to Max Out Your IRA and 401(k) in 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/retirement/2026/12/12/here-s-how-much-you-need-to-save-to-max-out-your-ira-and-401-k-in-2027/?.tsrc=rss",
+        "date": "Dec 12, 09:37",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Cathie Wood Goes Bargain Hunting: 3 AI Stocks She\u2019s Buying Before the New Year.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/cathie-wood-goes-bargain-hunting-3-ai-stocks-she-s-buying-before-the-new-year/?.tsrc=rss",
+        "date": "Dec 12, 09:30",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Is UiPath Stock a Buy for 2027?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/is-uipath-stock-a-buy-for-2027/?.tsrc=rss",
+        "date": "Dec 12, 09:28",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Southwest Is About to Get Its First 737 MAX 7 After Years of Delays. Here's Why That 1 Delivery Matters So Much for Boeing Stock.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/southwest-is-about-to-get-its-first-737-max-7-after-years-of-delays-heres-why-that-1-delivery-matters-so-much-for-boeing-stock/?.tsrc=rss",
+        "date": "Dec 12, 09:26",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Intel Stock Has Moved 7% or More in a Day 40 Times in 2026. Here's How Big a Position I Think Makes Sense.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/intel-stock-has-moved-7-or-more-in-a-day-40-times-in-2026-here-s-how-big-a-position-i-think-makes-sense/?.tsrc=rss",
+        "date": "Dec 12, 09:01",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g&.tsrc=rss",
+        "date": "Dec 12, 08:36",
+        "sentiment": "neutral"
+      },
       {
         "title": "4 Dividend Stocks You Can Buy and Hold Forever",
         "summary": "",
@@ -18,54 +66,6 @@
         "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-bull-jensen-huang-return-cemend-nvidia-ai-lead/cN5q77QR9z7?.tsrc=rss",
         "date": "Dec 12, 07:09",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia Is Still Down 42% From Its High After Jensen Huang's Testimony in Congress. Here's What I'm Doing Before 2027.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/12/nvidia-is-still-down-42-from-its-high-after-jensen-huang-s-testimony-in-congress-here-s-what-i-m-doing-before-2027/?.tsrc=rss",
-        "date": "Dec 12, 06:20",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss",
-        "date": "Dec 12, 05:57",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles?.tsrc=rss",
-        "date": "Dec 12, 04:33",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/11/elon-musk-broke-his-silence-on-the-failed-tesla-spacex-merger-with-a-9-word-joke-shareholders-of-both-stocks-shouldn-t-laugh-it-off/?.tsrc=rss",
-        "date": "Dec 12, 03:35",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Review & Preview: Baby Bounce",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/4ece2b20-e605-3106-be9d-2ddda54a8dc9/review-%26-preview%3A-baby-bounce.html?.tsrc=rss",
-        "date": "Dec 12, 00:55",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Brad Gerstner Says Nvidia Is Trading at Under 10 Times Earnings After Its Latest Selloff",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/11/brad-gerstner-says-nvidia-is-trading-at-under-10-times-earnings-after-its-latest-selloff/?.tsrc=rss",
-        "date": "Dec 12, 00:07",
-        "sentiment": "negative"
       }
     ],
     "AMD": [
@@ -706,6 +706,14 @@
     ],
     "AAPL": [
       {
+        "title": "Apple Is Up 29% So Far This Year. Is It a Buy Heading Into 2027?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/12/apple-is-up-29-this-year-is-it-a-buy-heading-into-2027/?.tsrc=rss",
+        "date": "Dec 12, 09:35",
+        "sentiment": "positive"
+      },
+      {
         "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
         "summary": "",
         "source": "Yahoo Finance",
@@ -760,17 +768,17 @@
         "url": "https://www.thestreet.com/investing/amazon-makes-bold-move-that-could-change-how-you-use-alexa?.tsrc=rss",
         "date": "Dec 11, 20:37",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Goldman Sachs Sells a Four-Factor Stock ETF for 0.09%, About What SPY Charges for the Plain S&P 500",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/etf/2026/12/11/goldman-sachs-sells-a-four-factor-stock-etf-for-0-09-about-what-spy-charges-for-the-plain-sp-500/?.tsrc=rss",
-        "date": "Dec 11, 19:33",
-        "sentiment": "negative"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Opinion: \u201cThe Best Days of the AI Trade Are Now in the Rearview Mirror.\u201d Nvidia Holders, Brace Yourselves",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/opinion-the-best-days-of-the-ai-trade-are-now-in-the-rearview-mirror-nvidia-holders-brace-yourselves?ref=yahoofinance&tlnk=yf-261212-xxm2gm7g&.tsrc=rss",
+        "date": "Dec 12, 08:36",
+        "sentiment": "neutral"
+      },
       {
         "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 \u2014 Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
         "summary": "",
@@ -778,6 +786,14 @@
         "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI?.tsrc=rss",
         "date": "Dec 12, 05:57",
         "sentiment": "positive"
+      },
+      {
+        "title": "Alphabet Will \u201cDo Well if AI Decelerates\u201d Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/alphabet-will-do-well-if-ai-decelerates-too-per-gil-luria-its-negative-free-cash-flow-explains-why?ref=yahoofinance&tlnk=yf-261212-h66j28jf&.tsrc=rss",
+        "date": "Dec 12, 03:15",
+        "sentiment": "negative"
       },
       {
         "title": "Shopify (SHOP) Just Scored a Major Win From These Twin Catalysts",
@@ -818,22 +834,6 @@
         "url": "https://finance.yahoo.com/video/anthropic-is-winning-as-cracks-emerge-in-the-ai-boom-221310396.html?.tsrc=rss",
         "date": "Dec 11, 22:13",
         "sentiment": "positive"
-      },
-      {
-        "title": "The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/19a59a98-90db-32f2-88e4-f5f134dce21a/the-ai-race-needs-cash%2C-and.html?.tsrc=rss",
-        "date": "Dec 11, 21:38",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "US shouldn't have to choose between AI safety & competition: Fmr. assistant AG",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/us-shouldnt-have-to-choose-between-ai-safety--competition-fmr-assistant-ag-212555152.html?.tsrc=rss",
-        "date": "Dec 11, 21:25",
-        "sentiment": "neutral"
       }
     ],
     "AMSC": [
