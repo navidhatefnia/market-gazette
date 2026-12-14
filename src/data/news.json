@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "11:59 PM",
-  "date": "Sunday, December 13, 2026",
+  "lastUpdated": "02:35 AM",
+  "date": "Monday, December 14, 2026",
   "news": {
     "NVDA": [
       {
@@ -8,67 +8,75 @@
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
-        "date": "Dec 13, 23:56",
+        "date": "Dec 14, 02:15",
         "sentiment": "positive"
       },
       {
-        "title": "Opinion: \u201cThe U.S. Economy Is Basically an AI Economy,\u201d per a CNBC Guest. Nvidia\u2019s Slide Is Everyone\u2019s Problem Now",
+        "title": "TSLA, GME, NVDA, AVGO, LULU: Why Retail Traders Couldn\u2019t Take Their Eyes Off These Stocks Last Week",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/opinion-the-u-s-economy-is-basically-an-ai-economy-per-a-cnbc-guest-nvidias-slide-is-everyones-problem-now?ref=yahoofinance&tlnk=yf-261213-qw927xqg&.tsrc=rss",
-        "date": "Dec 13, 23:27",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tsla-gme-nvda-avgo-lulu-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5vhWcR9C2?.tsrc=rss",
+        "date": "Dec 14, 02:04",
         "sentiment": "neutral"
       },
       {
-        "title": "Stock Futures Are Rising Ahead of Oracle, Micron Earnings",
+        "title": "5-star analyst revamps Nvidia target, warns stock hasn\u2019t bottomed",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/cb3d07fb-f643-30da-9117-f21890cff1fe/stock-futures-are-rising.html?.tsrc=rss",
-        "date": "Dec 13, 23:05",
+        "url": "https://www.thestreet.com/investing/stocks/stonex-cuts-nvidia-target-warns-stock-bottom?.tsrc=rss",
+        "date": "Dec 14, 02:03",
+        "sentiment": "negative"
+      },
+      {
+        "title": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-014057872.html?.tsrc=rss",
+        "date": "Dec 14, 01:40",
         "sentiment": "neutral"
       },
       {
-        "title": "The Market Says AI Capex Is \u201cBeing Downgraded for Next Year,\u201d per David Rosenberg. That Hits Growth and Nvidia",
+        "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/the-market-says-ai-capex-is-being-downgraded-for-next-year-per-david-rosenberg-that-hits-growth-and-nvidia?ref=yahoofinance&tlnk=yf-261213-xx69vfh8&.tsrc=rss",
-        "date": "Dec 13, 22:51",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Harsh: Jensen Huang Is \u201cthe Patient Zero for What Ails Nvidia,\u201d per Catherine Rampell. Nvidia\u2019s Board Has a Problem",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/harsh-jensen-huang-is-the-patient-zero-for-what-ails-nvidia-per-catherine-rampell-nvidias-board-has-a-problem?ref=yahoofinance&tlnk=yf-261213-xj39gx4h&.tsrc=rss",
-        "date": "Dec 13, 22:35",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/?.tsrc=rss",
-        "date": "Dec 13, 22:30",
+        "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "date": "Dec 14, 01:13",
         "sentiment": "positive"
       },
       {
-        "title": "Chamath Palihapitiya Warns Mortgage Rates Could Hit 9% if the Fed Keeps Raising Rates",
+        "title": "Could Nvidia Really Go to $0? My Honest Answer.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/13/chamath-palihapitiya-warns-mortgage-rates-could-hit-9-if-the-fed-keeps-raising-rates/?.tsrc=rss",
-        "date": "Dec 13, 22:07",
-        "sentiment": "negative"
+        "url": "https://www.fool.com/investing/2026/12/13/could-nvidia-really-go-to-usd0-my-honest-answer/?.tsrc=rss",
+        "date": "Dec 14, 01:07",
+        "sentiment": "neutral"
       },
       {
-        "title": "Cameco's Stock Price Has Dropped 52% From Its 52-Week High. The Next Contracts May Matter More Than the Last Ones.",
+        "title": "An Open-Model Ban Would \u201cCrater the Stock Market,\u201d Says Chamath Palihapitiya. Nvidia and Meta Have the Most to Lose",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/13/the-cameco-stock-price-has-dropped-52-from-its-52-week-high-the-next-contracts-may-matter-more-than-the-last-ones/?.tsrc=rss",
-        "date": "Dec 13, 22:05",
-        "sentiment": "negative"
+        "url": "https://www.tikr.com/blog/an-open-model-ban-would-crater-the-stock-market-says-chamath-palihapitiya-nvidia-and-meta-have-the-most-to-lose?ref=yahoofinance&tlnk=yf-261213-4gh8fjqm&.tsrc=rss",
+        "date": "Dec 14, 00:21",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/13/if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-id-build/?.tsrc=rss",
+        "date": "Dec 14, 00:20",
+        "sentiment": "neutral"
       }
     ],
     "AMD": [
+      {
+        "title": "Jim Cramer sends a strong signal to Intel stock investors",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/stocks/jim-cramer-sends-a-strong-signal-to-intel-stock-investors?.tsrc=rss",
+        "date": "Dec 14, 00:17",
+        "sentiment": "positive"
+      },
       {
         "title": "Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.",
         "summary": "",
@@ -124,14 +132,6 @@
         "url": "https://www.tikr.com/blog/musk-touts-grok-build-as-amd-cuts-a-month-of-work-to-a-week-thats-good-news-for-spacex?ref=yahoofinance&tlnk=yf-261212-5x6cpvg8&.tsrc=rss",
         "date": "Dec 12, 19:20",
         "sentiment": "negative"
-      },
-      {
-        "title": "Forget Microsoft: AMD Has More to Lose if OpenAI Is \u201cthe WeWork of AI\u201d",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/forget-microsoft-amd-has-more-to-lose-if-openai-is-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261212-422487wr&.tsrc=rss",
-        "date": "Dec 12, 15:26",
-        "sentiment": "neutral"
       }
     ],
     "MU": [
@@ -140,7 +140,7 @@
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise%3A-can.html?.tsrc=rss",
-        "date": "Dec 13, 23:56",
+        "date": "Dec 14, 02:15",
         "sentiment": "positive"
       },
       {
@@ -176,6 +176,14 @@
         "sentiment": "neutral"
       },
       {
+        "title": "AI Spending, Triple Withing and Other Key Things to Watch this Week",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.barchart.com/story/news/9266339/ai-spending-triple-withing-and-other-key-things-to-watch-this-week?.tsrc=rss",
+        "date": "Dec 13, 18:00",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Sandisk\u2019s CEO Reports \u201c1,700% Year-Over-Year Growth\u201d in Data Center. Memory Peak? Not Here",
         "summary": "",
         "source": "Yahoo Finance",
@@ -189,14 +197,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now?.tsrc=rss",
         "date": "Dec 13, 16:33",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "\u201cMore DRAM per Server, More NAND per Server.\u201d Units May Be Down, But Micron and Sandisk Still Win",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/more-dram-per-server-more-nand-per-server-units-may-be-down-but-micron-and-sandisk-still-win?ref=yahoofinance&tlnk=yf-261213-rwf2gq34&.tsrc=rss",
-        "date": "Dec 13, 16:06",
         "sentiment": "neutral"
       }
     ],
@@ -510,6 +510,14 @@
     ],
     "PLTR": [
       {
+        "title": "Will Palantir Be Paying a Dividend in 5 Years?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/13/will-palantir-be-paying-a-dividend-in-5-years/?.tsrc=rss",
+        "date": "Dec 14, 00:12",
+        "sentiment": "neutral"
+      },
+      {
         "title": "IBM Stock And 2 AI Software Leaders Built for Stricter AI Safety Rules",
         "summary": "",
         "source": "Yahoo Finance",
@@ -563,14 +571,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.tikr.com/blog/palantir-has-the-best-financials-of-any-company-in-the-market-says-ceo-alex-karp-is-he-right?ref=yahoofinance&tlnk=yf-261212-fr5fj2x3&.tsrc=rss",
         "date": "Dec 12, 16:35",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "\u201cIt\u2019s Crazy Important That Nvidia Works,\u201d Says Palantir\u2019s Alex Karp. Nvidia\u2019s Open Models Are a Big Reason Why",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/its-crazy-important-that-nvidia-works-says-palantirs-alex-karp-nvidias-open-models-are-a-big-reason-why?ref=yahoofinance&tlnk=yf-261212-2j4h7pr7&.tsrc=rss",
-        "date": "Dec 12, 12:20",
         "sentiment": "neutral"
       }
     ],
@@ -692,14 +692,6 @@
         "url": "https://247wallst.com/personal-finance/2026/12/10/the-landlords-of-the-gold-rush-how-royalty-companies-collect-on-gold-without-running-a-single-mine/?.tsrc=rss",
         "date": "Dec 10, 15:00",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Royal Gold Clears $1.2 Billion Debt, Eyes New Mining Investments",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.marketbeat.com/instant-alerts/event-royal-gold-clears-12-billion-debt-eyes-new-mining-investments-2026-12-06/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "date": "Dec 07, 01:12",
-        "sentiment": "neutral"
       }
     ],
     "USAU": [
@@ -713,6 +705,22 @@
       }
     ],
     "AAPL": [
+      {
+        "title": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/charts/2026/12/13/apple-vs-intel-here-s-what-revenue-trends-tell-investors-about-these-tech-giants/?.tsrc=rss",
+        "date": "Dec 14, 02:06",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Jim Cramer Says Investors Should Fear Losing Their Gains More Than Paying Taxes",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/13/jim-cramer-says-investors-should-fear-losing-their-gains-more-than-paying-taxes/?.tsrc=rss",
+        "date": "Dec 14, 00:07",
+        "sentiment": "positive"
+      },
       {
         "title": "Why Wall Street Sees Just 1.3% Upside in Apple's Largest-Ever Product Cycle",
         "summary": "",
@@ -760,25 +768,25 @@
         "url": "https://www.fool.com/investing/2026/12/13/prediction-alphabet-will-pass-apple-as-the-worlds-most-valuable-company-by-this-date/?.tsrc=rss",
         "date": "Dec 13, 14:26",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Meta\u2019s Muse Is No. 1 \u201cAcross All 27 EU Countries.\u201d Here\u2019s What It Means for Meta\u2019s Margins",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/metas-muse-is-no-1-across-all-27-eu-countries-heres-what-it-means-for-metas-margins?ref=yahoofinance&tlnk=yf-261213-749x62cw&.tsrc=rss",
-        "date": "Dec 13, 14:05",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/13/apple-stock-price-end-2027-wall-street-hint-it-may-shock-you/?.tsrc=rss",
-        "date": "Dec 13, 14:05",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Snowflake Stock and 2 AI Giants Facing a Stronger US Dollar",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-stock-2-ai-giants-010822296.html?.tsrc=rss",
+        "date": "Dec 14, 01:08",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Australia Cyberassault Escalates With Origin Hack and More Leaks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/australia-cyberassault-escalates-origin-hack-232324907.html?.tsrc=rss",
+        "date": "Dec 13, 23:23",
+        "sentiment": "neutral"
+      },
       {
         "title": "TeraWulf Wins From Nscale\u2019s Anthropic Pause: Its $19 Billion Lease Has a Backstop",
         "summary": "",
@@ -825,22 +833,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.beet.tv/2026/12/more-revenue-not-more-15s-googles-sandhu-on-streamings-ad-load-puzzle.html?.tsrc=rss",
         "date": "Dec 13, 16:48",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Alphabet vs. Meta Platforms: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/coverage/better-buy/2026/12/13/alphabet-vs-meta-platforms-which-artificial-intelligence-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-        "date": "Dec 13, 16:33",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Happy Holidays! Fuel prices are diving \u2014 for now",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now?.tsrc=rss",
-        "date": "Dec 13, 16:33",
         "sentiment": "neutral"
       }
     ],
