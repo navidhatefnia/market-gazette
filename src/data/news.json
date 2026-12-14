@@ -1,70 +1,70 @@
 {
-  "lastUpdated": "05:12 AM",
+  "lastUpdated": "07:07 AM",
   "date": "Monday, December 14, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Trump and Xi to meet in Florida on Tuesday as U.S.-China trade tensions persist",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/economy/policy/articles/trump-xi-meet-florida-tuesday-065258704.html?.tsrc=rss",
+        "date": "Dec 14, 06:52",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "If I Were Starting From Scratch at 25, Here's the 3-ETF Portfolio I'd Build",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/14/if-starting-from-scratch-at-25-3-etf-portfolio-id-build/?.tsrc=rss",
+        "date": "Dec 14, 06:51",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Arthur Hayes Says \u2018Bank Of Jensen Is Finished\u2019 \u2014 Warns Bitcoin Must Endure More Pain Before Next Rally",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-bank-of-jensen-is-finished-warns-bitcoin-more-pain-rally/cN5vZYKR9Cj?.tsrc=rss",
+        "date": "Dec 14, 06:39",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Beth Kindig Flags A \u2018Buying Spree\u2019 At NVDA\u2019s 13-Year Valuation Low \u2014 Nomura Sees 52% AI Chip Supply Surge In 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-buying-spree-nvda-13-year-valuation-low-nomura-ai-chip-supply-surge-2027/cN5vZXZR9C0?.tsrc=rss",
+        "date": "Dec 14, 06:26",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-evercore-cuts-price-target-060633174.html?.tsrc=rss",
+        "date": "Dec 14, 06:06",
+        "sentiment": "negative"
+      },
+      {
+        "title": "\u201cAbout a 70% Increase in Hyperscaler CapEx\u201d Means $1.6 Trillion, per Morgan Stanley. That\u2019s Still Great News for Nvidia",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/about-a-70-increase-in-hyperscaler-capex-means-1-6-trillion-per-morgan-stanley-thats-still-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-fc99qxjm&.tsrc=rss",
+        "date": "Dec 14, 05:46",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/14/ranking-the-magnificent-seven-by-upside-into-2027-here-s-where-nvidia-lands/?.tsrc=rss",
+        "date": "Dec 14, 05:25",
+        "sentiment": "positive"
+      },
       {
         "title": "\u201cA Lot of Things Down 50, 60, 70 Percent Since the Spring,\u201d per Jim Chanos. Is the Selloff Done?",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://www.tikr.com/blog/a-lot-of-things-down-50-60-70-percent-since-the-spring-per-jim-chanos-is-the-selloff-done?ref=yahoofinance&tlnk=yf-261213-6c9m2rq3&.tsrc=rss",
         "date": "Dec 14, 04:58",
-        "sentiment": "negative"
-      },
-      {
-        "title": "\u2018Big Short\u2019 Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang \u2014 But Says Too Soon To Call Bottom In NVDA Stock",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-doj-jensen-huang-too-soon-bottom-nvda-stock/cN5vSKER9CQ?.tsrc=rss",
-        "date": "Dec 14, 04:38",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "No AI Disruption: This Moat Stock Is Up 23% During the Nasdaq Correction",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/13/no-ai-disruption-this-moat-stock-is-up-23-during-the-nasdaq-correction/?.tsrc=rss",
-        "date": "Dec 14, 04:33",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/13/amazon-just-reiterated-its-plan-to-deploy-2-million-more-nvidia-gpus-here-s-what-i-think-of-nvidia-stock-now/?.tsrc=rss",
-        "date": "Dec 14, 04:33",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/this-technology-stock-has-been-a-big-winner-in-2026-even-as-the-sector-struggles-to-keep-up/cN5vSdQR9Cf?.tsrc=rss",
-        "date": "Dec 14, 04:25",
-        "sentiment": "positive"
-      },
-      {
-        "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss",
-        "date": "Dec 14, 04:15",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
-        "date": "Dec 14, 04:05",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data \u2014 VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss",
-        "date": "Dec 14, 03:24",
         "sentiment": "negative"
       }
     ],
@@ -706,6 +706,22 @@
     ],
     "AAPL": [
       {
+        "title": "Beth Kindig Flags A \u2018Buying Spree\u2019 At NVDA\u2019s 13-Year Valuation Low \u2014 Nomura Sees 52% AI Chip Supply Surge In 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/beth-kindig-buying-spree-nvda-13-year-valuation-low-nomura-ai-chip-supply-surge-2027/cN5vZXZR9C0?.tsrc=rss",
+        "date": "Dec 14, 06:26",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Apple Isn\u2019t Taking a \u2018Passive Role\u2019 in AI, Says John Ternus, but Is Siri Really \u2018Uniquely\u2019 Capable?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+        "date": "Dec 14, 05:27",
+        "sentiment": "neutral"
+      },
+      {
         "title": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
         "summary": "",
         "source": "Yahoo Finance",
@@ -752,25 +768,17 @@
         "url": "https://247wallst.com/investing/etf/2026/12/13/quals-quality-screen-left-52380-of-a-300000-position-on-the-table-against-ivv-over-10-years/?.tsrc=rss",
         "date": "Dec 13, 21:33",
         "sentiment": "positive"
-      },
-      {
-        "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
-        "date": "Dec 13, 17:47",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "If You Bought Jim Cramer\u2019s Picks 1 Year Ago Today, Here\u2019s What You\u2019d Have",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/bought-jim-cramer-picks-1-172055805.html?.tsrc=rss",
-        "date": "Dec 13, 17:20",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Apple Isn\u2019t Taking a \u2018Passive Role\u2019 in AI, Says John Ternus, but Is Siri Really \u2018Uniquely\u2019 Capable?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+        "date": "Dec 14, 05:27",
+        "sentiment": "neutral"
+      },
       {
         "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
         "summary": "",
@@ -826,14 +834,6 @@
         "url": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
         "date": "Dec 13, 17:47",
         "sentiment": "neutral"
-      },
-      {
-        "title": "\u201c92% of the Earnings Growth\u201d Comes Through 20 Names, per Rick Rieder. Nvidia Carries the Index; Microsoft Pays",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/92-of-the-earnings-growth-comes-through-20-names-per-rick-rieder-nvidia-carries-the-index-microsoft-pays?ref=yahoofinance&tlnk=yf-261213-q46p386x&.tsrc=rss",
-        "date": "Dec 13, 17:20",
-        "sentiment": "positive"
       }
     ],
     "AMSC": [
