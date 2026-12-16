@@ -1,8 +1,48 @@
 {
-  "lastUpdated": "03:51 AM",
+  "lastUpdated": "05:08 AM",
   "date": "Wednesday, December 16, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge \u2014 SPY, NVDA, QQQ, ANT In Focus",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-steep-market-loss-on-oil-plunge-spy-nvda-qqq-ant-in-focus/cN56xckRaR9?.tsrc=rss",
+        "date": "Dec 16, 04:50",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/4ab5ffdd-02e4-3c8f-b4ff-3aeb2c98834d/nvidia-stock%3A-hold-your.html?.tsrc=rss",
+        "date": "Dec 16, 04:30",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "http://www.intellinews.com/nvidia-freeze-hands-chinas-ai-chip-market-to-huawei-local-rivals/?.tsrc=rss",
+        "date": "Dec 16, 04:21",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
+        "date": "Dec 16, 04:09",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-dip-ai-concerns-040312597.html?.tsrc=rss",
+        "date": "Dec 16, 04:03",
+        "sentiment": "neutral"
+      },
       {
         "title": "Anthropic CEO has a warning for Jensen Huang and Mark Zuckerberg",
         "summary": "",
@@ -26,46 +66,6 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/good-buy-signal-ross-gerber-024211940.html?.tsrc=rss",
         "date": "Dec 16, 02:42",
         "sentiment": "positive"
-      },
-      {
-        "title": "Asian stocks extend selling as traders eye more rate hikes",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
-        "date": "Dec 16, 02:37",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Prediction: Nvidia Stock Will Recover Its October Record High by June 2028",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/15/prediction-nvidia-stock-will-recover-its-october-record-high-by-june-2028/?.tsrc=rss",
-        "date": "Dec 16, 02:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "NVDA Stock Drops To 20-Month Low: CEO Jensen Huang Reportedly Revealed More Affairs Than Previously Disclosed",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-drops-to-20-month-low-ceo-jensen-huang-reportedly-revealed-more-affairs-than-previously-disclosed/cN56tzyRaRP?.tsrc=rss",
-        "date": "Dec 16, 02:15",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/why-did-nvda-stla-usar-stocks-plunge-to-52-week-lows-today/cN56txpRaR2?.tsrc=rss",
-        "date": "Dec 16, 02:13",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Trump Says Jensen Huang Has \u2018Right\u2019 to Work for China if US Treats Him Badly Enough: \u2018Things Like That Can Happen\u2019",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-jensen-huang-china-020549127.html?.tsrc=rss",
-        "date": "Dec 16, 02:05",
-        "sentiment": "neutral"
       }
     ],
     "AMD": [
@@ -714,6 +714,14 @@
         "sentiment": "neutral"
       },
       {
+        "title": "Why Apple Stock Is Set to Deliver Solid Gains in 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.barchart.com/story/news/9299629/why-apple-stock-is-set-to-deliver-solid-gains-in-2027?.tsrc=rss",
+        "date": "Dec 15, 22:05",
+        "sentiment": "positive"
+      },
+      {
         "title": "Nvidia stock hits lowest level since May 2025",
         "summary": "",
         "source": "Yahoo Finance",
@@ -736,14 +744,6 @@
         "url": "https://finance.yahoo.com/video/why-the-creators-of-apple-ios-shortcuts-left-to-create-openais-skydive-213336900.html?.tsrc=rss",
         "date": "Dec 15, 21:33",
         "sentiment": "negative"
-      },
-      {
-        "title": "OpenAI's Skydive wows users: Watch the YF demo",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/openais-skydive-wows-users-watch-the-yf-demo-212301839.html?.tsrc=rss",
-        "date": "Dec 15, 21:23",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
@@ -804,12 +804,12 @@
         "sentiment": "positive"
       },
       {
-        "title": "Beyond Record IPOs: IFR\u2019s US Editor Stephen Lacey, Live at NYSE",
+        "title": "Why BNP Analysts Love Oracle Stock After Earnings",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-record-ipos-ifr-us-222844413.html?.tsrc=rss",
-        "date": "Dec 15, 22:28",
-        "sentiment": "positive"
+        "url": "https://www.barchart.com/story/news/9299963/why-bnp-analysts-love-oracle-stock-after-earnings?.tsrc=rss",
+        "date": "Dec 15, 22:33",
+        "sentiment": "neutral"
       }
     ],
     "AMSC": [
@@ -898,6 +898,14 @@
     ],
     "GLD": [
       {
+        "title": "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/personal-finance/2026/12/15/at-61-she-put-200000-into-gold-five-years-later-the-66-year-old-retiree-has-about-409000-about-89000-more-than-an-sp-500-fund-made/?.tsrc=rss",
+        "date": "Dec 16, 04:23",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Michael Burry Said Gold \u2018Will Serve Its Purpose. It Always Has.\u2019 $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500",
         "summary": "",
         "source": "Yahoo Finance",
@@ -951,14 +959,6 @@
         "source": "Yahoo Finance",
         "url": "https://247wallst.com/personal-finance/2026/12/14/he-diversifies-his-1-5-million-401k-five-ways-at-60-on-a-former-wall-street-traders-advice-it-will-trail-the-sp-500-in-every-bull-market-and-thats-the-whole-point/?.tsrc=rss",
         "date": "Dec 14, 22:04",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Gold Miners Promise More Bang Than Gold Itself. Retirees Should Know It Works in Both Directions.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/personal-finance/2026/12/14/gold-miners-promise-more-bang-than-gold-itself-retirees-should-know-it-works-in-both-directions/?.tsrc=rss",
-        "date": "Dec 14, 15:00",
         "sentiment": "neutral"
       }
     ]
