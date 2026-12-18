@@ -1,74 +1,90 @@
 {
-  "lastUpdated": "09:16 PM",
+  "lastUpdated": "10:59 PM",
   "date": "Friday, December 18, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Michael Burry sees new risk for Nvidia and Oracle stock",
+        "title": "Hedge Funds\u2019 5 Favorite Stocks Right Now",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/stocks/michael-burry-sees-new-risk-for-nvidia-and-oracle-stock?.tsrc=rss",
-        "date": "Dec 18, 21:07",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html?.tsrc=rss",
+        "date": "Dec 18, 22:37",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/?.tsrc=rss",
+        "date": "Dec 18, 22:33",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/?.tsrc=rss",
+        "date": "Dec 18, 22:23",
         "sentiment": "negative"
       },
       {
-        "title": "Nvidia\u2019s Board Talked With Trump Administration Before Reinstating Jensen Huang as CEO",
+        "title": "Anthropic Is Following SpaceX's Post-IPO Playbook. Investors Should Be Careful",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://firstformoney.com/nvidias-board-talked-with-trump-administration-before-reinstating-jensen-huang-as-ceo/?.tsrc=rss",
-        "date": "Dec 18, 20:58",
+        "url": "https://www.fool.com/investing/2026/12/18/anthropic-is-following-spacex-s-post-ipo-playbook-investors-should-be-careful/?.tsrc=rss",
+        "date": "Dec 18, 22:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Trump Brings Bessent, Lutnick In for \u2018Unity\u2019 Meeting Amid Feud",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/economy/policy/articles/trump-brings-bessent-lutnick-unity-221654911.html?.tsrc=rss",
+        "date": "Dec 18, 22:16",
         "sentiment": "neutral"
       },
       {
-        "title": "Why Vita Coco Stock Rallied Today",
+        "title": "Wall Street stocks rally rolls on",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/18/why-vita-coco-stock-rallied-today/?.tsrc=rss",
-        "date": "Dec 18, 20:41",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+        "date": "Dec 18, 22:12",
         "sentiment": "neutral"
       },
       {
-        "title": "Neoclouds grapple with debt reliance, their place in the AI ecosystem",
+        "title": "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.ciodive.com/news/neoclouds-debt-place-in-ai-ecosystem/886356/?.tsrc=rss",
-        "date": "Dec 18, 20:33",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html?.tsrc=rss",
+        "date": "Dec 18, 22:11",
         "sentiment": "neutral"
       },
       {
-        "title": "VOO Owns More Than 500 Stocks. Vanguard Sells a 0.05% ETF That Keeps Only About 170 of the Biggest",
+        "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/etf/2026/12/18/voo-owns-more-than-500-stocks-vanguard-sells-a-0-05-etf-that-keeps-only-about-170-of-the-biggest/?.tsrc=rss",
-        "date": "Dec 18, 20:33",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Hive CEO says efficient machines keep mining margin near 18%",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/crypto/innovation/hive-ceo-says-efficient-machines-keep-mining-margin-near-18?.tsrc=rss",
-        "date": "Dec 18, 20:19",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "\u201c22% of Communist Chinese Compute Is Our Chips,\u201d Says Sen. Ricketts. Nvidia\u2019s Export Fight Just Got Harder",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/22-of-communist-chinese-compute-is-our-chips-says-sen-ricketts-nvidias-export-fight-just-got-harder?ref=yahoofinance&tlnk=yf-261218-c236grqm&.tsrc=rss",
-        "date": "Dec 18, 20:05",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "What Explains The Move In Broadcom Stock?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/avgo/articles/636742/what-explains-the-move-in-broadcom-stock/2026-12-18?.tsrc=rss",
-        "date": "Dec 18, 19:50",
-        "sentiment": "neutral"
+        "url": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-group-gs-using-221019268.html?.tsrc=rss",
+        "date": "Dec 18, 22:10",
+        "sentiment": "positive"
       }
     ],
     "AMD": [
+      {
+        "title": "Nvidia\u2019s Pricing Power Is \u201cShrinking Before Our Eyes,\u201d Investors Expect. AMD and Broadcom Get the Opening",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw&.tsrc=rss",
+        "date": "Dec 18, 21:50",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html?.tsrc=rss",
+        "date": "Dec 18, 21:15",
+        "sentiment": "positive"
+      },
       {
         "title": "\u201c22% of Communist Chinese Compute Is Our Chips,\u201d Says Sen. Ricketts. Nvidia\u2019s Export Fight Just Got Harder",
         "summary": "",
@@ -116,91 +132,83 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/arm-holdings-stocks-slip-2-181149596.html?.tsrc=rss",
         "date": "Dec 18, 18:11",
         "sentiment": "neutral"
-      },
-      {
-        "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/18/the-biggest-ai-opportunity-of-2027-might-not-be-where-you-think-2/?.tsrc=rss",
-        "date": "Dec 18, 18:03",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/wells-fargo-sets-650-amd-170313571.html?.tsrc=rss",
-        "date": "Dec 18, 17:03",
-        "sentiment": "positive"
       }
     ],
     "MU": [
       {
-        "title": "Micron Investors Take Profits After Fiscal Q1 Beat, Raise",
+        "title": "Why Goldman Sachs Upgraded Micron (MU) Despite a Lower Target",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/b9ff3377-8704-3e89-be22-2bcf7e16039e/micron-investors-take-profits.html?.tsrc=rss",
-        "date": "Dec 18, 21:06",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-goldman-sachs-upgraded-micron-223733229.html?.tsrc=rss",
+        "date": "Dec 18, 22:37",
         "sentiment": "positive"
       },
       {
-        "title": "Canadian yields rise, set for weekly gains as traders move into stocks from bonds",
+        "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-rise-set-weekly-210240654.html?.tsrc=rss",
-        "date": "Dec 18, 21:02",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/?.tsrc=rss",
+        "date": "Dec 18, 22:33",
         "sentiment": "positive"
       },
       {
-        "title": "Update: US Equity Indexes Rise as Software Heavyweights Boost Big Tech",
+        "title": "Stock Market Today, Dec. 18: Broadcom Stock Shrugs Off Elon Musk's SpaceX Denial and Micron's Earnings Sell-Off",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-software-205609138.html?.tsrc=rss",
-        "date": "Dec 18, 20:56",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-broadcom-stock-shrugs-off-elon-musk-s-spacex-denial-and-micron-s-earnings-sell-off/?.tsrc=rss",
+        "date": "Dec 18, 22:23",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
+        "date": "Dec 18, 22:15",
         "sentiment": "positive"
       },
       {
-        "title": "Sector Update: Tech Stocks Rise Late Afternoon",
+        "title": "Purpose Investments Inc. Announces Additional December 2026 Distributions",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-rise-afternoon-204846932.html?.tsrc=rss",
-        "date": "Dec 18, 20:48",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits New High; BlackBerry, Carnival Surge (Live Coverage)",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-        "date": "Dec 18, 20:27",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-apos-dram-confidence-offsets-200645857.html?.tsrc=rss",
-        "date": "Dec 18, 20:06",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Micron\u2019s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/microns-sequential-growth-went-74-31-17-then-a-7-guide-the-slowdown-not-demand-sank-the-stock?ref=yahoofinance&tlnk=yf-261218-39f482h6&.tsrc=rss",
-        "date": "Dec 18, 19:39",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/purpose-investments-inc-announces-additional-221500355.html?.tsrc=rss",
+        "date": "Dec 18, 22:15",
         "sentiment": "neutral"
       },
       {
-        "title": "Opinion: Expectations Are \u201cToo Low Currently,\u201d per Lyn Alden. Micron Could Survive a 70% Estimate Cut and Stay Cheap",
+        "title": "Wall Street stocks rally rolls on",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/opinion-expectations-are-too-low-currently-per-lyn-alden-micron-could-survive-a-70-estimate-cut-and-stay-cheap?ref=yahoofinance&tlnk=yf-261218-w789c52m&.tsrc=rss",
-        "date": "Dec 18, 19:36",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
+        "date": "Dec 18, 22:12",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Jim Cramer: Micron Has \u201cToo Much Demand for What They Make.\u201d Omdia\u2019s Price Drop Forecast Says Not by 2028",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/jim-cramer-micron-has-too-much-demand-for-what-they-make-omdias-price-drop-forecast-says-not-by-2028?ref=yahoofinance&tlnk=yf-261218-gf7cf6v7&.tsrc=rss",
+        "date": "Dec 18, 22:11",
         "sentiment": "negative"
+      },
+      {
+        "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/?.tsrc=rss",
+        "date": "Dec 18, 22:06",
+        "sentiment": "positive"
       }
     ],
     "SMCI": [
+      {
+        "title": "Chips Reached Megaspeed via a Packager \u201cLike Dell or Super Micro,\u201d Says Trump\u2019s Commerce Chief. Super Micro Holders Should Worry",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/chips-reached-megaspeed-via-a-packager-like-dell-or-super-micro-says-trumps-commerce-chief-super-micro-holders-should-worry?ref=yahoofinance&tlnk=yf-261218-mcg3qh78&.tsrc=rss",
+        "date": "Dec 18, 21:06",
+        "sentiment": "positive"
+      },
       {
         "title": "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron\u2019s $68 Billion Outlook Cools AI Chip Rally",
         "summary": "",
@@ -256,14 +264,6 @@
         "url": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html?.tsrc=rss",
         "date": "Dec 17, 18:15",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Super Micro Computer (SMCI) After AI Demand Reassurance And Product Launches Looks Undervalued",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-ai-171440305.html?.tsrc=rss",
-        "date": "Dec 17, 17:14",
-        "sentiment": "positive"
       }
     ],
     "CENX": [
@@ -374,17 +374,25 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-vs-siemens-energy-140421841.html?.tsrc=rss",
         "date": "Dec 16, 14:04",
         "sentiment": "positive"
-      },
-      {
-        "title": "Siemens Energy (XTRA:ENR) Stock Price Fades Despite Record Q4 Earnings",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/siemens-energy-xtra-enr-stock-221538533.html?.tsrc=rss",
-        "date": "Dec 11, 22:15",
-        "sentiment": "positive"
       }
     ],
     "ASML": [
+      {
+        "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That\u2019s Great News for Applied Materials and Lam Research",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/samsung-will-spend-up-to-133-billion-on-us-chip-plants-thats-great-news-for-applied-materials-and-lam-research?ref=yahoofinance&tlnk=yf-261218-cv3fc8rw&.tsrc=rss",
+        "date": "Dec 18, 22:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Wells Fargo Names 8 Semiconductor \u201cTop Picks\u201d for 2027, Expects 42% Industry Growth",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html?.tsrc=rss",
+        "date": "Dec 18, 21:15",
+        "sentiment": "positive"
+      },
       {
         "title": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
         "summary": "",
@@ -432,22 +440,6 @@
         "url": "https://www.tikr.com/blog/micron-sinks-6-after-record-quarter-as-ceo-cites-factors-impacting-our-demand-outlook?ref=yahoofinance&tlnk=yf-261217-m6qmh9q6&.tsrc=rss",
         "date": "Dec 17, 22:49",
         "sentiment": "positive"
-      },
-      {
-        "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-stocks-rise-4-61-175720285.html?.tsrc=rss",
-        "date": "Dec 17, 17:57",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-nasdaqgs-asml-undervalued-171522397.html?.tsrc=rss",
-        "date": "Dec 17, 17:15",
-        "sentiment": "neutral"
       }
     ],
     "AU": [
@@ -502,6 +494,30 @@
     ],
     "PLTR": [
       {
+        "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+        "date": "Dec 18, 21:41",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-pltr-could-reach-213600324.html?.tsrc=rss",
+        "date": "Dec 18, 21:36",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "\u201cCustomers Own the Model, but Palantir Still Owns the Factory.\u201d That Keeps Its Pricing Power Intact",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/customers-own-the-model-but-palantir-still-owns-the-factory-that-keeps-its-pricing-power-intact?ref=yahoofinance&tlnk=yf-261218-jmw9qmpj&.tsrc=rss",
+        "date": "Dec 18, 20:10",
+        "sentiment": "neutral"
+      },
+      {
         "title": "18% Upside for Palantir? Mizuho Thinks So, and Here\u2019s How",
         "summary": "",
         "source": "Yahoo Finance",
@@ -540,30 +556,6 @@
         "url": "https://www.trefis.com/stock/pltr/articles/636752/what-explains-the-move-in-palantir-stock/2026-12-18?.tsrc=rss",
         "date": "Dec 18, 15:43",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Defense Startup Anduril Is Raising at Over $105 Billion",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/18/defense-startup-anduril-is-raising-at-over-105-billion/?.tsrc=rss",
-        "date": "Dec 18, 15:23",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Palantir\u2019s Commercial Business Could Hold the Key to Its Next Growth Phase",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/18/palantirs-commercial-business-could-hold-the-key-to-its-next-growth-phase/?.tsrc=rss",
-        "date": "Dec 18, 15:17",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Is Palantir's Slowing Contract Growth a Warning Sign or a Misleading Metric?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.marketbeat.com/articles/is-palantirs-slowing-contract-growth-a-warning-sign-or-a-misleading-metric/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "date": "Dec 18, 14:20",
-        "sentiment": "positive"
       }
     ],
     "NST.AX": [
@@ -649,6 +641,38 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "SCHG vs QQQ vs VUG: Which Growth ETF Is the Better Buy for Investors in Their 30s?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/etf/2026/12/18/schg-vs-qqq-vs-vug-which-growth-etf-is-the-better-buy-for-investors-in-their-30s/?.tsrc=rss",
+        "date": "Dec 18, 22:33",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
+        "date": "Dec 18, 22:15",
+        "sentiment": "positive"
+      },
+      {
+        "title": "If Apple and Nvidia Traded at the Same P/E Valuation, This Is How Much Nvidia's Stock Would Be Worth",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/18/if-apple-and-nvidia-had-the-same-valuation-this-is-how-much-nvidia-s-stock-would-be-worth/?.tsrc=rss",
+        "date": "Dec 18, 21:32",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html?.tsrc=rss",
+        "date": "Dec 18, 21:16",
+        "sentiment": "positive"
+      },
+      {
         "title": "VOO Owns More Than 500 Stocks. Vanguard Sells a 0.05% ETF That Keeps Only About 170 of the Biggest",
         "summary": "",
         "source": "Yahoo Finance",
@@ -679,41 +703,49 @@
         "url": "https://finance.yahoo.com/technology/articles/apple-aapl-scaling-back-vision-191135981.html?.tsrc=rss",
         "date": "Dec 18, 19:11",
         "sentiment": "neutral"
-      },
-      {
-        "title": "How you might qualify for Apple's iPhone settlement",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/might-qualify-apples-iphone-settlement-185608924.html?.tsrc=rss",
-        "date": "Dec 18, 18:56",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "MoffettNathanson Flags Growing Risks for Apple Stock in 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/moffettnathanson-flags-growing-risks-apple-180752372.html?.tsrc=rss",
-        "date": "Dec 18, 18:07",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Wall Street stocks rally rolls on",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stock-markets-head-weekend-024227207.html?.tsrc=rss",
-        "date": "Dec 18, 17:08",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Alphabet Stock: What Is Behind Thursday's Move?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/googl/articles/636833/alphabet-stock-what-is-behind-thursday-s-move/2026-12-18?.tsrc=rss",
-        "date": "Dec 18, 17:03",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Hedge Funds\u2019 5 Favorite Stocks Right Now",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/hedge-funds-5-favorite-stocks-223739156.html?.tsrc=rss",
+        "date": "Dec 18, 22:37",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement/?.tsrc=rss",
+        "date": "Dec 18, 22:15",
+        "sentiment": "positive"
+      },
+      {
+        "title": "B2B Enterprise and Industrial Wearables Market Forecast to Grow from $12.55 Billion (2025) to $44.14 Billion by 2035, Profiling Google, Microsoft, RealWear & 6 Other Key Players",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/articles/b2b-enterprise-industrial-wearables-market-215000326.html?.tsrc=rss",
+        "date": "Dec 18, 21:50",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Anthropic is helping pay a Bitcoin miner's interest bill",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/crypto/markets/anthropic-is-helping-pay-a-bitcoin-miners-interest-bill?.tsrc=rss",
+        "date": "Dec 18, 21:30",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "\u201cI\u2019m Taking the Under\u201d on $1.6 Trillion of AI Capex, Says Marathon\u2019s CEO. Nvidia Has the Most to Lose",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/im-taking-the-under-on-1-6-trillion-of-ai-capex-says-marathons-ceo-nvidia-has-the-most-to-lose?ref=yahoofinance&tlnk=yf-261218-gwcpcq56&.tsrc=rss",
+        "date": "Dec 18, 21:12",
+        "sentiment": "neutral"
+      },
       {
         "title": "Streaming Data Processing System Software Market Forecast to Grow from $9.54 Billion (2026) to $16.04 Billion by 2030, Profiling Microsoft, Amazon Web Services, Google & 22 Other Key Players",
         "summary": "",
@@ -731,51 +763,11 @@
         "sentiment": "positive"
       },
       {
-        "title": "Renting, Buying, EMI or Second-Hand: The 2026 Cost of a 43-Inch Smart TV for a Bangalore Tenant on an 11-Month Project Posting, as Rentomojo Lists It at \u20b91,024 a Month on an 11-Month Plan",
+        "title": "\u201cWhere Is the Money?\u201d Meta and Microsoft Need More Cash to Fund the AI Buildout",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/real-estate/articles/renting-buying-emi-second-hand-202600183.html?.tsrc=rss",
-        "date": "Dec 18, 20:26",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Can Alphabet Stock Recover While Spending Eats Its Cash?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/goog/articles/636866/can-alphabet-stock-recover-while-spending-eats-its-cash/2026-12-18?.tsrc=rss",
-        "date": "Dec 18, 20:24",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees \u201cLegitimate Multitrillion-Dollar Opportunity\u201d",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/tesla-rises-3-as-seaport-lifts-target-to-483-sees-legitimate-multitrillion-dollar-opportunity?ref=yahoofinance&tlnk=yf-261218-6p85c6x2&.tsrc=rss",
-        "date": "Dec 18, 20:08",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Musk Praises Google\u2019s \u201cVery Impressive Model Production Line.\u201d Alphabet Is Shipping Cheaper Models Fast",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/musk-praises-googles-very-impressive-model-production-line-alphabet-is-shipping-cheaper-models-fast?ref=yahoofinance&tlnk=yf-261218-45cc5fr7&.tsrc=rss",
-        "date": "Dec 18, 20:02",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That\u2019s a Warning for Meta",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/the-eu-fined-tiktok-a-record-2-billion-over-infinite-scroll-thats-a-warning-for-meta?ref=yahoofinance&tlnk=yf-261218-5p3pxv3j&.tsrc=rss",
-        "date": "Dec 18, 20:02",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Open Models Do Most of the Job \u201cfor 10% of the Price,\u201d per Scott Galloway. That\u2019s Bad News for Anthropic",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/open-models-do-most-of-the-job-for-10-of-the-price-per-scott-galloway-thats-bad-news-for-anthropic?ref=yahoofinance&tlnk=yf-261218-r539352w&.tsrc=rss",
-        "date": "Dec 18, 19:38",
+        "url": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4&.tsrc=rss",
+        "date": "Dec 18, 20:43",
         "sentiment": "neutral"
       }
     ],
@@ -790,6 +782,22 @@
       }
     ],
     "AMAT": [
+      {
+        "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That\u2019s Great News for Applied Materials and Lam Research",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/samsung-will-spend-up-to-133-billion-on-us-chip-plants-thats-great-news-for-applied-materials-and-lam-research?ref=yahoofinance&tlnk=yf-261218-cv3fc8rw&.tsrc=rss",
+        "date": "Dec 18, 22:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/top-research-reports-tsmc-berkshire-201500720.html?.tsrc=rss",
+        "date": "Dec 18, 20:15",
+        "sentiment": "neutral"
+      },
       {
         "title": "Micron\u2019s Sequential Growth Went 74%, 31%, 17%, Then a 7% Guide. The Slowdown, Not Demand, Sank the Stock",
         "summary": "",
@@ -837,22 +845,6 @@
         "url": "https://www.tikr.com/blog/cantor-fitzgerald-cut-its-applied-materials-target-it-still-sees-30-upside?ref=yahoofinance&tlnk=yf-261218-7r6qfg2m&.tsrc=rss",
         "date": "Dec 18, 14:12",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Lam Research Is Still Nearly 58% Off Its Peak After China Curbs\u20141 Hedge Fund Split Explains Why I Can\u2019t Stop Buying at $200",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/18/lam-research-is-still-nearly-58-off-its-peak-after-china-curbs-1-hedge-fund-split-explains-why-i-cant-stop-buying-at-200/?.tsrc=rss",
-        "date": "Dec 18, 13:47",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Wells Fargo\u2019s $2,200 Target Says ASML\u2019s Selloff Went Too Far",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/wells-fargos-2200-target-says-asmls-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261218-q5f648x2&.tsrc=rss",
-        "date": "Dec 18, 13:36",
-        "sentiment": "negative"
       }
     ],
     "GLD": [
