@@ -1,8 +1,64 @@
 {
-  "lastUpdated": "04:16 PM",
+  "lastUpdated": "06:41 PM",
   "date": "Sunday, December 20, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
+        "date": "Dec 20, 18:29",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy/?.tsrc=rss",
+        "date": "Dec 20, 17:50",
+        "sentiment": "positive"
+      },
+      {
+        "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
+        "date": "Dec 20, 17:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/stocks-buy-before-2027-power-ai-data-centers-without-waiting-on-grid/?.tsrc=rss",
+        "date": "Dec 20, 17:03",
+        "sentiment": "positive"
+      },
+      {
+        "title": "5 Years After Its IPO, How Is Planet Labs Living Up to the Hype in Fiscal 2027?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/5-years-after-its-ipo-how-is-planet-labs-living-up-to-the-hype-in-fiscal-2027/?.tsrc=rss",
+        "date": "Dec 20, 17:03",
+        "sentiment": "positive"
+      },
+      {
+        "title": "HBM in Data Centers Is \u201cSo Constrained\u201d AI Designers Are Working Around It. Micron\u2019s Scarcity Cuts Both Ways",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss",
+        "date": "Dec 20, 16:51",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Senate passes chip export control legislation, sends package to House",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
+        "date": "Dec 20, 16:22",
+        "sentiment": "neutral"
+      },
       {
         "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
         "summary": "",
@@ -10,65 +66,25 @@
         "url": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
         "date": "Dec 20, 16:03",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Didn't Get Anthropic Shares at $74? 3 Industrial Stocks That Get Paid Every Time It Spends a Dollar on Data Centers.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/didn-t-get-anthropic-shares-at-usd74-3-industrial-stocks-that-get-paid-every-time-it-spends-a-dollar-on-data-centers/?.tsrc=rss",
-        "date": "Dec 20, 16:03",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Trump-Xi Chip Talk Likely Means \u201cMemory Chips for Washing Machines,\u201d per Nicholas Burns. AI-Grade Memory Still Needs a US License",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/trump-xi-chip-talk-likely-means-memory-chips-for-washing-machines-per-nicholas-burns-ai-grade-memory-still-needs-a-us-license?ref=yahoofinance&tlnk=yf-261220-pg2hpc3q&.tsrc=rss",
-        "date": "Dec 20, 15:22",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "What We Learned About AI in 2026",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/learned-ai-2026-151026005.html?.tsrc=rss",
-        "date": "Dec 20, 15:10",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?.tsrc=rss",
-        "date": "Dec 20, 15:08",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Prediction: This 1 Vanguard ETF Will Outperform the S&P 500 for the Next Decade",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/prediction-this-1-vanguard-etf-will-outperform-the-s-and-p-500-for-the-next-decade/?.tsrc=rss",
-        "date": "Dec 20, 15:05",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
-        "date": "Dec 20, 14:52",
-        "sentiment": "positive"
-      },
-      {
-        "title": "History Says Nvidia's Stock Will Be Worth Over $10 Trillion in 2027 if This One Thing Happens (It's Worth Less Than $3.3 Trillion Now)",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/history-says-nvidia-s-stock-will-be-worth-over-usd10-trillion-in-2027-if-this-one-thing-happens-it-s-worth-less-than-usd3-trillion-now/?.tsrc=rss",
-        "date": "Dec 20, 14:51",
-        "sentiment": "neutral"
       }
     ],
     "AMD": [
+      {
+        "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/?.tsrc=rss",
+        "date": "Dec 20, 17:13",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "HBM in Data Centers Is \u201cSo Constrained\u201d AI Designers Are Working Around It. Micron\u2019s Scarcity Cuts Both Ways",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss",
+        "date": "Dec 20, 16:51",
+        "sentiment": "negative"
+      },
       {
         "title": "Prediction: A $10,000 Investment in AMD Made Now Will Be Worth This Much by the End of 2027",
         "summary": "",
@@ -116,25 +132,57 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-investigate-u-blacklisted-firms-112933298.html?.tsrc=rss",
         "date": "Dec 19, 11:29",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Opinion: \u201cThe Entire Market Right Now Is the AI Trade.\u201d Index Fund Holders Own Nvidia\u2019s Risk Either Way",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/opinion-the-entire-market-right-now-is-the-ai-trade-index-fund-holders-own-nvidias-risk-either-way?ref=yahoofinance&tlnk=yf-261219-7g4x8fjv&.tsrc=rss",
-        "date": "Dec 19, 11:06",
-        "sentiment": "negative"
-      },
-      {
-        "title": "OpenAI\u2019s IPO Plans Are Good News for AMD. Here\u2019s the Number That Matters",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/openais-ipo-plans-are-good-news-for-amd-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261219-6gcg5hgw&.tsrc=rss",
-        "date": "Dec 19, 09:59",
-        "sentiment": "neutral"
       }
     ],
     "MU": [
+      {
+        "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
+        "date": "Dec 20, 18:29",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Micron Stock Is Down 34% From Its Record. Time to Buy the Dip?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/20/micron-stock-is-down-34-from-its-record-time-to-buy-the-dip/?.tsrc=rss",
+        "date": "Dec 20, 16:57",
+        "sentiment": "positive"
+      },
+      {
+        "title": "\u201c80% of Our Volume\u201d for Fiscal 2027 Is Already Committed, Says Micron\u2019s CEO. Bears Are Fighting Over the Last 20%",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/80-of-our-volume-for-fiscal-2027-is-already-committed-says-microns-ceo-bears-are-fighting-over-the-last-20?ref=yahoofinance&tlnk=yf-261220-4c2j2p9m&.tsrc=rss",
+        "date": "Dec 20, 16:51",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "HBM in Data Centers Is \u201cSo Constrained\u201d AI Designers Are Working Around It. Micron\u2019s Scarcity Cuts Both Ways",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss",
+        "date": "Dec 20, 16:51",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Micron Investors Don't Need To Fear the Memory Cycle. Here's Why.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/micron-investors-don-t-need-to-fear-the-memory-cycle-here-s-why/?.tsrc=rss",
+        "date": "Dec 20, 16:26",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Opinion: \u201cSmart CEOs Guide Low.\u201d Micron\u2019s Record $68 Billion Outlook Probably Leaves Room to Beat",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/opinion-smart-ceos-guide-low-microns-record-68-billion-outlook-probably-leaves-room-to-beat?ref=yahoofinance&tlnk=yf-261220-3qpmj76h&.tsrc=rss",
+        "date": "Dec 20, 16:20",
+        "sentiment": "positive"
+      },
       {
         "title": "5-star analyst resets SanDisk stock price target with blunt warning",
         "summary": "",
@@ -150,57 +198,17 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?.tsrc=rss",
         "date": "Dec 20, 15:08",
         "sentiment": "neutral"
-      },
-      {
-        "title": "\u201c$16.5 Billion in Customer Guarantees\u201d Back Sandisk\u2019s $88.9 Billion of Floor-Price Contracts. Micron\u2019s NAND Warning Hits Softer Here",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/16-5-billion-in-customer-guarantees-back-sandisks-88-9-billion-of-floor-price-contracts-microns-nand-warning-hits-softer-here?ref=yahoofinance&tlnk=yf-261220-pmxfff9q&.tsrc=rss",
-        "date": "Dec 20, 15:06",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Micron\u2019s Capex Trim Is Bad News for Lam Research. Here\u2019s the Number That Matters",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/microns-capex-trim-is-bad-news-for-lam-research-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261220-2jc8p77c&.tsrc=rss",
-        "date": "Dec 20, 15:06",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/20/tesla-stock-jumped-13-in-a-week-at-432-times-earnings-time-to-take-profits/?.tsrc=rss",
-        "date": "Dec 20, 14:52",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Chip Stocks\u2019 Squeeze \u201cSmacks of a Bear Market Rally,\u201d per Goldman\u2019s Trading Desk. So Where Does That Leave Nvidia?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/chip-stocks-squeeze-smacks-of-a-bear-market-rally-per-goldmans-trading-desk-so-where-does-that-leave-nvidia?ref=yahoofinance&tlnk=yf-261220-6qh9qw52&.tsrc=rss",
-        "date": "Dec 20, 14:37",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Micron\u2019s CEO Still Doesn\u2019t \u201cSee When Supply Catches Up With Demand.\u201d The Post-Earnings Selloff Looks Early",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/microns-ceo-still-doesnt-see-when-supply-catches-up-with-demand-the-post-earnings-selloff-looks-early?ref=yahoofinance&tlnk=yf-261220-c7v2wpwq&.tsrc=rss",
-        "date": "Dec 20, 14:36",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Sandisk Is Up 211% This Year While Western Digital Is Only Up 112%: Which Is the Better Buy?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/sandisk-is-up-211-this-year-while-western-digital-is-only-up-112-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261220-452x4x65&.tsrc=rss",
-        "date": "Dec 20, 13:51",
-        "sentiment": "positive"
       }
     ],
     "SMCI": [
+      {
+        "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy/?.tsrc=rss",
+        "date": "Dec 20, 17:50",
+        "sentiment": "positive"
+      },
       {
         "title": "Super Micro Soars 21% in a Week Even as Lutnick Says Smuggled Chips Likely Went Through Packagers \u201cLike Dell or Super Micro\u201d",
         "summary": "",
@@ -256,14 +264,6 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/micron-warning-sends-dell-super-130824324.html?.tsrc=rss",
         "date": "Dec 18, 13:08",
         "sentiment": "neutral"
-      },
-      {
-        "title": "\u201cA Monster Print From Micron\u201d Is Coming, per Adam Parker. Today\u2019s Report Decides Whether the Selloff Was Wrong",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/a-monster-print-from-micron-is-coming-per-adam-parker-todays-report-decides-whether-the-selloff-was-wrong?ref=yahoofinance&tlnk=yf-261217-44h3wm72&.tsrc=rss",
-        "date": "Dec 17, 19:11",
-        "sentiment": "negative"
       }
     ],
     "CENX": [
@@ -486,6 +486,22 @@
     ],
     "PLTR": [
       {
+        "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
+        "date": "Dec 20, 17:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Palantir CEO has a blunt message for AI copycats",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/stocks/palantir-ceo-has-a-blunt-message-for-ai-copycats?.tsrc=rss",
+        "date": "Dec 20, 17:03",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Circle Internet Group (CRCL) Becomes First Design Partner In Digital Asset Audit Push",
         "summary": "",
         "source": "Yahoo Finance",
@@ -532,22 +548,6 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss",
         "date": "Dec 19, 19:00",
         "sentiment": "negative"
-      },
-      {
-        "title": "The Pentagon Reportedly Wants a $50 Billion Compute Infusion. Amazon, Microsoft and Oracle Are First in Line",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/pentagon-50-billion-ai-compute-amazon-microsoft-oracle?ref=yahoofinance&tlnk=yf-261219-j654wqc7&.tsrc=rss",
-        "date": "Dec 19, 15:06",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/m/f537c132-8aec-36e7-98fb-4e9bdd0c66e6/palantir%2C-fortinet-lead-five.html?.tsrc=rss",
-        "date": "Dec 19, 13:00",
-        "sentiment": "positive"
       }
     ],
     "NST.AX": [
@@ -641,6 +641,22 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/?.tsrc=rss",
+        "date": "Dec 20, 18:07",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "A 63-Year-Old Will Put $400,000 Into Goldman\u2019s Nasdaq-100 Premium Income ETF. Here\u2019s Her Monthly Check at Its Latest Payout",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/etf/2026/12/20/a-63-year-old-will-put-400000-into-goldmans-nasdaq-100-premium-income-etf-heres-her-monthly-check-at-its-latest-payout/?.tsrc=rss",
+        "date": "Dec 20, 17:03",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Opinion: AI Will Be \u201c15 to 20 Percent\u201d of Apple Services, per Dan Ives. Time to Buy?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -687,31 +703,39 @@
         "url": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/?.tsrc=rss",
         "date": "Dec 19, 20:20",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Trump Says He\u2019d \u201cLike To\u201d Fire Lisa Cook, the Fed\u2019s Rate-Hike Hawk",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/19/trump-says-hed-like-to-fire-lisa-cook-the-feds-rate-hike-hawk/?.tsrc=rss",
-        "date": "Dec 19, 16:57",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Apple Is \u201cDoing Nothing in AI\u201d and Still Led Big Tech This Year. Microsoft\u2019s Capex Has Some Explaining to Do",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss",
-        "date": "Dec 19, 15:20",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/20/waymo-wants-robotaxis-in-new-york-what-it-means-for-uber-stock/?.tsrc=rss",
+        "date": "Dec 20, 17:28",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Opinion: \u201cWhat YouTube Did to Netflix, Meta May Do to YouTube,\u201d per Scott Galloway. That\u2019s a Big Risk for Alphabet",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/opinion-what-youtube-did-to-netflix-meta-may-do-to-youtube-per-scott-galloway-thats-a-big-risk-for-alphabet?ref=yahoofinance&tlnk=yf-261220-qjc95gvh&.tsrc=rss",
+        "date": "Dec 20, 15:50",
+        "sentiment": "negative"
+      },
       {
         "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://247wallst.com/investing/2026/12/20/amazon-and-google-now-own-about-575-billion-of-anthropic-stock/?.tsrc=rss",
         "date": "Dec 20, 15:38",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Berkshire Hathaway\u2019s Delta Air Lines Stake Now Tops 10%",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/m/1a31ddf8-d8f8-3670-823e-87a9444bb75e/berkshire-hathaway%E2%80%99s-delta.html?.tsrc=rss",
+        "date": "Dec 20, 15:29",
         "sentiment": "neutral"
       },
       {
@@ -744,30 +768,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/?.tsrc=rss",
         "date": "Dec 20, 14:20",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html?.tsrc=rss",
-        "date": "Dec 20, 14:00",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Alphabet Stock Is Lagging, But Its AI Machine May Be Built to Win",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.marketbeat.com/articles/alphabet-stock-is-lagging-but-its-ai-machine-may-be-built-to-win/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-        "date": "Dec 20, 13:50",
-        "sentiment": "positive"
-      },
-      {
-        "title": "The Street Has Lowballed AI Capex by \u201c50% a Year,\u201d per Goldman\u2019s Tony Pasquarello. That\u2019s Great News for Nvidia",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/the-street-has-lowballed-ai-capex-by-50-a-year-per-goldmans-tony-pasquarello-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-261220-5php9pxr&.tsrc=rss",
-        "date": "Dec 20, 13:37",
         "sentiment": "neutral"
       }
     ],
