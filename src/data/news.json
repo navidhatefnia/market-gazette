@@ -1,8 +1,40 @@
 {
-  "lastUpdated": "08:37 PM",
+  "lastUpdated": "10:40 PM",
   "date": "Sunday, December 20, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "SpaceX's 2 Biggest AI Customers Pay It Billions of Dollars a Year. Here's What Happens to the Stock if AI Spending Stalls.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/spacexs-2-biggest-ai-customers-pay-it-billions-of-dollars-a-year-heres-what-happens-to-the-stock-if-ai-spending-stalls/?.tsrc=rss",
+        "date": "Dec 20, 21:20",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Nvidia (NVDA) Unveils AI Chip Revenue Sharing As Senate Passes Export Curbs",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-unveils-ai-chip-210703562.html?.tsrc=rss",
+        "date": "Dec 20, 21:07",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Warren Buffett Said Pricing Power Is What Matters Most. These 3 Consumer Stocks Have Plenty of It.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/warren-buffett-said-pricing-power-is-what-matters-most-these-3-consumer-stocks-have-plenty-of-it/?.tsrc=rss",
+        "date": "Dec 20, 20:50",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "NuScale Stock Has Lost About 80% in 2026. Here's the Price I Expect at the End of 2027.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/nuscale-stock-has-lost-about-80-in-2026-here-s-the-price-i-expect-at-the-end-of-2027/?.tsrc=rss",
+        "date": "Dec 20, 20:47",
+        "sentiment": "neutral"
+      },
       {
         "title": "Unresolved questions orbit Kazakhstan\u2019s Data Center Valley megaproject",
         "summary": "",
@@ -34,38 +66,6 @@
         "url": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
         "date": "Dec 20, 19:05",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/wall-street-s-shadow-banks-are-quietly-paying-up-to-11-in-dividends-did-the-fed-just-give-them-a-2027-tailwind/?.tsrc=rss",
-        "date": "Dec 20, 18:37",
-        "sentiment": "positive"
-      },
-      {
-        "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss",
-        "date": "Dec 20, 18:29",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss",
-        "date": "Dec 20, 18:24",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy/?.tsrc=rss",
-        "date": "Dec 20, 17:50",
-        "sentiment": "positive"
       }
     ],
     "AMD": [
@@ -136,6 +136,14 @@
     ],
     "MU": [
       {
+        "title": "Micron CEO drops a bombshell after Micron\u2019s huge earnings beat",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/stocks/mu-micron-ceo-sanjay-mehrotra-says-data-center-demand-is-stronger-than-the-company-projected?.tsrc=rss",
+        "date": "Dec 20, 21:40",
+        "sentiment": "neutral"
+      },
+      {
         "title": "AI Has \u201cJust Elongated the Cycle\u201d for Memory, per Bloomberg Intelligence. Micron Hasn\u2019t Escaped the Boom and Bust",
         "summary": "",
         "source": "Yahoo Finance",
@@ -190,14 +198,6 @@
         "url": "https://www.tikr.com/blog/opinion-smart-ceos-guide-low-microns-record-68-billion-outlook-probably-leaves-room-to-beat?ref=yahoofinance&tlnk=yf-261220-3qpmj76h&.tsrc=rss",
         "date": "Dec 20, 16:20",
         "sentiment": "positive"
-      },
-      {
-        "title": "5-star analyst resets SanDisk stock price target with blunt warning",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/stocks/5-star-analyst-resets-sandisk-stock-price-target?.tsrc=rss",
-        "date": "Dec 20, 16:07",
-        "sentiment": "negative"
       }
     ],
     "SMCI": [
@@ -552,6 +552,14 @@
     ],
     "NST.AX": [
       {
+        "title": "Australian Stock Market Today: ASX Futures Gain On Wall Street Rally And Inflation Focus",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/australian-stock-market-today-asx-210801093.html?.tsrc=rss",
+        "date": "Dec 20, 21:08",
+        "sentiment": "positive"
+      },
+      {
         "title": "Year in review: Novo Resources gears up for major 2027 drilling push",
         "summary": "",
         "source": "Yahoo Finance",
@@ -641,6 +649,14 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "We Decoded Robert Kiyosaki\u2019s Cryptic Post After His Crypto Exit",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://beincrypto.com/robert-kiyosaki-cryptic-x-post-decoded-crypto-exit/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "date": "Dec 20, 22:09",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
         "summary": "",
         "source": "Yahoo Finance",
@@ -695,17 +711,17 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/5-big-analyst-ai-moves-093010923.html?.tsrc=rss",
         "date": "Dec 20, 09:30",
         "sentiment": "positive"
-      },
-      {
-        "title": "Apple Is in the Magnificent Seven and Michael Hartnett's \"Cloud 9.\" Which One Is It Really?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/19/apple-is-in-the-magnificent-seven-and-michael-hartnetts-cloud-9-which-one-is-it-really/?.tsrc=rss",
-        "date": "Dec 19, 20:20",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Musk: \u201cAll Signs Suggest\u201d Grok 4.9 \u201cWill Be Strong,\u201d Due in About a Month. Anthropic Should Watch January",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/musk-all-signs-suggest-grok-4-9-will-be-strong-due-in-about-a-month-anthropic-should-watch-january?ref=yahoofinance&tlnk=yf-261220-jhr3xwjw&.tsrc=rss",
+        "date": "Dec 20, 21:04",
+        "sentiment": "positive"
+      },
       {
         "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
         "summary": "",
@@ -760,14 +776,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.tikr.com/blog/waymo-and-uber-might-even-join-forces-and-merge-predicts-jason-calacanis-alphabet-needs-a-fix-for-its-robotaxi-gap?ref=yahoofinance&tlnk=yf-261220-25mcxvcv&.tsrc=rss",
         "date": "Dec 20, 14:21",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/?.tsrc=rss",
-        "date": "Dec 20, 14:20",
         "sentiment": "neutral"
       }
     ],
