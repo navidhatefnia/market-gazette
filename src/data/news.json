@@ -1,8 +1,48 @@
 {
-  "lastUpdated": "06:41 PM",
+  "lastUpdated": "08:37 PM",
   "date": "Sunday, December 20, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Unresolved questions orbit Kazakhstan\u2019s Data Center Valley megaproject",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "http://www.intellinews.com/unresolved-questions-orbit-kazakhstans-data-center-valley-megaproject/?.tsrc=rss",
+        "date": "Dec 20, 20:21",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/?.tsrc=rss",
+        "date": "Dec 20, 20:05",
+        "sentiment": "positive"
+      },
+      {
+        "title": "2 Space Stocks That Have Lost More Than Half Their Value Since May. I Think Both Are Worth Owning Through 2030.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/2-space-stocks-that-have-lost-more-than-half-their-value-since-may-i-think-both-are-worth-owning-through-2030/?.tsrc=rss",
+        "date": "Dec 20, 19:43",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
+        "date": "Dec 20, 19:05",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/20/wall-street-s-shadow-banks-are-quietly-paying-up-to-11-in-dividends-did-the-fed-just-give-them-a-2027-tailwind/?.tsrc=rss",
+        "date": "Dec 20, 18:37",
+        "sentiment": "positive"
+      },
       {
         "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
         "summary": "",
@@ -12,60 +52,20 @@
         "sentiment": "neutral"
       },
       {
+        "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss",
+        "date": "Dec 20, 18:24",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Nvidia vs. Super Micro Computer: Which Beaten-Down Artificial Intelligence (AI) Stock Is the Better Buy?",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://www.fool.com/investing/2026/12/20/nvidia-vs-super-micro-computer-beaten-down-artificial-intelligence-ai-stock-better-buy/?.tsrc=rss",
         "date": "Dec 20, 17:50",
         "sentiment": "positive"
-      },
-      {
-        "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
-        "date": "Dec 20, 17:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/stocks-buy-before-2027-power-ai-data-centers-without-waiting-on-grid/?.tsrc=rss",
-        "date": "Dec 20, 17:03",
-        "sentiment": "positive"
-      },
-      {
-        "title": "5 Years After Its IPO, How Is Planet Labs Living Up to the Hype in Fiscal 2027?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/5-years-after-its-ipo-how-is-planet-labs-living-up-to-the-hype-in-fiscal-2027/?.tsrc=rss",
-        "date": "Dec 20, 17:03",
-        "sentiment": "positive"
-      },
-      {
-        "title": "HBM in Data Centers Is \u201cSo Constrained\u201d AI Designers Are Working Around It. Micron\u2019s Scarcity Cuts Both Ways",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/hbm-in-data-centers-is-so-constrained-ai-designers-are-working-around-it-microns-scarcity-cuts-both-ways?ref=yahoofinance&tlnk=yf-261220-mg56jpjv&.tsrc=rss",
-        "date": "Dec 20, 16:51",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Senate passes chip export control legislation, sends package to House",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
-        "date": "Dec 20, 16:22",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Rivian's New Robotaxi Has 2 Advantages Investors Shouldn't Overlook",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/20/rivian-s-new-robotaxi-has-2-advantages-investors-shouldn-t-overlook/?.tsrc=rss",
-        "date": "Dec 20, 16:03",
-        "sentiment": "neutral"
       }
     ],
     "AMD": [
@@ -136,6 +136,14 @@
     ],
     "MU": [
       {
+        "title": "AI Has \u201cJust Elongated the Cycle\u201d for Memory, per Bloomberg Intelligence. Micron Hasn\u2019t Escaped the Boom and Bust",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/ai-has-just-elongated-the-cycle-for-memory-per-bloomberg-intelligence-micron-hasnt-escaped-the-boom-and-bust?ref=yahoofinance&tlnk=yf-261220-m9h524x9&.tsrc=rss",
+        "date": "Dec 20, 19:21",
+        "sentiment": "neutral"
+      },
+      {
         "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
         "summary": "",
         "source": "Yahoo Finance",
@@ -190,14 +198,6 @@
         "url": "https://www.thestreet.com/investing/stocks/5-star-analyst-resets-sandisk-stock-price-target?.tsrc=rss",
         "date": "Dec 20, 16:07",
         "sentiment": "negative"
-      },
-      {
-        "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-data-150829418.html?.tsrc=rss",
-        "date": "Dec 20, 15:08",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
