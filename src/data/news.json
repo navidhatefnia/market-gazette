@@ -1,70 +1,70 @@
 {
-  "lastUpdated": "11:44 PM",
-  "date": "Monday, December 21, 2026",
+  "lastUpdated": "01:44 AM",
+  "date": "Tuesday, December 22, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "Michael Burry Exits Nvidia Completely In Less Than A Week, Re-Shorts Palantir Over \u2018Laughable\u2019 Valuation",
+        "title": "Nvidia faces uncertain future as Senate targets AI exports",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-exits-nvidia-completely-in-less-than-a-week-re-shorts-palantir-over-laughable-valuation/cNdQ8NDRaEl?.tsrc=rss",
-        "date": "Dec 21, 23:26",
+        "url": "https://www.thestreet.com/investing/nvidia-senate-ai-chip-exports?.tsrc=rss",
+        "date": "Dec 22, 01:37",
         "sentiment": "neutral"
       },
       {
-        "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+        "title": "Could Archer Aviation Near $3 Turn $1,000 Into $100,000 by 2036?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/?.tsrc=rss",
-        "date": "Dec 21, 23:20",
+        "url": "https://www.fool.com/investing/2026/12/21/could-archer-aviation-near-usd3-turn-usd1-000-into-usd100-000-by-2036/?.tsrc=rss",
+        "date": "Dec 22, 01:20",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Why Beyond Meat Stock Skyrocketed by Almost 10% Today",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/21/why-beyond-meat-stock-skyrocketed-by-almost-10-today/?.tsrc=rss",
+        "date": "Dec 22, 01:14",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "The Biggest Risk to Nvidia Stock in 2027 Isn't AI Demand. It's Jensen Huang.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/21/the-biggest-risk-to-nvidia-stock-in-2027-isn-t-ai-demand-it-s-jensen-huang/?.tsrc=rss",
+        "date": "Dec 22, 00:50",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Prediction: A $10,000 Investment in SoFi Stock Will Be Worth This Much in 2031",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/21/prediction-10000-investment-sofi-stock-will-be-worth-this-much-2031/?.tsrc=rss",
+        "date": "Dec 22, 00:50",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "The detail missing from data-center builder's $45B pause",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.thestreet.com/investing/nscale-missing-detail-anthropic-monarch-ai-data-center-pause?.tsrc=rss",
+        "date": "Dec 22, 00:34",
+        "sentiment": "negative"
+      },
+      {
+        "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+        "date": "Dec 22, 00:17",
         "sentiment": "positive"
       },
       {
-        "title": "Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
+        "title": "The SpaceX/Tesla Merger Is Off (For Now) and Microsoft Wants More AI Safety",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/congress-passes-sweeping-ai-chip-224311451.html?.tsrc=rss",
-        "date": "Dec 21, 22:43",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Congress Passes Bills to Curb China's Access to AI Chips",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/congress-passes-bills-curb-chinas-222108053.html?.tsrc=rss",
-        "date": "Dec 21, 22:21",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "If a Stock Market Crash Is Coming, Warren Buffett Said This Is the No. 1 Move Investors Should Make",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/21/if-a-stock-market-crash-is-coming-warren-buffett-said-this-is-the-no-1-move-investors-should-make/?.tsrc=rss",
-        "date": "Dec 21, 22:20",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Micron Is Moving Beyond Memory Chips Into Custom HBM. Here's Why It Matters.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/21/micron-moving-beyond-memory-chips-custom-hbm-why-matters/?.tsrc=rss",
-        "date": "Dec 21, 22:09",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Data Centers Are \u201cNot Building Fast Enough\u201d for Micron, and an 87% Margin Can\u2019t Fix It",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/data-centers-are-not-building-fast-enough-for-micron-and-an-87-margin-cant-fix-it?ref=yahoofinance&tlnk=yf-261221-x3hrfgg8&.tsrc=rss",
-        "date": "Dec 21, 22:06",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Cathie Wood Is Selling Palantir. Is the AI Stock Still a Buy for 2027?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/21/cathie-wood-selling-palantir-is-ai-stock-still-buy-2027/?.tsrc=rss",
-        "date": "Dec 21, 21:50",
+        "url": "https://www.fool.com/investing/2026/12/21/the-spacex-tesla-merger-is-off-for-now-and-microsoft-wants-more-ai-safety/?.tsrc=rss",
+        "date": "Dec 22, 00:05",
         "sentiment": "neutral"
       }
     ],
@@ -136,6 +136,38 @@
     ],
     "MU": [
       {
+        "title": "Micron\u2019s Phone and PC Unit Grew Just 3% and Missed Estimates by 5%. Consumers Are Pushing Back on Memory Prices",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/microns-phone-and-pc-unit-grew-just-3-and-missed-estimates-by-5-consumers-are-pushing-back-on-memory-prices?ref=yahoofinance&tlnk=yf-261221-wchm6wrm&.tsrc=rss",
+        "date": "Dec 22, 00:50",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Opinion: Memory Stocks Are \u201cStarting to Look Interesting\u201d After Their Derating. Micron Is Where That Starts",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/opinion-memory-stocks-are-starting-to-look-interesting-after-their-derating-micron-is-where-that-starts?ref=yahoofinance&tlnk=yf-261221-8pxp6937&.tsrc=rss",
+        "date": "Dec 22, 00:36",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Chips\u2019 Best Two Days Since 2002 Look Like a Dot-Com Bear Market Rally, per BTIG. Micron\u2019s Bounce May Not Hold",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/chips-best-two-days-since-2002-look-like-a-dot-com-bear-market-rally-per-btig-microns-bounce-may-not-hold?ref=yahoofinance&tlnk=yf-261221-327r9gpw&.tsrc=rss",
+        "date": "Dec 22, 00:36",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "AI Is \u201cAbsolutely Fundamentally Changing Our Business,\u201d Says Micron\u2019s CEO. Wall Street Still Calls It a Cycle. Who\u2019s Right?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/ai-is-absolutely-fundamentally-changing-our-business-says-microns-ceo-wall-street-still-calls-it-a-cycle-whos-right?ref=yahoofinance&tlnk=yf-261221-2rm85p2c&.tsrc=rss",
+        "date": "Dec 22, 00:36",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Opinion: Devices \u201cAre Going to Need More Memory,\u201d per Melius\u2019s Ben Reitzes. Micron\u2019s Consumer Slump Looks Temporary",
         "summary": "",
         "source": "Yahoo Finance",
@@ -166,38 +198,6 @@
         "url": "https://www.fool.com/investing/2026/12/21/why-sandisk-stock-is-still-going-down/?.tsrc=rss",
         "date": "Dec 21, 21:44",
         "sentiment": "negative"
-      },
-      {
-        "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/2027-market-outlook-why-stocks-212300107.html?.tsrc=rss",
-        "date": "Dec 21, 21:23",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "OpenAI Grew 1% in November, Bloomberg\u2019s Singh Says: \u201cPressure Even on the Frontier Labs.\u201d Micron and Nvidia Should Worry",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/openai-grew-1-in-november-bloombergs-singh-says-pressure-even-on-the-frontier-labs-micron-and-nvidia-should-worry?ref=yahoofinance&tlnk=yf-261221-2mrp3686&.tsrc=rss",
-        "date": "Dec 21, 20:50",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Here\u2019s Why Micron's Profits Could Be Near Their Peak",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/21/here-s-why-micron-s-profits-could-be-near-their-peak/?.tsrc=rss",
-        "date": "Dec 21, 20:50",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Apple CEO John Ternus Just Made an $8.5 Billion Deal With Micron. Is Apple Stock a Buy in December?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/21/apple-ceo-john-ternus-made-usd8-billion-deal-micron-apple-stock-buy-december/?.tsrc=rss",
-        "date": "Dec 21, 20:50",
-        "sentiment": "positive"
       }
     ],
     "SMCI": [
@@ -536,6 +536,14 @@
     ],
     "NST.AX": [
       {
+        "title": "Novo Resources targets next Hemi-style gold discovery in 2027 - ICYMI",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103938/novo-resources-targets-next-hemi-style-gold-discovery-in-2027-icymi-1103938.html?.tsrc=rss",
+        "date": "Dec 22, 01:19",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Australian Stock Market Today: ASX Futures Edge Up On Hawkish Fed Rate Expectations",
         "summary": "",
         "source": "Yahoo Finance",
@@ -699,6 +707,14 @@
     ],
     "GOOGL": [
       {
+        "title": "Primoris Services (PRIM) Stock Looks Reasonable Despite A 44% Cash Flow Gap",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/primoris-services-prim-stock-looks-001303704.html?.tsrc=rss",
+        "date": "Dec 22, 00:13",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
         "summary": "",
         "source": "Yahoo Finance",
@@ -752,14 +768,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html?.tsrc=rss",
         "date": "Dec 21, 21:09",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/orcl/articles/636904/oracle-s-322-billion-promise-7-years-of-cash-off-the-books/2026-12-21?.tsrc=rss",
-        "date": "Dec 21, 20:40",
         "sentiment": "neutral"
       }
     ],
@@ -841,6 +849,14 @@
     ],
     "GLD": [
       {
+        "title": "A 44-Year-Old Bought $10,000 of Gold the Day It Became as Easy to Buy as a Stock in 2004. Now 66, She Has About $76,400 and Saw It Rise in 2008 as Stocks Sank",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/personal-finance/2026/12/21/a-44-year-old-bought-10000-of-gold-the-day-it-became-as-easy-to-buy-as-a-stock-in-2004-now-66-she-has-about-76400-and-saw-it-rise-in-2008-as-stocks-sank/?.tsrc=rss",
+        "date": "Dec 21, 23:52",
+        "sentiment": "positive"
+      },
+      {
         "title": "XLB: No Five-Year Win Over The Market Since 2009",
         "summary": "",
         "source": "Yahoo Finance",
@@ -895,14 +911,6 @@
         "url": "https://247wallst.com/personal-finance/2026/12/19/her-late-husband-paid-23305-for-five-gold-bars-in-2005-the-74-year-old-widow-found-them-in-his-safe-deposit-box-worth-184527-and-the-gain-from-his-lifetime-will-never-be-taxed/?.tsrc=rss",
         "date": "Dec 20, 04:23",
         "sentiment": "positive"
-      },
-      {
-        "title": "Gold More Than Tripled Since January 2016. $10,000 in Franco-Nevada, a Gold Company That Never Digs a Mine, Grew to About $60,000",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/personal-finance/2026/12/19/gold-more-than-tripled-since-january-2016-10000-in-franco-nevada-a-gold-company-that-never-digs-a-mine-grew-to-about-60000/?.tsrc=rss",
-        "date": "Dec 20, 00:13",
-        "sentiment": "neutral"
       }
     ]
   }
