@@ -1,8 +1,40 @@
 {
-  "lastUpdated": "10:16 PM",
+  "lastUpdated": "11:55 PM",
   "date": "Tuesday, December 22, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Trump signals skepticism on chip export bill in WSJ interview",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html?.tsrc=rss",
+        "date": "Dec 22, 23:31",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "5 Most Valuable Companies in the World Right Now",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html?.tsrc=rss",
+        "date": "Dec 22, 23:16",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss",
+        "date": "Dec 22, 22:40",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House Passes Chips Export Control Legislation",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-semiconductor-223624112.html?.tsrc=rss",
+        "date": "Dec 22, 22:36",
+        "sentiment": "neutral"
+      },
       {
         "title": "Prediction: Here's the Corning Stock Price I Expect When 2027 Ends",
         "summary": "",
@@ -34,41 +66,33 @@
         "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/?.tsrc=rss",
         "date": "Dec 22, 21:32",
         "sentiment": "neutral"
-      },
-      {
-        "title": "How major US stock indexes fared Tuesday 12/22/2026",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html?.tsrc=rss",
-        "date": "Dec 22, 21:24",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.ibtimes.com/stocks-fall-ai-export-controls-nvidia-credit-downgrade-3811224?.tsrc=rss",
-        "date": "Dec 22, 21:24",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "US Equity Markets End Lower Amid Chipmaker Sell-Off After Export-Control Bill, Nvidia Rating Cut",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-lower-212405222.html?.tsrc=rss",
-        "date": "Dec 22, 21:24",
-        "sentiment": "negative"
-      },
-      {
-        "title": "My 3 Top Magnificent Seven Stocks to Buy Ahead of 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/22/my-3-top-magnificent-seven-stocks-to-buy-ahead-of-2027/?.tsrc=rss",
-        "date": "Dec 22, 21:20",
-        "sentiment": "positive"
       }
     ],
     "AMD": [
+      {
+        "title": "Trump signals skepticism on chip export bill in WSJ interview",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html?.tsrc=rss",
+        "date": "Dec 22, 23:31",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss",
+        "date": "Dec 22, 22:40",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Advanced Micro Devices (AMD) Suffers a Larger Drop Than the General Market: Key Insights",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-suffers-214502324.html?.tsrc=rss",
+        "date": "Dec 22, 21:45",
+        "sentiment": "negative"
+      },
       {
         "title": "Wall Street weighs the fallout from new AI chip restrictions",
         "summary": "",
@@ -76,6 +100,14 @@
         "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html?.tsrc=rss",
         "date": "Dec 22, 21:19",
         "sentiment": "negative"
+      },
+      {
+        "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today?.tsrc=rss",
+        "date": "Dec 22, 21:10",
+        "sentiment": "neutral"
       },
       {
         "title": "Mizuho Lifts AMD Stock Target to $620 as Congress Votes on Chip Exports",
@@ -100,41 +132,17 @@
         "url": "https://www.trefis.com/stock/nvda/articles/637568/is-nvidia-stock-a-buy-right-now-2/2026-12-22?.tsrc=rss",
         "date": "Dec 22, 19:17",
         "sentiment": "positive"
-      },
-      {
-        "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
-        "date": "Dec 22, 19:12",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "2 AI Stocks That Crushed the Mag 7 in 2026 - More Upside Ahead",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushed-mag-190000853.html?.tsrc=rss",
-        "date": "Dec 22, 19:00",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Why AMD\u2019s Cash Flow Dropped While Sales Surged",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/amd/articles/637559/is-a-30-crash-risk-for-amd-stock-real/2026-12-22?.tsrc=rss",
-        "date": "Dec 22, 18:54",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "What\u2019s in the chip export bill, who stands to lose and will Trump sign it?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/chip-export-bill-stands-lose-185030128.html?.tsrc=rss",
-        "date": "Dec 22, 18:50",
-        "sentiment": "neutral"
       }
     ],
     "MU": [
+      {
+        "title": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html?.tsrc=rss",
+        "date": "Dec 22, 22:21",
+        "sentiment": "neutral"
+      },
       {
         "title": "Wall Street weighs the fallout from new AI chip restrictions",
         "summary": "",
@@ -142,6 +150,14 @@
         "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html?.tsrc=rss",
         "date": "Dec 22, 21:19",
         "sentiment": "negative"
+      },
+      {
+        "title": "Nasdaq Dragged by New US Curbs on AI Chips: Stock Market Today",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.kiplinger.com/investing/stocks/nasdaq-dragged-by-new-us-curbs-on-ai-chips-stock-market-today?.tsrc=rss",
+        "date": "Dec 22, 21:10",
+        "sentiment": "neutral"
       },
       {
         "title": "SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears",
@@ -182,25 +198,17 @@
         "url": "https://www.tikr.com/blog/a-19-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261222-cp3x4mmj&.tsrc=rss",
         "date": "Dec 22, 19:50",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Micron Just Delivered Another Record Quarter. But Wall Street Is Looking Beyond the Numbers.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/22/micron-just-delivered-another-record-quarter-but-wall-street-is-looking-beyond-the-numbers/?.tsrc=rss",
-        "date": "Dec 22, 19:50",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Micron Falls 3% as Congress Sends Trump the \u201cStrongest Package of Export Controls of All Time\u201d",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/micron-falls-3-as-congress-sends-trump-the-strongest-package-of-export-controls-of-all-time?ref=yahoofinance&tlnk=yf-261222-2773xwhv&.tsrc=rss",
-        "date": "Dec 22, 19:03",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
+      {
+        "title": "Super Micro Computer (SMCI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-falls-214505070.html?.tsrc=rss",
+        "date": "Dec 22, 21:45",
+        "sentiment": "neutral"
+      },
       {
         "title": "Super Micro Stock Falls Despite New AI Storage Server",
         "summary": "",
@@ -256,14 +264,6 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/supermicros-petascale-storage-launch-means-181127147.html?.tsrc=rss",
         "date": "Dec 21, 18:11",
         "sentiment": "positive"
-      },
-      {
-        "title": "Nvidia Is Driving \u201cAbout a Quarter of S&P Earnings Growth,\u201d per Goldman. Index Funds Can\u2019t Escape Its Slump",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/nvidia-is-driving-about-a-quarter-of-sp-earnings-growth-per-goldman-index-funds-cant-escape-its-slump?ref=yahoofinance&tlnk=yf-261221-x4q2rvhg&.tsrc=rss",
-        "date": "Dec 21, 17:20",
-        "sentiment": "neutral"
       }
     ],
     "CENX": [
@@ -376,72 +376,7 @@
         "sentiment": "positive"
       }
     ],
-    "ASML": [
-      {
-        "title": "Nasdaq tanks, Nvidia slides as new China chip export rules spook investors",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://nypost.com/2026/12/22/business/nasdaq-tanks-nvidia-slides-as-new-china-chip-export-rules-spook-investors/?.tsrc=rss",
-        "date": "Dec 22, 21:32",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Wall Street weighs the fallout from new AI chip restrictions",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/wall-street-weighs-the-fallout-from-new-ai-chip-restrictions-211934313.html?.tsrc=rss",
-        "date": "Dec 22, 21:19",
-        "sentiment": "negative"
-      },
-      {
-        "title": "ASML (ENXTAM:ASML) Stock May Look Stretched Following Trillion Dollar Company Talk",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-enxtam-asml-stock-may-211124118.html?.tsrc=rss",
-        "date": "Dec 22, 21:11",
-        "sentiment": "positive"
-      },
-      {
-        "title": "ASML China export curbs outlook: scenarios, odds, and key triggers",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-china-export-curbs-outlook-205727274.html?.tsrc=rss",
-        "date": "Dec 22, 20:57",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Trump Cornered Over Chip Curbs That Risk Blowback by Xi, Allies",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/trump-cornered-over-chip-curbs-201744135.html?.tsrc=rss",
-        "date": "Dec 22, 20:17",
-        "sentiment": "negative"
-      },
-      {
-        "title": "ASML Says U.S. Chip Bill Could Disrupt China Servicing as Stock Falls 5%",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-says-u-chip-bill-201229192.html?.tsrc=rss",
-        "date": "Dec 22, 20:12",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/bloom-energy-falls-3-vertiv-down-7-as-chip-export-curbs-hit-ai-infrastructure-stocks?ref=yahoofinance&tlnk=yf-261222-wg9529g4&.tsrc=rss",
-        "date": "Dec 22, 20:01",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/lumentum-sinks-8-with-marvell-as-congress-sends-chip-export-curbs-to-trump?ref=yahoofinance&tlnk=yf-261222-2778vqjm&.tsrc=rss",
-        "date": "Dec 22, 19:41",
-        "sentiment": "neutral"
-      }
-    ],
+    "ASML": [],
     "AU": [
       {
         "title": "Inflection Resources Provides Exploration Update",
@@ -633,6 +568,22 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "5 Most Valuable Companies in the World Right Now",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html?.tsrc=rss",
+        "date": "Dec 22, 23:16",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Why Apple Remains Matt Maley\u2019s Favorite Big Tech Stock",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/video/why-apple-remains-matt-maley-222130436.html?.tsrc=rss",
+        "date": "Dec 22, 22:21",
+        "sentiment": "neutral"
+      },
+      {
         "title": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
         "summary": "",
         "source": "Yahoo Finance",
@@ -649,7 +600,7 @@
         "sentiment": "neutral"
       },
       {
-        "title": "How Wall Street legend Carl Icahn lost most of his $25B fortune \u2014 and the disastrous bets behind his downfall",
+        "title": "How Wall Street legend Carl Icahn lost most of his $26B fortune \u2014 and the disastrous bets behind his downfall",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://nypost.com/2026/12/22/business/how-wall-street-legend-carl-icahn-lost-more-than-96-of-his-25b-fortune-and-the-disastrous-bets-behind-his-downfall/?.tsrc=rss",
@@ -679,25 +630,25 @@
         "url": "https://finance.yahoo.com/markets/stocks/articles/2-ai-stocks-crushed-mag-190000853.html?.tsrc=rss",
         "date": "Dec 22, 19:00",
         "sentiment": "positive"
-      },
-      {
-        "title": "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-iphone-wearables-mac-175729340.html?.tsrc=rss",
-        "date": "Dec 22, 17:57",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Apple Has Left Nvidia Behind in 2026. Is the AI King Losing Its Crown?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/22/apple-has-left-nvidia-behind-in-2026-is-the-ai-king-losing-its-crown/?.tsrc=rss",
-        "date": "Dec 22, 17:33",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "5 Most Valuable Companies in the World Right Now",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-valuable-companies-world-231630398.html?.tsrc=rss",
+        "date": "Dec 22, 23:16",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
+        "date": "Dec 22, 22:28",
+        "sentiment": "negative"
+      },
       {
         "title": "Brookfield sells $3B hydropower stake as PJM grid shortfall deepens - Bloomberg",
         "summary": "",
@@ -723,6 +674,14 @@
         "sentiment": "negative"
       },
       {
+        "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/energy/articles/brookfield-sells-google-tied-hydropower-210121011.html?.tsrc=rss",
+        "date": "Dec 22, 21:01",
+        "sentiment": "negative"
+      },
+      {
         "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
         "summary": "",
         "source": "Yahoo Finance",
@@ -737,30 +696,6 @@
         "url": "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html?.tsrc=rss",
         "date": "Dec 22, 20:39",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
-        "date": "Dec 22, 19:12",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
-        "date": "Dec 22, 19:04",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Should Google's $200 Billion AI Bill Make You Sell?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/googl/articles/637548/should-google-s-200-billion-ai-bill-make-you-sell/2026-12-22?.tsrc=rss",
-        "date": "Dec 22, 19:00",
-        "sentiment": "negative"
       }
     ],
     "AMSC": [
@@ -774,6 +709,14 @@
       }
     ],
     "AMAT": [
+      {
+        "title": "Why Applied Materials (AMAT) Dipped More Than Broader Market Today",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-dipped-214502411.html?.tsrc=rss",
+        "date": "Dec 22, 21:45",
+        "sentiment": "neutral"
+      },
       {
         "title": "Applied Materials Stock Drops, but Its Growth Outside China Hit 27%",
         "summary": "",
@@ -829,14 +772,6 @@
         "url": "https://247wallst.com/investing/2026/12/22/billionaire-david-tepper-now-has-438-million-riding-on-these-3-companies-behind-the-ai-chip-boom/?.tsrc=rss",
         "date": "Dec 22, 18:33",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Apple (AAPL): iPhone, Wearables, and Mac Sales Beat Expectations Ahead of Major Launch Cycle",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-iphone-wearables-mac-175729340.html?.tsrc=rss",
-        "date": "Dec 22, 17:57",
-        "sentiment": "positive"
       }
     ],
     "GLD": [
