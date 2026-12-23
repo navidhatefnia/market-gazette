@@ -1,74 +1,82 @@
 {
-  "lastUpdated": "10:01 PM",
+  "lastUpdated": "11:48 PM",
   "date": "Wednesday, December 23, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "US, China agree to extend trade truce for another 6 months, Treasury Sec. Bessent says",
+        "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html?.tsrc=rss",
-        "date": "Dec 23, 21:50",
+        "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
+        "date": "Dec 23, 23:35",
         "sentiment": "neutral"
       },
       {
-        "title": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+        "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/23/anthropic-or-nvidia-which-ai-stock-wins-in-2027/?.tsrc=rss",
-        "date": "Dec 23, 21:50",
+        "url": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss",
+        "date": "Dec 23, 23:15",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
+        "date": "Dec 23, 23:10",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html?.tsrc=rss",
+        "date": "Dec 23, 23:10",
         "sentiment": "positive"
       },
       {
-        "title": "Wall Street veteran issues warning on buying the AI stock dip",
+        "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/investing/wall-street-veteran-issues-warning-on-buying-the-ai-stock-dip?.tsrc=rss",
-        "date": "Dec 23, 21:34",
-        "sentiment": "neutral"
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
+        "date": "Dec 23, 23:10",
+        "sentiment": "positive"
       },
       {
-        "title": "How major US stock indexes fared Wednesday 12/23/2026",
+        "title": "Is AbbVie the Next Big Weight Loss Stock?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html?.tsrc=rss",
-        "date": "Dec 23, 21:31",
-        "sentiment": "neutral"
+        "url": "https://www.fool.com/investing/2026/12/23/is-abbvie-the-next-big-weight-loss-stock/?.tsrc=rss",
+        "date": "Dec 23, 22:50",
+        "sentiment": "negative"
       },
       {
-        "title": "Dell Technologies (DELL) is Crushing Wall Street With a 186% YTD Rally",
+        "title": "Why Anthropic Stock Surged Today",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-crushing-wall-212736179.html?.tsrc=rss",
-        "date": "Dec 23, 21:27",
-        "sentiment": "neutral"
+        "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/?.tsrc=rss",
+        "date": "Dec 23, 22:32",
+        "sentiment": "positive"
       },
       {
-        "title": "Elon Musk's Massive Chip Spending Puts Nvidia in a Bind",
+        "title": "Oklo's First Aurora Reactor Targets 2028. Here Are the Regulatory Milestones That Decide Whether It Gets There.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musks-massive-chip-spending-211855720.html?.tsrc=rss",
-        "date": "Dec 23, 21:18",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html?.tsrc=rss",
-        "date": "Dec 23, 21:18",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia's $70 Billion AI Investment Spree Faces a New Test",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-70-billion-ai-investment-211709563.html?.tsrc=rss",
-        "date": "Dec 23, 21:17",
+        "url": "https://www.fool.com/investing/2026/12/23/oklos-first-aurora-reactor-targets-late-2027-here-are-the-regulatory-milestones-that-decide-whether-it-gets-there/?.tsrc=rss",
+        "date": "Dec 23, 22:32",
         "sentiment": "neutral"
       }
     ],
     "AMD": [
+      {
+        "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
+        "date": "Dec 23, 23:10",
+        "sentiment": "positive"
+      },
       {
         "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
         "summary": "",
@@ -124,17 +132,25 @@
         "url": "https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/?.tsrc=rss",
         "date": "Dec 23, 18:54",
         "sentiment": "neutral"
-      },
-      {
-        "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G?.tsrc=rss",
-        "date": "Dec 23, 18:39",
-        "sentiment": "neutral"
       }
     ],
     "MU": [
+      {
+        "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-shares-tick-micron-formalizes-231043897.html?.tsrc=rss",
+        "date": "Dec 23, 23:10",
+        "sentiment": "positive"
+      },
+      {
+        "title": "3 Stocks Investors Are Watching As Rare Earth Export Risks Hit Tech Supply Chains",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-investors-watching-rare-221059801.html?.tsrc=rss",
+        "date": "Dec 23, 22:10",
+        "sentiment": "neutral"
+      },
       {
         "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
         "summary": "",
@@ -182,25 +198,25 @@
         "url": "https://www.tikr.com/blog/the-china-chip-bill-could-make-micron-a-major-beneficiary-slower-chinese-fabs-weaken-the-memory-bears-best-argument?ref=yahoofinance&tlnk=yf-261223-rq836f48&.tsrc=rss",
         "date": "Dec 23, 19:06",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Micron vs. NVIDIA: Which Is the Best AI Investment for 2027?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/micron-vs-nvidia-best-ai-190500909.html?.tsrc=rss",
-        "date": "Dec 23, 19:05",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia, Broadcom, and Micron Are Each Down Big From Their Highs. Here's the One I'd Buy for 2027.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/23/nvidia-broadcom-and-micron-are-each-down-big-from-their-highs-here-s-the-one-i-d-buy-for-2027/?.tsrc=rss",
-        "date": "Dec 23, 19:03",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
+      {
+        "title": "Supermicro (SMCI) Stock Trades Below Fair Value As AI Doubts Linger",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/supermicro-smci-stock-trades-below-220930433.html?.tsrc=rss",
+        "date": "Dec 23, 22:09",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Musk Said Colossus 2 Would Double \u201cWithin ~30 Days.\u201d The Deadline Is Jan. 5, and Power Is the Catch",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/musk-said-colossus-2-would-double-within-30-days-the-deadline-is-jan-5-and-power-is-the-catch?ref=yahoofinance&tlnk=yf-261223-m4x44mq3&.tsrc=rss",
+        "date": "Dec 23, 21:50",
+        "sentiment": "negative"
+      },
       {
         "title": "What Does HPE Stock's Record Sales Growth Really Show?",
         "summary": "",
@@ -248,22 +264,6 @@
         "url": "https://www.trefis.com/stock/smci/articles/637900/is-super-micro-computer-stock-a-buy-right-now/2026-12-23?.tsrc=rss",
         "date": "Dec 23, 12:20",
         "sentiment": "positive"
-      },
-      {
-        "title": "Super Micro Computer (SMCI) Falls More Steeply Than Broader Market: What Investors Need to Know",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-falls-214505070.html?.tsrc=rss",
-        "date": "Dec 22, 21:45",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Super Micro Stock Falls Despite New AI Storage Server",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-stock-falls-despite-201823093.html?.tsrc=rss",
-        "date": "Dec 22, 20:18",
-        "sentiment": "neutral"
       }
     ],
     "CENX": [
@@ -277,6 +277,14 @@
       }
     ],
     "WPM": [
+      {
+        "title": "Spanish Mountain Gold Completes 60 km of Drilling and Announces Receipt of US$12.5 Million Second Instalment from Wheaton Precious Metals",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/spanish-mountain-gold-completes-60-223200220.html?.tsrc=rss",
+        "date": "Dec 23, 22:32",
+        "sentiment": "neutral"
+      },
       {
         "title": "Gold More Than Tripled Since January 2016. $10,000 in Franco-Nevada, a Gold Company That Never Digs a Mine, Grew to About $60,000",
         "summary": "",
@@ -354,6 +362,14 @@
     ],
     "ASML": [
       {
+        "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-asml-sees-demand-233201532.html?.tsrc=rss",
+        "date": "Dec 23, 23:32",
+        "sentiment": "positive"
+      },
+      {
         "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
         "summary": "",
         "source": "Yahoo Finance",
@@ -408,14 +424,6 @@
         "url": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G?.tsrc=rss",
         "date": "Dec 23, 18:39",
         "sentiment": "neutral"
-      },
-      {
-        "title": "ASML Bears Have Cramer\u2019s Ear, Yet I\u2019m Still Buying the Pullback",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/23/asml-bears-have-cramers-ear-yet-im-still-buying-the-pullback/?.tsrc=rss",
-        "date": "Dec 23, 15:56",
-        "sentiment": "positive"
       }
     ],
     "AU": [
@@ -530,6 +538,14 @@
     ],
     "CDE": [
       {
+        "title": "Bought Silver at January\u2019s Peak? The SLV ETF Is Down 65% Since",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/?.tsrc=rss",
+        "date": "Dec 23, 21:57",
+        "sentiment": "negative"
+      },
+      {
         "title": "What Could Coeur Mining Stock Be Worth In Three Years?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -539,6 +555,14 @@
       }
     ],
     "PAAS": [
+      {
+        "title": "Bought Silver at January\u2019s Peak? The SLV ETF Is Down 65% Since",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/?.tsrc=rss",
+        "date": "Dec 23, 21:57",
+        "sentiment": "negative"
+      },
       {
         "title": "Should You Buy Fallen Hecla Stock For Its Cash?",
         "summary": "",
@@ -643,6 +667,22 @@
     ],
     "GOOGL": [
       {
+        "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/?.tsrc=rss",
+        "date": "Dec 23, 22:26",
+        "sentiment": "positive"
+      },
+      {
+        "title": "How Solid Is First Solar's 58% Margin?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23?.tsrc=rss",
+        "date": "Dec 23, 21:43",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Alphabet's Waymo Faces $2.5 Million California Penalty",
         "summary": "",
         "source": "Yahoo Finance",
@@ -689,22 +729,6 @@
         "url": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html?.tsrc=rss",
         "date": "Dec 23, 19:11",
         "sentiment": "neutral"
-      },
-      {
-        "title": "California Deals Alphabet's Waymo an Unexpected Blow",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/california-deals-alphabets-waymo-unexpected-185549342.html?.tsrc=rss",
-        "date": "Dec 23, 18:55",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Sector Update: Consumer Stocks Advance in Afternoon Trading",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-advance-afternoon-184528858.html?.tsrc=rss",
-        "date": "Dec 23, 18:45",
-        "sentiment": "positive"
       }
     ],
     "AMSC": [
@@ -718,6 +742,22 @@
       }
     ],
     "AMAT": [
+      {
+        "title": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/why-applied-materials-amat-drew-233046990.html?.tsrc=rss",
+        "date": "Dec 23, 23:30",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "How Far Can Lam Research Stock Crash In The Next 12 Months?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.trefis.com/stock/lrcx/articles/637938/how-far-can-lam-research-stock-crash-by-2027/2026-12-23?.tsrc=rss",
+        "date": "Dec 23, 21:53",
+        "sentiment": "neutral"
+      },
       {
         "title": "Mizuho Cut Its Lam Research Target to $275 From $360. It Still Sees 53% Upside",
         "summary": "",
@@ -765,25 +805,17 @@
         "url": "https://247wallst.com/investing/2026/12/23/asml-bears-have-cramers-ear-yet-im-still-buying-the-pullback/?.tsrc=rss",
         "date": "Dec 23, 15:56",
         "sentiment": "positive"
-      },
-      {
-        "title": "Has The Story Under Lattice Stock Run Out?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/lscc/articles/637950/has-the-story-under-lattice-stock-run-out/2026-12-23?.tsrc=rss",
-        "date": "Dec 23, 15:40",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "\u201cAbsolutely No Slowdown\u201d in Micron\u2019s HBM Pricing, per BofA\u2019s Vivek Arya. NAND\u2019s Cracks Haven\u2019t Reached Micron\u2019s Core",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/absolutely-no-slowdown-in-microns-hbm-pricing-per-bofas-vivek-arya-nands-cracks-havent-reached-microns-core?ref=yahoofinance&tlnk=yf-261223-8x7fj98r&.tsrc=rss",
-        "date": "Dec 23, 15:20",
-        "sentiment": "negative"
       }
     ],
     "GLD": [
+      {
+        "title": "Robert Kiyosaki Told CNN in February 2009 to Look at \u2018Buying Gold if You Have a Lot of Money.\u2019 $100,000 in Gold the Next Day Grew to About $370,600",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/personal-finance/2026/12/23/robert-kiyosaki-told-cnn-in-february-2009-to-look-at-buying-gold-if-you-have-a-lot-of-money-100000-in-gold-the-next-day-grew-to-about-370600/?.tsrc=rss",
+        "date": "Dec 23, 23:41",
+        "sentiment": "positive"
+      },
       {
         "title": "Gold Investors Face an Unexpected Inflation Twist",
         "summary": "",
@@ -838,14 +870,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/commodities/articles/veteran-economist-flags-major-hurdle-112045002.html?.tsrc=rss",
         "date": "Dec 22, 11:20",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Every Christmas Since 2015, a Grandmother Gave Each of Her 3 Grandchildren a 1-Ounce Gold Coin. Now 76, the 33 Coins She Paid About $61,800 For Are Worth About $121,800",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/personal-finance/2026/12/21/every-christmas-since-2015-a-grandmother-gave-each-of-her-3-grandchildren-a-1-ounce-gold-coin-now-76-the-33-coins-she-paid-about-61800-for-are-worth-about-121800/?.tsrc=rss",
-        "date": "Dec 22, 04:24",
         "sentiment": "neutral"
       }
     ]
