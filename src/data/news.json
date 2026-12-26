@@ -1,8 +1,32 @@
 {
-  "lastUpdated": "09:00 PM",
+  "lastUpdated": "10:56 PM",
   "date": "Saturday, December 26, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
+        "date": "Dec 26, 22:35",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/micron-stock-is-up-more-than-160-in-2026-should-you-wait-until-january-to-sell/?.tsrc=rss",
+        "date": "Dec 26, 21:47",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "If I Were in My 50s, These 3 Dividend Kings Would Be the Core of My Portfolio",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/if-i-were-in-my-50s-these-3-dividend-kings-would-be-the-core-of-my-portfolio/?.tsrc=rss",
+        "date": "Dec 26, 21:05",
+        "sentiment": "neutral"
+      },
       {
         "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He\u2019s Building a New Position in This AI Chip Stock Instead",
         "summary": "",
@@ -42,30 +66,6 @@
         "url": "https://www.fool.com/investing/2026/12/26/growth-stocks-vs-value-stocks-which-should-you-buy-in-2027/?.tsrc=rss",
         "date": "Dec 26, 19:20",
         "sentiment": "positive"
-      },
-      {
-        "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-        "date": "Dec 26, 19:02",
-        "sentiment": "positive"
-      },
-      {
-        "title": "'Pushing for This Is a Mistake': Hugging Face CEO Cl\u00e9ment Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
-        "date": "Dec 26, 19:00",
-        "sentiment": "positive"
-      },
-      {
-        "title": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss",
-        "date": "Dec 26, 18:20",
-        "sentiment": "neutral"
       }
     ],
     "AMD": [
@@ -136,6 +136,14 @@
     ],
     "MU": [
       {
+        "title": "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/micron-stock-is-up-more-than-160-in-2026-should-you-wait-until-january-to-sell/?.tsrc=rss",
+        "date": "Dec 26, 21:47",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Sandisk Is Up 154.2% in 2026 but 70% Below Its High. $88.9 Billion of Contracts Must Hold",
         "summary": "",
         "source": "Yahoo Finance",
@@ -189,14 +197,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.tikr.com/blog/hyperscaler-profits-are-flowing-into-the-microns-and-the-sandisks-per-josh-brown-their-capex-plans-are-the-real-guidance?ref=yahoofinance&tlnk=yf-261226-j2h5j69g&.tsrc=rss",
         "date": "Dec 26, 12:21",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Big Tech\u2019s Buybacks Have Collapsed This Year. That Cash Is \u201cFlowing Into the Microns,\u201d per Josh Brown",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/big-techs-buybacks-have-collapsed-this-year-that-cash-is-flowing-into-the-microns-per-josh-brown?ref=yahoofinance&tlnk=yf-261226-m5hcxq2x&.tsrc=rss",
-        "date": "Dec 26, 12:20",
         "sentiment": "positive"
       }
     ],
@@ -551,6 +551,14 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
+        "date": "Dec 26, 22:35",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
         "summary": "",
         "source": "Yahoo Finance",
@@ -605,17 +613,17 @@
         "url": "https://www.tikr.com/blog/apple-will-get-consumer-ai-right-per-josh-brown-mark-gurman-says-it-cant-catch-up-whos-right?ref=yahoofinance&tlnk=yf-261226-3wrxp6x8&.tsrc=rss",
         "date": "Dec 26, 15:20",
         "sentiment": "positive"
-      },
-      {
-        "title": "Who Should Control Access to AI? Nadim Kobeissi Says Not the AI Labs",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://unchainedcrypto.com/who-should-control-access-to-ai-nadim-kobeissi-says-not-the-ai-labs/?.tsrc=rss",
-        "date": "Dec 26, 14:15",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Meet the Unstoppable Vanguard ETF With 56.9% of Its Portfolio Parked in the \"Magnificent Seven\" Stocks",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/meet-unstoppable-vanguard-etf-with-56-9-portfolio-parked-magnificent-seven-stocks/?.tsrc=rss",
+        "date": "Dec 26, 22:35",
+        "sentiment": "neutral"
+      },
       {
         "title": "He Swears He\u2019ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
         "summary": "",
@@ -665,19 +673,11 @@
         "sentiment": "neutral"
       },
       {
-        "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
+        "title": "Alphabet Could End 2026 in Red. Here\u2019s What GOOGL Stock Investors Can Expect in 2027.",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/?.tsrc=rss",
-        "date": "Dec 26, 16:27",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Meet President Donald Trump's 3 Largest Stock Holdings",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/26/meet-president-donald-trump-3-largest-stock-holdings/?.tsrc=rss",
-        "date": "Dec 26, 16:26",
+        "url": "https://www.barchart.com/story/news/9443487/alphabet-could-end-2026-in-red-heres-what-googl-stock-investors-can-expect-in-2027?.tsrc=rss",
+        "date": "Dec 26, 16:30",
         "sentiment": "neutral"
       }
     ],
