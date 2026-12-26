@@ -1,8 +1,64 @@
 {
-  "lastUpdated": "06:59 PM",
+  "lastUpdated": "09:00 PM",
   "date": "Saturday, December 26, 2026",
   "news": {
     "NVDA": [
+      {
+        "title": "Michael Burry Sold His Nvidia Stake Within a Week, and He\u2019s Building a New Position in This AI Chip Stock Instead",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/michael-burry-sold-his-nvidia-stake-within-a-week-and-hes-building-a-new-in-this-ai-chip-stock-instead/?.tsrc=rss",
+        "date": "Dec 26, 20:50",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+        "date": "Dec 26, 20:35",
+        "sentiment": "positive"
+      },
+      {
+        "title": "SpaceX Is Worth $2 Trillion but Isn't in the S&P 500. Here's What It Needs to Get In.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/spacex-worth-usd2-trillion-isn-t-in-sp-500-what-it-needs-to-get-in/?.tsrc=rss",
+        "date": "Dec 26, 20:05",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Nvidia Stock Could Be Worth $151 or $350 by the End of 2027, According to 2 Wall Street Analysts. Here\u2019s Who I Think Is Right.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/nvidia-stock-could-be-worth-151-or-350-by-the-end-of-2027-according-to-2-wall-street-analysts-heres-who-i-think-is-right/?.tsrc=rss",
+        "date": "Dec 26, 19:38",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/growth-stocks-vs-value-stocks-which-should-you-buy-in-2027/?.tsrc=rss",
+        "date": "Dec 26, 19:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "5 Bullish Developments for Hyperliquid Heading Into 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://beincrypto.com/hyperliquid-hype-5-bullish-developments-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "date": "Dec 26, 19:02",
+        "sentiment": "positive"
+      },
+      {
+        "title": "'Pushing for This Is a Mistake': Hugging Face CEO Cl\u00e9ment Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html?.tsrc=rss",
+        "date": "Dec 26, 19:00",
+        "sentiment": "positive"
+      },
       {
         "title": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
         "summary": "",
@@ -10,65 +66,17 @@
         "url": "https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss",
         "date": "Dec 26, 18:20",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Broadcom's Dividend Keeps Growing. Is It the Best AI Income Stock?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/26/broadcoms-dividend-keeps-growing-is-it-the-best-ai-income-stock/?.tsrc=rss",
-        "date": "Dec 26, 17:50",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Donald Trump Is About to Face a Divided Washington. Here's What History Says Could Happen to the S&P 500 in 2027.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/26/donald-trump-is-about-to-face-a-divided-washington-here-s-what-history-says-could-happen-to-the-s-and-p-500-in-2027/?.tsrc=rss",
-        "date": "Dec 26, 17:50",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "SCHD Doesn\u2019t Own Apple or Nvidia. Fidelity\u2019s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/etf/2026/12/26/schd-doesnt-own-apple-or-nvidia-fidelitys-high-dividend-etf-owns-both-yields-about-3-and-has-averaged-nearly-13-a-year-since-2016/?.tsrc=rss",
-        "date": "Dec 26, 17:33",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/26/prediction-a-usd3-000-investment-in-nvidia-made-today-will-be-worth-this-much-12-months-from-now/?.tsrc=rss",
-        "date": "Dec 26, 17:21",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/26/the-air-taxi-boom-will-need-a-lot-of-power-3-energy-stocks-that-could-benefit/?.tsrc=rss",
-        "date": "Dec 26, 16:50",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "5 things you probably didn't know about Nvidia CEO Jensen Huang",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.thestreet.com/personalities/things-you-didnt-know-about-jensen-huang?.tsrc=rss",
-        "date": "Dec 26, 16:29",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "The Calculator Company Is Beating Every Magnificent Seven Stock in 2026",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/26/the-calculator-company-is-beating-every-magnificent-seven-stock-in-2026/?.tsrc=rss",
-        "date": "Dec 26, 16:27",
-        "sentiment": "positive"
       }
     ],
     "AMD": [
+      {
+        "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+        "date": "Dec 26, 20:35",
+        "sentiment": "positive"
+      },
       {
         "title": "Amazon's Chip Business Is Becoming a Moat of Its Own",
         "summary": "",
@@ -123,14 +131,6 @@
         "source": "Yahoo Finance",
         "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
         "date": "Dec 25, 21:02",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Hold AMD Near $480: Export Headlines Keep Volatility High\u2014Here\u2019s What I Need to See to Add More",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss",
-        "date": "Dec 25, 17:47",
         "sentiment": "neutral"
       }
     ],
@@ -551,6 +551,14 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/?.tsrc=rss",
+        "date": "Dec 26, 20:35",
+        "sentiment": "positive"
+      },
+      {
         "title": "SCHD Doesn\u2019t Own Apple or Nvidia. Fidelity\u2019s High Dividend ETF Owns Both, Yields About 3% and Has Averaged Nearly 13% a Year Since 2016",
         "summary": "",
         "source": "Yahoo Finance",
@@ -605,17 +613,25 @@
         "url": "https://unchainedcrypto.com/who-should-control-access-to-ai-nadim-kobeissi-says-not-the-ai-labs/?.tsrc=rss",
         "date": "Dec 26, 14:15",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html?.tsrc=rss",
-        "date": "Dec 26, 14:00",
-        "sentiment": "neutral"
       }
     ],
     "GOOGL": [
+      {
+        "title": "He Swears He\u2019ll Never Give an AI Company a Dime. His $900,000 401(k) Just Bought One Without Asking Him, and the Wrong Way Out Comes With a $120,600 Tax Bill",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/personal-finance/2026/12/26/he-swears-hell-never-give-an-ai-company-a-dime-his-900000-401k-just-bought-one-without-asking-him/?.tsrc=rss",
+        "date": "Dec 26, 19:03",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Tesla Got a Cybercab \u201cOut to a Regular Person Before 2027,\u201d and Bears Lost a Talking Point",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv&.tsrc=rss",
+        "date": "Dec 26, 18:06",
+        "sentiment": "neutral"
+      },
       {
         "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
         "summary": "",
@@ -662,22 +678,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.fool.com/investing/2026/12/26/meet-president-donald-trump-3-largest-stock-holdings/?.tsrc=rss",
         "date": "Dec 26, 16:26",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/26/apple-made-twice-as-much-free-cash-flow-as-microsoft-meta-alphabet-and-amazon-combined/?.tsrc=rss",
-        "date": "Dec 26, 15:38",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Berkshire Hathaway Owns 35 Stocks. Only 1 Is a Big Bet on Artificial Intelligence (AI)",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/26/berkshire-hathaway-owns-35-stocks-only-1-is-a-big-bet-on-artificial-intelligence-ai/?.tsrc=rss",
-        "date": "Dec 26, 15:35",
         "sentiment": "neutral"
       }
     ],
