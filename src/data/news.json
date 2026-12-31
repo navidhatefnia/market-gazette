@@ -1,74 +1,82 @@
 {
-  "lastUpdated": "04:37 PM",
+  "lastUpdated": "06:55 PM",
   "date": "Thursday, December 31, 2026",
   "news": {
     "NVDA": [
       {
-        "title": "My Top 3 Under-the-Radar AI Stocks for 2027",
+        "title": "Is SpaceX Stock a Buy for 2027?",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/31/my-top-3-under-the-radar-ai-stocks-for-2027/?.tsrc=rss",
-        "date": "Dec 31, 16:21",
+        "url": "https://www.fool.com/investing/2026/12/31/is-spacex-stock-a-buy-for-2027/?.tsrc=rss",
+        "date": "Dec 31, 18:42",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Tesla\u2019s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html?.tsrc=rss",
+        "date": "Dec 31, 18:11",
+        "sentiment": "positive"
+      },
+      {
+        "title": "CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-looks-bargain-180748477.html?.tsrc=rss",
+        "date": "Dec 31, 18:07",
         "sentiment": "neutral"
       },
       {
-        "title": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
+        "title": "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/?.tsrc=rss",
-        "date": "Dec 31, 16:21",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html?.tsrc=rss",
+        "date": "Dec 31, 18:07",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Meta Platforms\u2019 (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html?.tsrc=rss",
+        "date": "Dec 31, 18:02",
         "sentiment": "neutral"
       },
       {
-        "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+        "title": "Microsoft Corporation (MSFT) Beats Expectations, Powered by Cloud Momentum",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/openai-is-getting-its-own-chips-coreweave-holds-up-to-22-4-billion-of-its-contracts?ref=yahoofinance&tlnk=yf-261231-prqg257c&.tsrc=rss",
-        "date": "Dec 31, 16:12",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-beats-expectations-175837091.html?.tsrc=rss",
+        "date": "Dec 31, 17:58",
         "sentiment": "positive"
       },
       {
-        "title": "SpaceX (SPCX) Stock Looks Fully Valued After Its 9% Rise",
+        "title": "Broadcom\u2019s Reported $15.7B Oracle Deal Locks Out Nvidia\u2014Buy the Custom Silicon Breakout",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-stock-looks-fully-160729611.html?.tsrc=rss",
-        "date": "Dec 31, 16:07",
+        "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
+        "date": "Dec 31, 17:55",
         "sentiment": "positive"
       },
       {
-        "title": "Prediction: IonQ\u2019s $1.2 Billion Backlog Could Change Its Growth Story",
+        "title": "The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/31/prediction-ionqs-1-2-billion-backlog-could-change-its-growth-story/?.tsrc=rss",
-        "date": "Dec 31, 16:03",
-        "sentiment": "positive"
-      },
-      {
-        "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
-        "date": "Dec 31, 15:55",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Is Nvidia Stock a Buy Below $145?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2026/12/31/is-nvidia-stock-a-buy-below-145/?.tsrc=rss",
-        "date": "Dec 31, 15:50",
-        "sentiment": "positive"
-      },
-      {
-        "title": "SpaceX Faces Questions Over $120.5 Billion Anthropic Deal",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/spacex-faces-questions-over-120-154903205.html?.tsrc=rss",
-        "date": "Dec 31, 15:49",
-        "sentiment": "positive"
+        "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-just-did-something-unprecedented-at-the-end-of-2026-and-history-says-its-clear-what-comes-next-for-stocks-in-2027/?.tsrc=rss",
+        "date": "Dec 31, 17:55",
+        "sentiment": "neutral"
       }
     ],
     "AMD": [
+      {
+        "title": "Hedge Funds Bought AMD\u2019s Dip While Retail Fled\u2014Why 2027 Forces a Re-Rating",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/31/hedge-funds-bought-amds-dip-while-retail-fled-why-2027-forces-a-re-rating/?.tsrc=rss",
+        "date": "Dec 31, 17:45",
+        "sentiment": "neutral"
+      },
       {
         "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
         "summary": "",
@@ -124,17 +132,33 @@
         "url": "https://247wallst.com/investing/2026/12/31/amd-venice-will-blow-the-rest-of-the-market-out-of-the-water-says-semianalysis-sagar-kumathe-amd-is-up-118-this-year-as-ai-agents-lift-cpu-demand/?.tsrc=rss",
         "date": "Dec 31, 14:05",
         "sentiment": "positive"
-      },
-      {
-        "title": "Broadcom Is Only Up 13% in 2026, but Its Adjusted Earnings Grew 72%. Time to Buy?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/broadcom-is-only-up-13-in-2026-but-its-adjusted-earnings-grew-72-time-to-buy?ref=yahoofinance&tlnk=yf-261231-mhm5cx4x&.tsrc=rss",
-        "date": "Dec 31, 13:51",
-        "sentiment": "positive"
       }
     ],
     "MU": [
+      {
+        "title": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/31/micron-s-next-growth-opportunity-may-have-nothing-to-do-with-data-centers/?.tsrc=rss",
+        "date": "Dec 31, 18:32",
+        "sentiment": "positive"
+      },
+      {
+        "title": "SK hynix\u2019s $15 Billion of ASML Orders This Year Says Korea Isn\u2019t Planning for a Memory Peak",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/sk-hynixs-15-billion-of-asml-orders-this-year-says-korea-isnt-planning-for-a-memory-peak?ref=yahoofinance&tlnk=yf-261231-p7h5728c&.tsrc=rss",
+        "date": "Dec 31, 16:58",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Nvidia\u2019s RTX 5070 Launched at $549. Now Memory Goes to AI Servers First. Micron Picked Its Customers",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/nvidias-rtx-5070-launched-at-549-now-memory-goes-to-ai-servers-first-micron-picked-its-customers?ref=yahoofinance&tlnk=yf-261231-rv4hr552&.tsrc=rss",
+        "date": "Dec 31, 16:06",
+        "sentiment": "neutral"
+      },
       {
         "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
         "summary": "",
@@ -174,33 +198,17 @@
         "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html?.tsrc=rss",
         "date": "Dec 31, 15:05",
         "sentiment": "positive"
-      },
-      {
-        "title": "SanDisk Was One of 2026\u2019s Best Stocks. Our Model Sees 51% More Upside",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/31/sandisk-was-one-of-2026s-best-stocks-our-model-sees-51-more-upside/?.tsrc=rss",
-        "date": "Dec 31, 15:03",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/31/palantir-stock-has-nearly-doubled-from-its-june-low-time-to-take-profits/?.tsrc=rss",
-        "date": "Dec 31, 14:42",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Opinion: Hyperscalers and SpaceX Leave Memory \u201cin a Good Place by the Second Half of Next Year,\u201d per Matt Bryson",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/opinion-hyperscalers-and-spacex-leave-memory-in-a-good-place-by-the-second-half-of-next-year-per-matt-bryson?ref=yahoofinance&tlnk=yf-261231-88pm3jgx&.tsrc=rss",
-        "date": "Dec 31, 14:37",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
+      {
+        "title": "Super Micro Computer (SMCI) Unveiled New AI Storage Hardware, Where Does Fair Value Sit?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-unveiled-180701153.html?.tsrc=rss",
+        "date": "Dec 31, 18:07",
+        "sentiment": "positive"
+      },
       {
         "title": "3 AI Stocks That Could Double by 2028",
         "summary": "",
@@ -255,14 +263,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/4-value-stocks-buy-santa-110700988.html?.tsrc=rss",
         "date": "Dec 31, 11:07",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
-        "date": "Dec 31, 06:13",
         "sentiment": "positive"
       }
     ],
@@ -338,6 +338,14 @@
     ],
     "ASML": [
       {
+        "title": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/31/sk-hynix-just-ordered-another-6-9-billion-of-asml-machines/?.tsrc=rss",
+        "date": "Dec 31, 17:13",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -392,14 +400,6 @@
         "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss",
         "date": "Dec 30, 22:35",
         "sentiment": "positive"
-      },
-      {
-        "title": "Here\u2019s the 1 ETF I Would Put $1,000 Into This January",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/etf/2026/12/30/heres-the-1-etf-i-would-put-1000-into-this-january/?.tsrc=rss",
-        "date": "Dec 30, 22:33",
-        "sentiment": "neutral"
       }
     ],
     "AU": [
@@ -421,6 +421,14 @@
       }
     ],
     "PLTR": [
+      {
+        "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/better-buy/2026/12/31/figma-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+        "date": "Dec 31, 16:35",
+        "sentiment": "positive"
+      },
       {
         "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?",
         "summary": "",
@@ -475,14 +483,6 @@
         "source": "Yahoo Finance",
         "url": "https://www.trefis.com/stock/ant/articles/640682/buying-anthropic-now-is-a-bet-on-2026/2026-12-31?.tsrc=rss",
         "date": "Dec 31, 13:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Dan Ives Sees 17% Upside for Palantir Stock Heading Into 2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-17-upside-111352313.html?.tsrc=rss",
-        "date": "Dec 31, 11:13",
         "sentiment": "positive"
       }
     ],
@@ -584,6 +584,38 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/31/berkshire-is-beating-the-sp-500-by-23-points-since-september/?.tsrc=rss",
+        "date": "Dec 31, 18:32",
+        "sentiment": "positive"
+      },
+      {
+        "title": "Apple Will Reportedly Pay Samsung About 30% More for Phone DRAM. So Much for Cheap Chinese Memory Rescuing Apple",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/apple-will-reportedly-pay-samsung-about-30-more-for-phone-dram-so-much-for-cheap-chinese-memory-rescuing-apple?ref=yahoofinance&tlnk=yf-261231-m44pfm6w&.tsrc=rss",
+        "date": "Dec 31, 17:07",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Snap Stock's Real Test Is Its February Ad Sales",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.trefis.com/stock/snap/articles/640804/snap-stock-s-real-test-is-its-february-ad-sales/2026-12-31?.tsrc=rss",
+        "date": "Dec 31, 16:40",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Apple Near Its High: Too Late To Buy?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.trefis.com/stock/aapl/articles/640891/apple-stock-is-near-its-high-too-late-to-buy/2026-12-31?.tsrc=rss",
+        "date": "Dec 31, 16:30",
+        "sentiment": "positive"
+      },
+      {
         "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
         "summary": "",
         "source": "Yahoo Finance",
@@ -614,108 +646,84 @@
         "url": "https://www.fool.com/coverage/better-buy/2026/12/31/qualcomm-vs-western-digital-which-technology-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "date": "Dec 31, 15:33",
         "sentiment": "positive"
-      },
-      {
-        "title": "Verizon hiking prices on 11 cellphone plans starting next week \u2014 some families could pay $240 more a year",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://nypost.com/2026/12/31/business/verizon-hiking-prices-on-11-cellphone-plans-starting-next-week-some-families-could-pay-240-more-a-year/?.tsrc=rss",
-        "date": "Dec 31, 15:00",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/31/nvidia-is-down-27-in-2026-as-the-megaspeed-chip-probe-hangs-over-the-stock-what-will-it-take-to-get-nvda-stock-back-to-175/?.tsrc=rss",
-        "date": "Dec 31, 14:55",
-        "sentiment": "negative"
-      },
-      {
-        "title": "George Soros and 6 Other Big Funds Bought IREN Last Quarter. Stanley Druckenmiller and 9 Others Sold. Who\u2019s Right?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/george-soros-and-6-other-big-funds-bought-iren-last-quarter-stanley-druckenmiller-and-9-others-sold-whos-right?ref=yahoofinance&tlnk=yf-261231-4rj628c7&.tsrc=rss",
-        "date": "Dec 31, 14:51",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Jim Cramer Says Apple\u2019s 2016 Selloff Shows the Danger of Confusing a Falling Stock With a Failing Business",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/31/jim-cramer-says-apples-2016-selloff-shows-the-danger-of-confusing-a-falling-stock-with-a-failing-business/?.tsrc=rss",
-        "date": "Dec 31, 14:47",
-        "sentiment": "negative"
       }
     ],
     "GOOGL": [
       {
-        "title": "Musk Promised a Grok Beta Right After the Holiday. Grok 5 Beat the Year-End Clock, but the Public Still Waits",
+        "title": "House Democrat has 3 blunt words for SpaceX and Anthropic",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/musk-promised-a-grok-beta-right-after-the-holiday-grok-5-beat-the-year-end-clock-but-the-public-still-waits?ref=yahoofinance&tlnk=yf-261231-78vvmjxc&.tsrc=rss",
-        "date": "Dec 31, 16:20",
-        "sentiment": "positive"
-      },
-      {
-        "title": "What Are IBM Stock Bears Missing?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/ibm/articles/640775/what-are-ibm-stock-bears-missing/2026-12-31?.tsrc=rss",
-        "date": "Dec 31, 16:10",
-        "sentiment": "negative"
-      },
-      {
-        "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
-        "date": "Dec 31, 15:55",
-        "sentiment": "positive"
-      },
-      {
-        "title": "$1 Million In Meta Hit $264,000 Before Doubling",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/meta/articles/640785/1-million-in-meta-hit-264-000-before-doubling/2026-12-31?.tsrc=rss",
-        "date": "Dec 31, 15:55",
+        "url": "https://www.thestreet.com/technology/spacex-anthropic-3-blunt-words-house-democrat?.tsrc=rss",
+        "date": "Dec 31, 18:33",
         "sentiment": "neutral"
       },
       {
-        "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+        "title": "Berkshire Is Beating the S&P 500 by 23 Points Since September",
         "summary": "",
         "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html?.tsrc=rss",
-        "date": "Dec 31, 15:51",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Investors Are \u201cWay Too Optimistic About Per Mile Economics\u201d on Tesla\u2019s Robotaxi, Warns Jim Chanos",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/investors-are-way-too-optimistic-about-per-mile-economics-on-teslas-robotaxi-warns-jim-chanos?ref=yahoofinance&tlnk=yf-261231-mm5xmfj5&.tsrc=rss",
-        "date": "Dec 31, 15:42",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Why Google's Gemini 4 security breach matters",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/why-googles-gemini-4-security-breach-matters-153935341.html?.tsrc=rss",
-        "date": "Dec 31, 15:39",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "This Technology Stock Could Have More Upside Than Wall Street Currently Expects",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/31/this-technology-stock-could-have-more-upside-than-wall-street-currently-expects/?.tsrc=rss",
-        "date": "Dec 31, 15:33",
+        "url": "https://247wallst.com/investing/2026/12/31/berkshire-is-beating-the-sp-500-by-23-points-since-september/?.tsrc=rss",
+        "date": "Dec 31, 18:32",
         "sentiment": "positive"
+      },
+      {
+        "title": "Should Investors Be Worried About Alphabet?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/31/should-investors-be-worried-about-alphabet/?.tsrc=rss",
+        "date": "Dec 31, 18:27",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Cyber Budgets Are \u201cGoing to Double\u201d Over the Next 2 or 3 Years, per Dan Ives. That\u2019s Great News for Palo Alto",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/cyber-budgets-are-going-to-double-over-the-next-2-or-3-years-per-dan-ives-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-pfw2hq7h&.tsrc=rss",
+        "date": "Dec 31, 18:22",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It\u2019s Not Tesla",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/31/tom-lee-has-a-new-favorite-magnificent-7-stock-for-2027-and-its-not-tesla/?.tsrc=rss",
+        "date": "Dec 31, 18:17",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Sector Update: Tech Stocks Fall Thursday Afternoon",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-thursday-180957041.html?.tsrc=rss",
+        "date": "Dec 31, 18:09",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "RoboColiseum II Featured in OpenAI's Robotics Evaluation of GPT-Ada",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/ai/articles/robocoliseum-ii-featured-openais-robotics-180000776.html?.tsrc=rss",
+        "date": "Dec 31, 18:00",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era/?.tsrc=rss",
+        "date": "Dec 31, 17:30",
+        "sentiment": "neutral"
       }
     ],
     "AMSC": [],
     "AMAT": [
+      {
+        "title": "My 2027 Semiconductor Equipment Forecast: The $59 Billion Surge Before the Memory Slowdown",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2026/12/31/my-2027-semiconductor-equipment-forecast-the-59-billion-surge-before-the-memory-slowdown/?.tsrc=rss",
+        "date": "Dec 31, 18:08",
+        "sentiment": "neutral"
+      },
       {
         "title": "Applied Materials Stock Halved Despite A Record Quarter",
         "summary": "",
@@ -771,14 +779,6 @@
         "url": "https://www.tikr.com/blog/applied-materials-is-down-12-in-a-month-what-will-it-take-to-get-amat-stock-back-to-330?ref=yahoofinance&tlnk=yf-261231-hjwr586f&.tsrc=rss",
         "date": "Dec 31, 01:10",
         "sentiment": "negative"
-      },
-      {
-        "title": "Wedbush Flags 2 Stocks as Long-Term Winners in the Memory Boom",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/articles/wedbush-flags-2-stocks-long-230855790.html?.tsrc=rss",
-        "date": "Dec 30, 23:08",
-        "sentiment": "positive"
       }
     ],
     "GLD": [
