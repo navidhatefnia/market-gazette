@@ -1,8 +1,40 @@
 {
-  "lastUpdated": "10:45 PM",
-  "date": "Thursday, December 31, 2026",
+  "lastUpdated": "12:52 AM",
+  "date": "Friday, January 01, 2027",
   "news": {
     "NVDA": [
+      {
+        "title": "Why Savara Stock Flatlined on Thursday",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/?.tsrc=rss",
+        "date": "Jan 01, 00:24",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+        "date": "Jan 01, 00:05",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Prediction: Nvidia Stock Will Trade at This Price by the End of 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/31/prediction-nvidia-stock-will-trade-at-this-price-by-the-end-of-2027/?.tsrc=rss",
+        "date": "Dec 31, 22:53",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
+        "date": "Dec 31, 22:39",
+        "sentiment": "negative"
+      },
       {
         "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
         "summary": "",
@@ -10,6 +42,14 @@
         "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/?.tsrc=rss",
         "date": "Dec 31, 22:36",
         "sentiment": "positive"
+      },
+      {
+        "title": "Anthropic's privacy problem just hit Wall Street",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
+        "date": "Dec 31, 22:07",
+        "sentiment": "neutral"
       },
       {
         "title": "GOP aide: House Democrats' AI agenda will be 'very aggressive'",
@@ -26,49 +66,17 @@
         "url": "https://www.tikr.com/blog/musk-dynamic-looping-is-next-for-grok-thats-good-news-for-spacexs-serving-bill?ref=yahoofinance&tlnk=yf-261231-xfgpfx8g&.tsrc=rss",
         "date": "Dec 31, 21:50",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia closes 2026 down 28%, erases $1.3 trillion in value",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-closes-2026-down-28-213814032.html?.tsrc=rss",
-        "date": "Dec 31, 21:38",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI\u2019s Chips as Nvidia Pushes Back. That\u2019s More OpenAI Risk for Broadcom",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-chips-as-nvidia-pushes-back-thats-more-openai-risk-for-broadcom?ref=yahoofinance&tlnk=yf-261231-7gmvh9jw&.tsrc=rss",
-        "date": "Dec 31, 21:20",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Is T. Rowe Price Group (TROW) Below Fair Value On Weaker Momentum?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html?.tsrc=rss",
-        "date": "Dec 31, 21:07",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Opinion: \u201cThe Next Bailout\u201d Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c&.tsrc=rss",
-        "date": "Dec 31, 21:07",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://beincrypto.com/nvidia-stock-worst-year-95-warning/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-        "date": "Dec 31, 21:00",
-        "sentiment": "negative"
       }
     ],
     "AMD": [
+      {
+        "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
+        "date": "Dec 31, 22:39",
+        "sentiment": "negative"
+      },
       {
         "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
         "summary": "",
@@ -110,31 +118,47 @@
         "sentiment": "positive"
       },
       {
+        "title": "KHC, PINS, AMD: Checking In on November's Unusual Options Bets",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.barchart.com/story/news/9497476/khc-pins-amd-checking-in-on-november-s-unusual-options-bets?.tsrc=rss",
+        "date": "Dec 31, 18:30",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Hedge Funds Bought AMD\u2019s Dip While Retail Fled\u2014Why 2027 Forces a Re-Rating",
         "summary": "",
         "source": "Yahoo Finance",
         "url": "https://247wallst.com/investing/2026/12/31/hedge-funds-bought-amds-dip-while-retail-fled-why-2027-forces-a-re-rating/?.tsrc=rss",
         "date": "Dec 31, 17:45",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31?.tsrc=rss",
-        "date": "Dec 31, 16:15",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
-        "date": "Dec 31, 15:55",
-        "sentiment": "positive"
       }
     ],
     "MU": [
+      {
+        "title": "Unless US Buyers Replace China, Memory Could \u201cEnd Up in a Down Cycle,\u201d per Matt Bryson. Micron Isn\u2019t Immune",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
+        "date": "Dec 31, 22:36",
+        "sentiment": "positive"
+      },
+      {
+        "title": "These Were the Hottest S&P 500 Stocks of 2026",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026?.tsrc=rss",
+        "date": "Dec 31, 21:57",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today?.tsrc=rss",
+        "date": "Dec 31, 21:09",
+        "sentiment": "neutral"
+      },
       {
         "title": "SK Hynix Orders Another $7 Billion of ASML Machines, $15 Billion This Year. Micron\u2019s Tight-Supply Story Just Got Harder",
         "summary": "",
@@ -174,30 +198,6 @@
         "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html?.tsrc=rss",
         "date": "Dec 31, 15:55",
         "sentiment": "positive"
-      },
-      {
-        "title": "Chip Stocks Trade as if Earnings Will \u201cActually Go Negative,\u201d per Cameron Dawson. Nvidia\u2019s Estimates Say They\u2019ll More Than Double",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/chip-stocks-trade-as-if-earnings-will-actually-go-negative-per-cameron-dawson-nvidias-estimates-say-theyll-more-than-double?ref=yahoofinance&tlnk=yf-261231-7hj9v247&.tsrc=rss",
-        "date": "Dec 31, 15:36",
-        "sentiment": "negative"
-      },
-      {
-        "title": "Micron Is Staring Down Its Longest Losing Streak of 2026 While Analysts Defend It\u2014I\u2019m Buying",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2026/12/31/micron-is-staring-down-its-longest-losing-streak-of-2026-while-analysts-defend-it-im-buying/?.tsrc=rss",
-        "date": "Dec 31, 15:29",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "The S&P 500's P/E fell this year, but there's no stock clearance sale",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/video/the-sp-500s-pe-fell-this-year-but-theres-no-stock-clearance-sale-150538685.html?.tsrc=rss",
-        "date": "Dec 31, 15:05",
-        "sentiment": "neutral"
       }
     ],
     "SMCI": [
@@ -338,6 +338,14 @@
     ],
     "ASML": [
       {
+        "title": "Unless US Buyers Replace China, Memory Could \u201cEnd Up in a Down Cycle,\u201d per Matt Bryson. Micron Isn\u2019t Immune",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w&.tsrc=rss",
+        "date": "Dec 31, 22:36",
+        "sentiment": "positive"
+      },
+      {
         "title": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
         "summary": "",
         "source": "Yahoo Finance",
@@ -392,14 +400,6 @@
         "url": "https://www.tikr.com/blog/applied-materials-is-down-12-in-a-month-what-will-it-take-to-get-amat-stock-back-to-330?ref=yahoofinance&tlnk=yf-261231-hjwr586f&.tsrc=rss",
         "date": "Dec 31, 01:10",
         "sentiment": "negative"
-      },
-      {
-        "title": "Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/?.tsrc=rss",
-        "date": "Dec 30, 22:35",
-        "sentiment": "positive"
       }
     ],
     "AU": [
@@ -584,6 +584,14 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html?.tsrc=rss",
+        "date": "Jan 01, 00:11",
+        "sentiment": "positive"
+      },
+      {
         "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
         "summary": "",
         "source": "Yahoo Finance",
@@ -638,17 +646,33 @@
         "url": "https://www.trefis.com/stock/snap/articles/640804/snap-stock-s-real-test-is-its-february-ad-sales/2026-12-31?.tsrc=rss",
         "date": "Dec 31, 16:40",
         "sentiment": "neutral"
-      },
-      {
-        "title": "Apple Near Its High: Too Late To Buy?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/aapl/articles/640891/apple-stock-is-near-its-high-too-late-to-buy/2026-12-31?.tsrc=rss",
-        "date": "Dec 31, 16:30",
-        "sentiment": "positive"
       }
     ],
     "GOOGL": [
+      {
+        "title": "Musk on Google\u2019s Gemini: \u201cWe Probably Need the 3.6T to Match Neon 2.\u201d That\u2019s a Win for Alphabet",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8&.tsrc=rss",
+        "date": "Jan 01, 00:20",
+        "sentiment": "positive"
+      },
+      {
+        "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/?.tsrc=rss",
+        "date": "Jan 01, 00:05",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Bill Ackman Warns of \u201ca Massive Global Cyber Security Problem.\u201d That\u2019s Great News for Palo Alto",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c&.tsrc=rss",
+        "date": "Dec 31, 22:59",
+        "sentiment": "negative"
+      },
       {
         "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
         "summary": "",
@@ -666,6 +690,14 @@
         "sentiment": "positive"
       },
       {
+        "title": "Anthropic's privacy problem just hit Wall Street",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html?.tsrc=rss",
+        "date": "Dec 31, 22:07",
+        "sentiment": "neutral"
+      },
+      {
         "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
         "summary": "",
         "source": "Yahoo Finance",
@@ -679,38 +711,6 @@
         "source": "Yahoo Finance",
         "url": "https://finance.yahoo.com/markets/stocks/articles/t-rowe-price-group-trow-210745020.html?.tsrc=rss",
         "date": "Dec 31, 21:07",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Musk: Grok Is \u201cExceeding All Publicly Released Frontier Models\u201d on Some Tests. Grok 5\u2019s Beta Must Prove It",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392&.tsrc=rss",
-        "date": "Dec 31, 20:20",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "What Is Driving Palo Alto Networks (PANW) Shares Higher On AI Cyberattack Fears?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/driving-palo-alto-networks-panw-200911996.html?.tsrc=rss",
-        "date": "Dec 31, 20:09",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "IonQ\u2019s Index Inclusion Is Not Why I\u2019m Bullish on the Stock",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html?.tsrc=rss",
-        "date": "Dec 31, 20:07",
-        "sentiment": "positive"
-      },
-      {
-        "title": "Growth May Slow. Is Your S&P 500 Fund Safe?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/spy/articles/638201/us-growth-may-slow-to-0-8-as-the-fed-raises-rates-is-your-s-p-500-fund-safe/2026-12-31?.tsrc=rss",
-        "date": "Dec 31, 20:05",
         "sentiment": "positive"
       }
     ],
@@ -783,6 +783,14 @@
     ],
     "GLD": [
       {
+        "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/?.tsrc=rss",
+        "date": "Dec 31, 23:39",
+        "sentiment": "neutral"
+      },
+      {
         "title": "AI Boom Or Bust? Plan $1 Million For Both",
         "summary": "",
         "source": "Yahoo Finance",
@@ -836,14 +844,6 @@
         "source": "Yahoo Finance",
         "url": "https://247wallst.com/investing/2026/12/30/ray-dalio-says-america-will-pay-its-debts-but-the-dollars-it-pays-with-will-be-worth-less/?.tsrc=rss",
         "date": "Dec 30, 22:07",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Their Late Aunt Bought 36 Gold Bars in 2004, When an Ounce Cost Less Than $400. Two Sisters, 59 and 63, Found Them in Her Safe Deposit Box, and Each One\u2019s Half Is Worth About $65,461",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/personal-finance/2026/12/29/their-late-aunt-bought-36-gold-bars-in-2004-when-an-ounce-cost-less-than-400-two-sisters-59-and-63-found-them-in-her-safe-deposit-box-and-each-ones-half-is-worth-about-65461/?.tsrc=rss",
-        "date": "Dec 30, 04:24",
         "sentiment": "neutral"
       }
     ]
