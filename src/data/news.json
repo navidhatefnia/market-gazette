@@ -1,8 +1,48 @@
 {
-  "lastUpdated": "10:50 PM",
-  "date": "Friday, January 01, 2027",
+  "lastUpdated": "12:53 AM",
+  "date": "Saturday, January 02, 2027",
   "news": {
     "NVDA": [
+      {
+        "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/?.tsrc=rss",
+        "date": "Jan 02, 00:28",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
+        "date": "Jan 02, 00:12",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
+        "date": "Jan 01, 23:07",
+        "sentiment": "neutral"
+      },
+      {
+        "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/?.tsrc=rss",
+        "date": "Jan 01, 22:53",
+        "sentiment": "negative"
+      },
+      {
+        "title": "Warning for Nvidia Investors: \u201cNot a Single Analyst\u201d Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg&.tsrc=rss",
+        "date": "Jan 01, 22:50",
+        "sentiment": "negative"
+      },
       {
         "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
         "summary": "",
@@ -26,49 +66,17 @@
         "url": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/?.tsrc=rss",
         "date": "Jan 01, 19:50",
         "sentiment": "neutral"
-      },
-      {
-        "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/?.tsrc=rss",
-        "date": "Jan 01, 19:15",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/?.tsrc=rss",
-        "date": "Jan 01, 19:05",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/?.tsrc=rss",
-        "date": "Jan 01, 19:05",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html?.tsrc=rss",
-        "date": "Jan 01, 19:00",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/?.tsrc=rss",
-        "date": "Jan 01, 18:50",
-        "sentiment": "positive"
       }
     ],
     "AMD": [
+      {
+        "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/?.tsrc=rss",
+        "date": "Jan 01, 23:07",
+        "sentiment": "neutral"
+      },
       {
         "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
         "summary": "",
@@ -123,14 +131,6 @@
         "source": "Yahoo Finance",
         "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/?.tsrc=rss",
         "date": "Jan 01, 14:37",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/?.tsrc=rss",
-        "date": "Jan 01, 13:28",
         "sentiment": "neutral"
       }
     ],
@@ -592,6 +592,14 @@
     "USAU": [],
     "AAPL": [
       {
+        "title": "Corning Will \u201cTriple Production\u201d at Harrodsburg and Grow Its Workforce 50%, Says Its CEO",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.tikr.com/blog/corning-will-triple-production-at-harrodsburg-and-grow-its-workforce-50-says-its-ceo?ref=yahoofinance&tlnk=yf-270101-98m939jh&.tsrc=rss",
+        "date": "Jan 02, 00:19",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Apple (AAPL) Stock Could Be 31% Overvalued After Memory Cost Warning",
         "summary": "",
         "source": "Yahoo Finance",
@@ -624,6 +632,14 @@
         "sentiment": "positive"
       },
       {
+        "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money?.tsrc=rss",
+        "date": "Jan 01, 17:29",
+        "sentiment": "neutral"
+      },
+      {
         "title": "Micron Surged 139% in 2026 as AI Demand Delivered Record Revenue and Sold Out Its High-Bandwidth Memory for 2027",
         "summary": "",
         "source": "Yahoo Finance",
@@ -637,22 +653,6 @@
         "source": "Yahoo Finance",
         "url": "https://247wallst.com/investing/2027/01/01/apple-stock-is-beating-the-sp-500-by-12-points-since-tim-cook-stepped-down/?.tsrc=rss",
         "date": "Jan 01, 15:12",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/?.tsrc=rss",
-        "date": "Jan 01, 14:22",
-        "sentiment": "neutral"
-      },
-      {
-        "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01?.tsrc=rss",
-        "date": "Jan 01, 13:31",
         "sentiment": "neutral"
       }
     ],
@@ -791,6 +791,14 @@
     ],
     "GLD": [
       {
+        "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It\u2019s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+        "summary": "",
+        "source": "Yahoo Finance",
+        "url": "https://247wallst.com/personal-finance/2027/01/01/her-late-brother-paid-about-34000-for-a-kilo-gold-bar-in-2010-and-kept-it-in-a-bank-box-his-68-year-old-sister-now-owns-it-its-worth-about-116900-and-the-gain-from-his-lifetime-will-never-be/?.tsrc=rss",
+        "date": "Jan 01, 23:47",
+        "sentiment": "positive"
+      },
+      {
         "title": "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800",
         "summary": "",
         "source": "Yahoo Finance",
@@ -845,14 +853,6 @@
         "url": "https://247wallst.com/personal-finance/2026/12/30/a-72-year-old-widow-was-giving-away-her-late-husbands-fishing-gear-when-she-found-25-gold-coins-in-the-tackle-box-he-paid-about-15210-in-2007-theyre-worth-90918-and-his-lifeti/?.tsrc=rss",
         "date": "Dec 31, 04:18",
         "sentiment": "positive"
-      },
-      {
-        "title": "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000",
-        "summary": "",
-        "source": "Yahoo Finance",
-        "url": "https://247wallst.com/personal-finance/2026/12/30/a-mechanic-bought-one-gold-coin-with-his-tax-refund-every-april-from-2005-to-2015-now-70-he-has-11-coins-that-cost-about-11700-and-are-worth-about-40000/?.tsrc=rss",
-        "date": "Dec 30, 23:52",
-        "sentiment": "neutral"
       }
     ]
   }
